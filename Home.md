@@ -1,2 +1,1 @@
-# Aidan's Wiki
-
+# Alle informatie van Fit-Buddy!
