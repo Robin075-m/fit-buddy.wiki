@@ -1,3 +1,2 @@
-Welcome to the fit-buddy wiki!
+# Aidan's Wiki
 
-AIADANNANADNAD
