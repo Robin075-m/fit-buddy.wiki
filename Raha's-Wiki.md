@@ -1,5 +1,8 @@
+# Beschrijving
+Deze wiki is een verzameling van mijn oefeningen, experimenten, leermomenten, mislukkingen en de bronnen die ik heb geraadpleegd. Het omvat ook mijn samenwerkingen met anderen en de feedback die ik heb ontvangen.
+
 # Les 1.1
-##  Opdracht Read me
+## Opdracht Read me
 
 ### Wat moet een goede README bevatten?
 
