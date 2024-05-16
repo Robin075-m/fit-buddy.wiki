@@ -95,5 +95,5 @@ Doelgroep: Fitnessenthousiasten
 FitBuddy is voor mensen die van sport houden en willen werken aan hun gezondheid. Het maakt niet uit of je al veel ervaring hebt met fitness of net begint. Als je een personal trainer zoekt die je kan helpen je doelen te bereiken, dan ben je bij FitBuddy op de juiste plek
 
 # Les 2.3 Concept en Frontend (Lijstjes)
-## ListJS: lijsten filteren ## , sorteren en doorzoeken
+## ListJS: lijsten filteren , sorteren en doorzoeken
 <img width="463" alt="image" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/7f4bbb9f-4b74-4079-b656-0971cf19630f">
