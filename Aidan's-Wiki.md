@@ -1,4 +1,4 @@
-
+# BLOK TECH
 
 Wat heeft Aidan allemaal gemaakt en onderzocht?
 
@@ -13,6 +13,14 @@ Ik wou ook uitzoeken hoe je een dropshadow aan iets kon toevoegen, dus heb ik ge
 
 
 > 
+
+
+## Begin van de Design
+
+<img width="944" alt="Scherm­afbeelding 2024-05-16 om 13 58 24" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/3176abeb-20e2-48e3-9af8-559faeb47381">
+
+<img width="856" alt="Scherm­afbeelding 2024-05-16 om 13 57 37" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/1cd465bb-869d-4ec2-b00d-03617970ab35">
+
 
 ### Bronnen
 
