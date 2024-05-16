@@ -11,6 +11,12 @@ Ik wou ook uitzoeken hoe je een dropshadow aan iets kon toevoegen, dus heb ik ge
 
 <img width="724" alt="Scherm­afbeelding 2024-05-06 om 21 28 00" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/b99088c6-2776-4488-9343-00974308f06f">
 
+Met deze form had ik geprobeerd een webserver aan de praat te krijgen, alleen had ik daar wel wat moeite mee. Ik had daarbij de hulp van deze video gebruikt om mij het iets beter te laten begrijpen 
+Learn Express JS In 35 Minutes - https://www.youtube.com/watch?v=SccSCuHhOw0&t=570s aan het eind begon wist ik niet hoe ik mijn POST request kon fixen zodat het een nieuwe user gaat aanmaken
+
+<img width="1434" alt="Scherm­afbeelding 2024-05-16 om 14 16 58" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/a78ab5d5-039f-4afa-8a52-b4bbbcc1e6f9">
+
+
 
 > 
 
@@ -31,6 +37,7 @@ Als default van de achtergrond wilde ik het ook gelijk op darkmode zetten, zodat
 
 * Dropshadow - https://www.w3schools.com/css/css3_shadows.asp
 * Form video - https://www.youtube.com/watch?v=Pcrd_ObbScs
+* Learn Express JS In 35 Minutes - https://www.youtube.com/watch?v=SccSCuHhOw0&t=570s
 
 
 
