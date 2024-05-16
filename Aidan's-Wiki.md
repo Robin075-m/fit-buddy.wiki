@@ -15,7 +15,7 @@ Ik wou ook uitzoeken hoe je een dropshadow aan iets kon toevoegen, dus heb ik ge
 > 
 
 
-## Begin van de design - 16.5.2022
+## Begin van de design - 16.5.2024
 
 Ik heb een begin gemaakt van de eerste schermen. Hiermee wou ik beginnen met een mobile scherm, omdat het makkelijker is om naar desktop te gaan en het eventueel minder tijd gaat kosten aan het begin zodra ik ga beginnen met code. Ik heb daarbij ook een een versie gemaakt met kleuren om mij een iets beter beeld te geven. 
 
