@@ -15,7 +15,12 @@ Ik wou ook uitzoeken hoe je een dropshadow aan iets kon toevoegen, dus heb ik ge
 > 
 
 
-## Begin van de Design
+## Begin van de design - 16.5.2022
+
+Ik heb een begin gemaakt van de eerste schermen. Hiermee wou ik beginnen met een mobile scherm, omdat het makkelijker is om naar desktop te gaan en het eventueel minder tijd gaat kosten aan het begin zodra ik ga beginnen met code. Ik heb daarbij ook een een versie gemaakt met kleuren om mij een iets beter beeld te geven. 
+
+In de design wil ik een toegankelijkheid knop gaan gebruiken, zodat alles in 1 opslag makkelijk aan te klikken/drukken is.
+Als default van de achtergrond wilde ik het ook gelijk op darkmode zetten, zodat mensen die sensitief zijn voor licht iets beter tegen de site kunnen.  
 
 <img width="944" alt="Scherm­afbeelding 2024-05-16 om 13 58 24" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/3176abeb-20e2-48e3-9af8-559faeb47381">
 
