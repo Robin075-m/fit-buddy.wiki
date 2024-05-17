@@ -30,19 +30,19 @@ Waar wacht je nog op? Begin vandaag nog aan jouw fitnessreis met FitBuddy en ber
 
 **A. Oriënteren en Begrijpen**
 
-Ik koos de juiste technische oplossingen voor het ontwerp van FitBuddy en kon uitleggen waarom deze oplossingen geschikt waren.
+..
 
 **B. Verbeelden en Conceptualiseren**
 
-Ik vertaalde wat gebruikers belangrijk vinden naar ideeën en concepten. Dit deed ik door met gebruikers te praten en te bedenken wat zij nodig hebben.
+Ik vertaalde wat fictieve gebruikers in onze app nuttig zouden vinden en verbeelde dit in een concept samen met mijn team.
 
 **C. Prototypen en Uitwerken**
 
-Ik gebruikte goede voorbeelden van vormgeving en techniek om een werkend prototype te maken. Hierbij zorgde ik dat het prototype van goede kwaliteit was door methodes zoals schetsen en testen.
+Samen met het team hebben wij ons al verbeeld hoe onze app er ongeveer uit zal zien. Dit deden we door onder andere data die de gebruiker zouden bevatten en op basis daar van een prototype uit te werken.
 
 **D. Evalueren**
 
-Ik weet hoe je verschillende methodes en technieken kunt gebruiken om een ontwerp te testen en verbeteren. Dit deed ik samen met anderen om zeker te zijn dat het ontwerp goed werkte.
+..
 
 **E. Samen Ontwerpen**
 
