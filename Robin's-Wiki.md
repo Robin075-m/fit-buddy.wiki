@@ -28,7 +28,6 @@ Waar wacht je nog op? Begin vandaag nog aan jouw fitnessreis met FitBuddy en ber
 
 # Competenties
 
-Competenties
 **A. Oriënteren en Begrijpen**
 
 Ik koos de juiste technische oplossingen voor het ontwerp van FitBuddy en kon uitleggen waarom deze oplossingen geschikt waren.
