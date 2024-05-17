@@ -25,3 +25,27 @@ Met behulp van geavanceerde algoritmen en een intuïtieve interface, maakt FitBu
 Het gebruik van FitBuddy is eenvoudig: maak een account aan, geef jouw fitnessdoelen aan en laat FitBuddy de rest doen. Met zijn slimme matchingsysteem ontvang je binnen enkele seconden een lijst met trainers die perfect bij jou passen.
 
 Waar wacht je nog op? Begin vandaag nog aan jouw fitnessreis met FitBuddy en bereik jouw doelen sneller dan ooit tevoren!
+
+# Competenties
+
+Competenties
+**A. Oriënteren en Begrijpen**
+
+Ik koos de juiste technische oplossingen voor het ontwerp van FitBuddy en kon uitleggen waarom deze oplossingen geschikt waren.
+
+**B. Verbeelden en Conceptualiseren**
+
+Ik vertaalde wat gebruikers belangrijk vinden naar ideeën en concepten. Dit deed ik door met gebruikers te praten en te bedenken wat zij nodig hebben.
+
+**C. Prototypen en Uitwerken**
+
+Ik gebruikte goede voorbeelden van vormgeving en techniek om een werkend prototype te maken. Hierbij zorgde ik dat het prototype van goede kwaliteit was door methodes zoals schetsen en testen.
+
+**D. Evalueren**
+
+Ik weet hoe je verschillende methodes en technieken kunt gebruiken om een ontwerp te testen en verbeteren. Dit deed ik samen met anderen om zeker te zijn dat het ontwerp goed werkte.
+
+**E. Samen Ontwerpen**
+
+Ik gaf en kreeg nuttige feedback en gebruikte die om het project beter te maken. Ik werkte goed samen in een team, kende verschillende rollen en taken, en hielp effectief mee aan het project.
+
