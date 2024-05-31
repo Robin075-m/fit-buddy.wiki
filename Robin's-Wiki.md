@@ -48,7 +48,7 @@ Samen met het team hebben wij ons al verbeeld hoe onze app er ongeveer uit zal z
 
 Ik gaf en kreeg nuttige feedback en gebruikte die om het project beter te maken. Ik werkte goed samen in een team, kende verschillende rollen en taken, en hielp effectief mee aan het project.
 
-**Verbeelden en conceptualiseren**
+**Competentie: Verbeelden en conceptualiseren**
 
 Bij het bedenken van de back-end van ons concept hebben wij vooraf een lijst gemaakt met de benodigdheden om ons website tot werking te krijgen.
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/48fcb49c-bce9-49e7-a8c8-eba3dd428d46)
@@ -56,3 +56,5 @@ Bij het bedenken van de back-end van ons concept hebben wij vooraf een lijst gem
 Hier hadden we bedacht welke data wij bijvoorbeeld nodig hadden voor de gebruiker die uiteindelijk zal matchen met de Personal trainer. Dit zijn data die het zoeken van de perfecte trainer zal vergemakkelijken en de evt. de meest relevante personal trainers boven aan zal zetten.
 
 Filters zijn erg belangrijk voor het vinden van jouw perfecte trainer en vonden wij het van belang om hier ook al direct aan de hand van de data, de soorten filters te bedenken. De taal, wat nodig is bij niet Nederlands sprekende personal trainers of de sporters. Of de persoon buiten de deuren van de sportschool wilt sporten (denk aan bootcamps, cardio etc). Sportcategorieën, als mensen liever een specialist hebben in fitness, cardio en/of bijvoorbeeld calisthenics. De geslacht, als bijvoorbeeld mannen of vrouwen een voorkeur hebben dat zij zich gemakkelijker voelen. Reviews, als sporters zien dat de trainer slechte reviews heeft, zich liever willen aansluiten bij een trainer die gemiddeld betere beoordelingen heeft. Beschikbaarheid, wanneer de sporter het best uitkomt om personal training te krijgen ivm werk, school etc. . Tarieven om een prijs indicatie te geven aan de gebruikers om hun personal trainer te vinden die binnen hun budget valt. En tot slot de toegankelijkheid, als de gebruiker gebarentaal spreekt zal het fijn zijn als de personal trainer hun hier in kan begeleiden voor de beste communicatie.
+
+Deze keuzes hebben we bedacht op basis van de beste gebruikers ervaring om zo het best de meest relevante trainers te laten zien. Dit voorkomt dat de gebruiker onnodig rond dwaalt in de interface als dit vergemakkelijkt kan worden door de website zelf.
