@@ -61,3 +61,9 @@ Voor de data van de sporter waren er belangrijke data die de filters zullen onde
 Filters zijn erg belangrijk voor het vinden van jouw perfecte trainer en vonden wij het van belang om hier ook al direct aan de hand van de data, de soorten filters te bedenken. De taal, wat nodig is bij niet Nederlands sprekende personal trainers of de sporters. Of de persoon buiten de deuren van de sportschool wilt sporten (denk aan bootcamps, cardio etc). Sportcategorieën, als mensen liever een specialist hebben in fitness, cardio en/of bijvoorbeeld calisthenics. De geslacht, als bijvoorbeeld mannen of vrouwen een voorkeur hebben dat zij zich gemakkelijker voelen. Reviews, als sporters zien dat de trainer slechte reviews heeft, zich liever willen aansluiten bij een trainer die gemiddeld betere beoordelingen heeft. Beschikbaarheid, wanneer de sporter het best uitkomt om personal training te krijgen ivm werk, school etc. . Tarieven om een prijs indicatie te geven aan de gebruikers om hun personal trainer te vinden die binnen hun budget valt. En tot slot de toegankelijkheid, als de gebruiker gebarentaal spreekt zal het fijn zijn als de personal trainer hun hier in kan begeleiden voor de beste communicatie.
 
 Deze keuzes hebben we bedacht op basis van de beste gebruikers ervaring om zo het best de meest relevante trainers te laten zien. Dit voorkomt dat de gebruiker onnodig rond dwaalt in de interface als dit vergemakkelijkt kan worden door de website zelf.
+
+Zie hier een voorbeeld van een mobiele versie van de matching overzichtspagina:
+
+![matchpage](https://github.com/Robin075-m/fit-buddy/assets/71768780/5a44cf22-37da-489a-8b5e-6a9cd6bec35a)
+
+Boven aan zullen de filters weergeven worden waarbij de sporters hun filters kunnen aanpassen aan de hand van hun behoeften.
