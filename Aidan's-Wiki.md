@@ -39,7 +39,7 @@ Als default van de achtergrond wilde ik het ook gelijk op darkmode zetten, zodat
 
 <img width="856" alt="Scherm­afbeelding 2024-05-16 om 13 57 37" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/1cd465bb-869d-4ec2-b00d-03617970ab35">
 
-## Begin front end code
+## Design van de cards
 <img width="1401" alt="Scherm­afbeelding 2024-05-31 om 09 33 30" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/66f2a996-e254-4fed-aeb0-81b50e1c6f29">
 
 Toen ik dit ging coderen ging ik maar wat uitproberen met hoe de boxen zouden gaan staan. Ik wou nog geen styling toevoegen, omdat we nog niet helemaal uit waren over het kleurgebruik. Om de kaarten er wat uit te laten springen heb ik een background met een linear gradient toegevoegd. Na afloop heb ik de achtergrond weggehaald, want ik vond dat de kleuren niet goed samenwerkten. Ik denk ook dat het gebruik van de paarse gradient iets too much zou zijn. 
@@ -53,6 +53,44 @@ Toen ik dit ging coderen ging ik maar wat uitproberen met hoe de boxen zouden ga
 Via een codepen die Raha met mij heeft gedeelt heb ik een leuk en interactieve design kunnen maken. Hierbij heb ik ook nog geen styling toegepast, want ik wist niet wat het best hierbij zou passen. 
 
 Met css heb ik de de overzicht van de skills naar boven laten komen.
+Hiervoor was het idee dan ook dat je een makkelijk overzicht krijgt van de skills die een trainer heeft.
+
+
+<img width="640" alt="Scherm­afbeelding 2024-06-01 om 19 19 40" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/afb98429-003c-4f95-99e0-10a05f24413a">
+
+Hier wou ik een onderscheid maken tussen de naam en de skills van de trainer. 
+
+<img width="801" alt="Scherm­afbeelding 2024-06-01 om 20 15 11" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/3c4e8b02-4df1-4af4-ae82-cd512e239197">
+
+Ik wou op de overzichts pagina het mogelijk maken dat je kan filteren op een trainer. Hiervoor heb ik een searchbar gebruikt met list.js. Ik ben hiervoor gaan kijken tussen de lessen en vond daarvoor toen de code. Al snel was een een filter functie werkend.
+
+
+
+<img width="1355" alt="Scherm­afbeelding 2024-06-02 om 20 03 21" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/de85c32b-2a96-4936-a746-1da57077879a">
+
+Tijdens het coderen had ik moeite om de skills responsive te krijgen. De items met de skills bleven constant te groot. Uiteindelijk dacht ik van "Wat als ik nou een scroll functie zou toevoegen". Aan de hand van de scroll functie werd het al een stuk beter om door de skills heen te gaan. Dit heb ik met behulp van chatgpt w3schools kunnen doen.
+
+
+<img width="789" alt="Scherm­afbeelding 2024-06-02 om 20 52 15" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/c8183516-8204-4777-aa87-0fd464b7fa35">
+
+Met deze code van chatgpt heb ik de boxes kunnen laten resizen, zodat ze op elke grootte van de window een beetje wobblen. Dit maakt het iets interessanter om naar de cards te kijken als je ze gaat resizen. Ik heb dan ook de cards naar twee cards gezet zodra je ze naar een nog kleiner scherm gaat resizen. 
+
+## Forms
+
+
+<img width="452" alt="Scherm­afbeelding 2024-06-05 om 19 41 10" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/0756b7cd-ec7d-44be-b5ee-0ce0bdff73b2">
+
+<img width="580" alt="Scherm­afbeelding 2024-06-05 om 21 15 10" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/d1a0caf0-410b-4d16-85a6-b97750ecbd8d">
+
+(mobile)
+
+Met de forms heb ik ook met behulp van youtube video's geprobeerd om iets te maken. De eerste versie was helemaal mislukt, ik denk omdat er iets mis ging met de grid. Ik heb hierna dan ook gelijk een nieuw filmpje opgezocht die een form design iets duidelijker ging uitleggen. Hierbij heb ik het ook nog simpel gehouden, zodat ik een iets duidelijker beeld krijg van hoe de design eruit ziet. Ik was ook niet helemaal blij met dat er een random image, locatie en telefoon nummer tussen zou gaan zitten, dus die elementen heb ik uiteindelijk helemaal weggelaten.
+
+<img width="491" alt="Scherm­afbeelding 2024-06-06 om 20 07 04" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/49e1fb84-8568-4a1c-a1a9-56fd2bf9aac6">
+
+Voor nu ziet de design er dan ook zo uit. Ik wil dan ook fout meldingen toevoegen zodra je een invul veld bent vergeten. 
+
+
 
 ### Bronnen
 
