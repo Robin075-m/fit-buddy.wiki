@@ -28,7 +28,7 @@ Learn Express JS In 35 Minutes - https://www.youtube.com/watch?v=SccSCuHhOw0&t=5
 > 
 
 
-## Begin van de design - 16.5.2024
+## Begin van de design
 
 Ik heb een begin gemaakt van de eerste schermen. Hiermee wou ik beginnen met een mobile scherm, omdat het makkelijker is om naar desktop te gaan en het eventueel minder tijd gaat kosten aan het begin zodra ik ga beginnen met code. Ik heb daarbij ook een een versie gemaakt met kleuren om mij een iets beter beeld te geven. 
 
@@ -39,6 +39,20 @@ Als default van de achtergrond wilde ik het ook gelijk op darkmode zetten, zodat
 
 <img width="856" alt="Scherm­afbeelding 2024-05-16 om 13 57 37" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/1cd465bb-869d-4ec2-b00d-03617970ab35">
 
+## Begin front end code
+<img width="1401" alt="Scherm­afbeelding 2024-05-31 om 09 33 30" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/66f2a996-e254-4fed-aeb0-81b50e1c6f29">
+
+Toen ik dit ging coderen ging ik maar wat uitproberen met hoe de boxen zouden gaan staan. Ik wou nog geen styling toevoegen, omdat we nog niet helemaal uit waren over het kleurgebruik. Om de kaarten er wat uit te laten springen heb ik een background met een linear gradient toegevoegd. Na afloop heb ik de achtergrond weggehaald, want ik vond dat de kleuren niet goed samenwerkten. Ik denk ook dat het gebruik van de paarse gradient iets too much zou zijn. 
+
+
+<img width="585" alt="Scherm­afbeelding 2024-05-31 om 14 06 46" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/5f3b1434-2dde-480d-8b0b-b9ec99ec5784">
+
+<img width="597" alt="Scherm­afbeelding 2024-05-31 om 14 06 49" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/4faacff4-14bc-4049-9cd3-0021998f892f">
+
+
+Via een codepen die Raha met mij heeft gedeelt heb ik een leuk en interactieve design kunnen maken. Hierbij heb ik ook nog geen styling toegepast, want ik wist niet wat het best hierbij zou passen. 
+
+Met css heb ik de de overzicht van de skills naar boven laten komen.
 
 ### Bronnen
 
