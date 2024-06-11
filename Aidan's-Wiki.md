@@ -30,6 +30,9 @@ Learn Express JS In 35 Minutes - https://www.youtube.com/watch?v=SccSCuHhOw0&t=5
 
 ## Begin van de design
 
+
+### Onderzoek
+
 Ik heb een begin gemaakt van de eerste schermen. Hiermee wou ik beginnen met een mobile scherm, omdat het makkelijker is om naar desktop te gaan en het eventueel minder tijd gaat kosten aan het begin zodra ik ga beginnen met code. Ik heb daarbij ook een een versie gemaakt met kleuren om mij een iets beter beeld te geven. 
 
 In de design wil ik een toegankelijkheid knop gaan gebruiken, zodat alles in 1 opslag makkelijk aan te klikken/drukken is.
@@ -38,6 +41,15 @@ Als default van de achtergrond wilde ik het ook gelijk op darkmode zetten, zodat
 <img width="944" alt="Scherm­afbeelding 2024-05-16 om 13 58 24" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/3176abeb-20e2-48e3-9af8-559faeb47381">
 
 <img width="856" alt="Scherm­afbeelding 2024-05-16 om 13 57 37" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/1cd465bb-869d-4ec2-b00d-03617970ab35">
+
+
+### Designs van de pages
+
+<img width="606" alt="Scherm­afbeelding 2024-06-11 om 16 35 26" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/596460a1-4fa9-44c4-9748-31de04bcaea8">
+
+<img width="309" alt="Scherm­afbeelding 2024-06-11 om 16 36 32" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/9faa6144-da19-463c-871b-8aa5a45b2c74">
+
+
 
 ## Design van de cards
 <img width="1401" alt="Scherm­afbeelding 2024-05-31 om 09 33 30" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/66f2a996-e254-4fed-aeb0-81b50e1c6f29">
@@ -75,6 +87,8 @@ Tijdens het coderen had ik moeite om de skills responsive te krijgen. De items m
 
 Met deze code van chatgpt heb ik de boxes kunnen laten resizen, zodat ze op elke grootte van de window een beetje wobblen. Dit maakt het iets interessanter om naar de cards te kijken als je ze gaat resizen. Ik heb dan ook de cards naar twee cards gezet zodra je ze naar een nog kleiner scherm gaat resizen. 
 
+
+
 ## Forms
 
 
@@ -91,8 +105,12 @@ Met de forms heb ik ook met behulp van youtube video's geprobeerd om iets te mak
 Voor nu ziet de design er dan ook zo uit. Ik wil dan ook fout meldingen toevoegen zodra je een invul veld bent vergeten. 
 
 
+## Banner
+
+<img width="715" alt="Scherm­afbeelding 2024-06-07 om 15 09 47" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/77967f0e-8024-4def-a93a-8199dc6a045a">
 
 ### Bronnen
+<img width="1431" alt="Scherm­afbeelding 2024-06-07 om 15 09 57" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/b1a10a8c-640a-4104-932a-2d78f85310a1">
 
 * Dropshadow - https://www.w3schools.com/css/css3_shadows.asp
 * Form video - https://www.youtube.com/watch?v=Pcrd_ObbScs
