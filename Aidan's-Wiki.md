@@ -88,7 +88,7 @@ Toen ik dit ging coderen ging ik maar wat uitproberen met hoe de boxen zouden ga
 
 
 
-### Card design v2
+### Cards v2
 
 <img width="585" alt="Scherm­afbeelding 2024-05-31 om 14 06 46" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/5f3b1434-2dde-480d-8b0b-b9ec99ec5784">
 
@@ -109,7 +109,9 @@ Hier wou ik een onderscheid maken tussen de naam en de skills van de trainer.
 
 <img width="801" alt="Scherm­afbeelding 2024-06-01 om 20 15 11" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/3c4e8b02-4df1-4af4-ae82-cd512e239197">
 
-Ik wou op de overzichts pagina het mogelijk maken dat je kan filteren op een trainer. Hiervoor heb ik een searchbar gebruikt met list.js. Ik ben hiervoor gaan kijken tussen de lessen en vond daarvoor toen de code. Al snel was een een filter functie werkend.
+Ik wou op de overzichts pagina het mogelijk maken dat je kan filteren op een trainer. Hiervoor heb ik een searchbar gebruikt met **list.js.** Ik ben hiervoor gaan kijken tussen de lessen en vond daarvoor toen de code. Al snel was een een filter functie werkend.
+
+Het enige probleem was dat de span een raar wit randje kreeg. Dit kwam doordat de styling van de navbar ging combineren met de styling van de span waar de naam in zat. Hiervoor moest ik dan de styling in de code van Raha specifieker maken, zodat het alleen de hamburger menu zou gaan targeten.
 
 
 ### Cards v3
@@ -161,7 +163,7 @@ Na een feedback gesprek zijn we eruit gekomen dat we op de detail pagina geen fo
 
 ## Week 5 
 
-### Banner
+### Banner v1
 
 Via een youtube video heb ik deze banner kunnen maken. 
 
