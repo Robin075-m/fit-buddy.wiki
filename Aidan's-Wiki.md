@@ -79,9 +79,8 @@ De skills van de personal trainer wou ik ook duidelijk aangeven, zodat mensen ge
 ![Scherm­afbeelding 2024-06-13 om 19 12 06](https://github.com/Robin075-m/fit-buddy/assets/150928246/37f1e4b2-b1ca-4de1-b808-2af5ffcd6849)
 
 ## Design van de cards
+
 <img width="1401" alt="Scherm­afbeelding 2024-05-31 om 09 33 30" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/66f2a996-e254-4fed-aeb0-81b50e1c6f29">
-
-
 
 Toen ik dit ging coderen ging ik maar wat uitproberen met hoe de boxen zouden gaan staan. Ik wou nog geen styling toevoegen, omdat we nog niet helemaal uit waren over het kleurgebruik. Om de kaarten er wat uit te laten springen heb ik een background met een linear gradient toegevoegd. Na afloop heb ik de achtergrond weggehaald, want ik vond dat de kleuren niet goed samenwerkten. Ik denk ook dat het gebruik van de paarse gradient iets too much zou zijn. 
 
@@ -90,8 +89,16 @@ Toen ik dit ging coderen ging ik maar wat uitproberen met hoe de boxen zouden ga
 
 <img width="597" alt="Scherm­afbeelding 2024-05-31 om 14 06 49" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/4faacff4-14bc-4049-9cd3-0021998f892f">
 
+Via een codepen die Raha met mij heeft gedeelt heb ik een leuk en interactieve design kunnen maken. Hierbij heb ik ook nog geen styling toegepast, want ik wist niet wat het best hierbij zou passen.
 
-Via een codepen die Raha met mij heeft gedeelt heb ik een leuk en interactieve design kunnen maken. Hierbij heb ik ook nog geen styling toegepast, want ik wist niet wat het best hierbij zou passen. 
+**link naar de codepen: https://codepen.io/seyedi/pen/zYoeLEv**
+
+De aanpassingen die ik aan de codepen heb gemaakt zijn:
+* Ik heb i.p.v een description plaats voor de skills gemaakt. Zodra je over de cards heen hovert dan kan je gelijk een overzicht krijgen van de skills van een trainer
+* Ik heb de curves weggelaten, want ik vond het niet passen binnen onze stijl
+* i.p.v een tijd heb ik data erbij gezet, zodat je ziet wanneer een trainer beschikbaar is.
+
+
 
 Met css heb ik de de overzicht van de skills naar boven laten komen.
 Hiervoor was het idee dan ook dat je een makkelijk overzicht krijgt van de skills die een trainer heeft.
