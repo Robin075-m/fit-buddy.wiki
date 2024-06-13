@@ -66,11 +66,14 @@ Ons idee was met behulp van online inspiratie om een login en signup in de zelfd
 
 In week vijf had ik een beginnetje gemaakt met de back-end voor de login & signup met behulp van een tutorial (https://www.youtube.com/watch?v=O5kh3sTVSvA&list=LL&index=4). In de tutorial maakte ze gebruik van `Mongoose`. Buiten dat ik de login en signup volledig werkend had gekregen keek ik verder hoe ik met behulp van mongoose de rest van de website kon maken. Helaas was hier weinig tot onduidelijke bronnen van waardoor ik tóch terug ben gestapt naar de documentatie van `MongoDB`. Hier was veel documentatie over te vinden op Youtube en de MongoDB documentatie pagina zelf.
 
-![login](https://github.com/Robin075-m/fit-buddy/assets/71768780/bcf0066f-83aa-410d-988b-625e8624c17c)
 De login JS.
 
-![logout](https://github.com/Robin075-m/fit-buddy/assets/71768780/425095dd-8843-41e7-a00e-46bb23f1c73d)
+![login](https://github.com/Robin075-m/fit-buddy/assets/71768780/bcf0066f-83aa-410d-988b-625e8624c17c)
+
 De log out JS.
 
-![register](https://github.com/Robin075-m/fit-buddy/assets/71768780/e4cd851e-02e8-4cdb-a640-09c46bca6d20)
+![logout](https://github.com/Robin075-m/fit-buddy/assets/71768780/425095dd-8843-41e7-a00e-46bb23f1c73d)
+
 De register JS.
+
+![register](https://github.com/Robin075-m/fit-buddy/assets/71768780/e4cd851e-02e8-4cdb-a640-09c46bca6d20)
