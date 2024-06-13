@@ -121,14 +121,58 @@ Voor nu ziet de design er dan ook zo uit. Ik wil dan ook fout meldingen toevoege
 
 ### Banner
 
+Via een youtube video heb ik deze banner kunnen maken. 
+
+Ik vond dit perfect bij FitBuddy passen, omdat het dynamisch is. In de kaarten zou je kunnnen zien wat er allemaal te doen is via Fitbuddy. 
+
 <img width="715" alt="Scherm­afbeelding 2024-06-07 om 15 09 47" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/77967f0e-8024-4def-a93a-8199dc6a045a">
+
+Ik had 1 van de kaarten het probleem dat die niet werd laten zien. In de code was het probleem dan ook, dat de image niet goed ingeladen was, waardoor het niet werd laten zien. 
+
+<img width="1431" alt="Scherm­afbeelding 2024-06-07 om 15 09 57" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/b1a10a8c-640a-4104-932a-2d78f85310a1">
+
+Tijdens het coderen had ik het probleem dat de navbar constant achter alle elementen bleef staan. Ik had geprobeerd op een aantal manieren die naar boven te krijgen. 1 manier daarvan was het gebruik van z-index. Met behulp van Sara kregen we het voor elkaar dat de navbar boven alle elementen is gekomen. 
 
 ## Week 6 
 
+<img width="724" alt="Scherm­afbeelding 2024-06-12 om 19 51 52" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/fff1db3e-aec9-449d-9a31-173213c2d9b9">
 
+<img width="496" alt="Scherm­afbeelding 2024-06-10 om 18 22 14" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/4115450f-630a-475b-93fc-ddebd8304674">
+
+<img width="1352" alt="Scherm­afbeelding 2024-06-09 om 20 48 07" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/2369a31c-66f0-4c01-a1a8-114c54e91416">
+
+<img width="462" alt="Scherm­afbeelding 2024-06-11 om 16 40 20" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/5d606bef-b9e8-4374-8a10-7986ec7cc7de">
+
+Ik heb simpele cards gemaakt die iets meer konden vertellen over FitBuddy. Hierdoor vond ik het uiteindelijk heel erg leuk om met grids te spelen, en ben die dan ook op meerdere elementen gaan toepassen om op bepaalde plekken het veel meer responsive te krijgen. Ik had dan hier vooral moeite om de boxes op een vaste staat te krijgen, dus heb ik vaak width: 100% gebruikt om de ruimte in width op te gaan vullen. 
+
+### Trainer profiel
+
+<img width="522" alt="Scherm­afbeelding 2024-06-06 om 20 07 00" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/436efbe9-95d7-4f01-b148-7c39f0b2d589">
+<img width="491" alt="Scherm­afbeelding 2024-06-06 om 20 07 04" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/3ea5720e-3de2-4dc7-ad22-a03144639066">
+
+Dit is uiteindelijk de eerste versie geworden van het profiel overzicht. Hierbij wou ik alle overzicht houden op de skills en profiel foto, want daar gaan mensen hun keuze op baseren. 
+
+<img width="445" alt="Scherm­afbeelding 2024-06-12 om 16 21 16" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/485f5397-8b11-4150-b0d0-52279000d80e">
+
+Dit is uiteindelijk de eerste versie geworden van het profiel overzicht. Hier wou ik alle informatie aan de rechterkant van het scherm hebben, zodat het allemaal overzichtelijk te zien was. Hier was ik even aan het uitzoeken hoe ik alle boxes met informatie moest gaan schrijven, zodat de code zou kloppen met hoe ik het wou gaan designen. Ik ben dan ook hier gestart op een mobile screen. 
+
+<img width="495" alt="Scherm­afbeelding 2024-06-12 om 16 45 17" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/cddebeae-39f0-49e2-aee3-0bcf6367b4a8">
+
+het design begon op dit moment iets meer overzicht te krijgen. Aan de hand van de strepen gesectioned zodat je in principe gelijk naar de contact informatie zou kunnen kijken als je dat wou. 
+
+
+<img width="477" alt="Scherm­afbeelding 2024-06-12 om 16 46 57" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/6042aa58-91e1-430d-b7c7-94036c656dd7">
+Ik vond het niet logisch dat leeftijd en geslacht bij contact informatie zou komen. Dus heb ik dat bij de trainer profile gezet. 
+
+
+<img width="724" alt="Scherm­afbeelding 2024-06-12 om 19 51 52" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/a1decff3-6dab-4e25-8
+
+![Uploading Scherm­afbeelding 2024-06-12 om 20.23.25.png…]()
+65d-f5f0c0a5afcd">
+
+Ik had moeite met hoe ik het trainer profiel wou gaan designen. Ik had als idee in mijn hoofd dat de profielfoto in een cirkel zou komen. Ik 
 
 ### Bronnen
-<img width="1431" alt="Scherm­afbeelding 2024-06-07 om 15 09 57" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/b1a10a8c-640a-4104-932a-2d78f85310a1">
 
 * Dropshadow - https://www.w3schools.com/css/css3_shadows.asp
 * Form video - https://www.youtube.com/watch?v=Pcrd_ObbScs
