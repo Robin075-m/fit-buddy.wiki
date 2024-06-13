@@ -115,3 +115,8 @@ Overzicht/server.js
 Overzicht.ejs
 ![overzicht-html](https://github.com/Robin075-m/fit-buddy/assets/71768780/2812cdf9-ea86-4f58-9e85-d2a184b7a24a)
 
+Als laatst had ik een authenticatie gemaakt waar bezoekers alleen bepaalde pagina's kunnen zien indien ze ingelogd zijn. Zo niet worden ze geredirect naar de login pagina.
+
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/b9adaead-ba42-45fe-8159-ec36573a3a32)
+
+Indien de gebruiker een session heeft, heeft de gebruiker toegang. Zo niet, word hij/zij doorverwezen naar `login`. Met `ensureAuthenticated` kan ik bij elke app.get gemakkelijk de functie neerzetten indien niet-ingelogde gebruikers geen toegang horen te hebben tot die pagina.
