@@ -4,14 +4,17 @@ Wat heeft Aidan allemaal gemaakt en onderzocht?
 
 
 ## Week 1
-### Form maken
 
-Om weer te oefenen met code heb ik geprobeerd een calculator, tetris en boter kaas en eieren te maken. De calculator is gelukt, alleen was ik met de BKE niet meer verder gegaan en kreeg ik mijn tetris code niet meer werkend. 
+### Oefenen code
 
 <img width="407" alt="Scherm­afbeelding 2024-05-17 om 09 51 02" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/7961b4a7-5aa8-43a3-8221-3960886f25aa">
 
 <img width="924" alt="Scherm­afbeelding 2024-05-17 om 09 47 55" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/0e615f9d-f608-4590-a450-e547b691c08c">
+
+
+Om weer te oefenen met code heb ik geprobeerd een calculator, tetris en boter kaas en eieren te maken. De calculator is gelukt, alleen was ik met de BKE niet meer verder gegaan en kreeg ik mijn tetris code niet meer werkend. 
  
+
 
 Met behulp van de video in de bron heb ik een form gemaakt. Ik heb er een image aan de achtergrond toegevoegd met background. Om het helemaal te laten fitten met de site heb ik background-size cover gebruikt.
 
@@ -162,13 +165,13 @@ het design begon op dit moment iets meer overzicht te krijgen. Aan de hand van d
 
 
 <img width="477" alt="Scherm­afbeelding 2024-06-12 om 16 46 57" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/6042aa58-91e1-430d-b7c7-94036c656dd7">
+
+
 Ik vond het niet logisch dat leeftijd en geslacht bij contact informatie zou komen. Dus heb ik dat bij de trainer profile gezet. 
 
 
 <img width="724" alt="Scherm­afbeelding 2024-06-12 om 19 51 52" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/a1decff3-6dab-4e25-8
 
-![Uploading Scherm­afbeelding 2024-06-12 om 20.23.25.png…]()
-65d-f5f0c0a5afcd">
 
 Ik had moeite met hoe ik het trainer profiel wou gaan designen. Ik had als idee in mijn hoofd dat de profielfoto in een cirkel zou komen. Ik 
 
