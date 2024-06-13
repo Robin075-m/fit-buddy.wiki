@@ -46,3 +46,18 @@ In week 4 begonnen wij om langzamerhand een beginnetje te maken aan ons concept 
 
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/b0591255-ef78-4fb9-9253-46a99d4bf13e)
 
+Vervolgens hebben ik met behulp van Danny's tip dit in de `Github Projects` toegevoegd en Raha & Aidan uitgenodigd zodat zij hier ook eventueel kaarten en to do's toe te voegen.
+
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/37267238-1e53-41fb-aa26-b362f9b2f7dd)
+
+*Feedback sessie week 3*
+
+In de feedback sessie hebben wij de wireframes en de mogelijkheden er van besproken. 
+
+- Login & Signup design:
+
+Ons idee was met behulp van online inspiratie om een login en signup in de zelfde pagina te implementeren waardoor je makkelijk kon switchen als je al of geen account had. Dit was met mijn expertise nét iets te lastig en overzichtelijk hoe ik dit ging aanpakken en besloten we het in aparte pagina's neer te zetten.
+
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/5572808a-a1f9-4ca4-a86a-1a9a3bf8e8af)
+
+- Agenda: Om een agenda te realiseren waren een aantal functies nodig. Een gezamenlijke of individuele agenda waar bij gebruikers kunnen zien wanneer de trainers beschikbaar zijn om een afspraak in te plannen. We hadden besloten dat wij dit als `could have` konden maken wanneer we de basis al hadden en nog tijd over hebben.
