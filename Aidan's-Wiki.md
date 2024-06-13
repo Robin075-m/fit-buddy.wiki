@@ -136,15 +136,21 @@ Met deze code van chatgpt heb ik de boxes kunnen laten resizen, zodat ze op elke
 
 ## Forms
 
-### Vorm v1
+### Form v1
 
 <img width="452" alt="Scherm­afbeelding 2024-06-05 om 19 41 10" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/0756b7cd-ec7d-44be-b5ee-0ce0bdff73b2">
 
+Dit is de eerste form die ik begon te maken met behulp van een youtube video. Ik wou een bepaalde design, maar ik had eerst nog een soort reference nodig voor mezelf om te zien hoe ik form moes maken. Met behulp van deze video is het ongeveer gelukt, maar na een tijd ging het fout, omdat ik waarschijnlijk iets verkeerd had gedaan met het correct zetten van de volgorde van mijn html, waardoor ik in de war raakte. 
+Omdat het me niet lukte ging ik proberen een ander filmpje te gebruiken om toch een form te maken
+
+**link naar de youtubevideo: https://youtu.be/rpujWVkmiPE?si=8f9UYM0zi-bTCXYN**
+
+### Form v2
 <img width="580" alt="Scherm­afbeelding 2024-06-05 om 21 15 10" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/d1a0caf0-410b-4d16-85a6-b97750ecbd8d">
 
-(mobile)
+De Tweede form was gelukt, wel simpel gemaakt, maar het was precies wat ik zocht. Deze form gaf me een soort kickstart om echt goed te gaan letten op responsiveness
 
-Met de forms heb ik ook met behulp van youtube video's geprobeerd om iets te maken. De eerste versie was helemaal mislukt, ik denk omdat er iets mis ging met de grid. Ik heb hierna dan ook gelijk een nieuw filmpje opgezocht die een form design iets duidelijker ging uitleggen. Hierbij heb ik het ook nog simpel gehouden, zodat ik een iets duidelijker beeld krijg van hoe de design eruit ziet. Ik was ook niet helemaal blij met dat er een random image, locatie en telefoon nummer tussen zou gaan zitten, dus die elementen heb ik uiteindelijk helemaal weggelaten.
+###form v3
 
 <img width="491" alt="Scherm­afbeelding 2024-06-06 om 20 07 04" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/49e1fb84-8568-4a1c-a1a9-56fd2bf9aac6">
 
