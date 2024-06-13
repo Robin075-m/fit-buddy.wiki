@@ -112,7 +112,7 @@ Hier wou ik een onderscheid maken tussen de naam en de skills van de trainer.
 Ik wou op de overzichts pagina het mogelijk maken dat je kan filteren op een trainer. Hiervoor heb ik een searchbar gebruikt met list.js. Ik ben hiervoor gaan kijken tussen de lessen en vond daarvoor toen de code. Al snel was een een filter functie werkend.
 
 
-### Form v3
+### Cards v3
 
 <img width="1355" alt="Scherm­afbeelding 2024-06-02 om 20 03 21" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/de85c32b-2a96-4936-a746-1da57077879a">
 
@@ -136,6 +136,8 @@ Met deze code van chatgpt heb ik de boxes kunnen laten resizen, zodat ze op elke
 
 ## Forms
 
+### Vorm v1
+
 <img width="452" alt="Scherm­afbeelding 2024-06-05 om 19 41 10" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/0756b7cd-ec7d-44be-b5ee-0ce0bdff73b2">
 
 <img width="580" alt="Scherm­afbeelding 2024-06-05 om 21 15 10" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/d1a0caf0-410b-4d16-85a6-b97750ecbd8d">
@@ -147,6 +149,8 @@ Met de forms heb ik ook met behulp van youtube video's geprobeerd om iets te mak
 <img width="491" alt="Scherm­afbeelding 2024-06-06 om 20 07 04" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/49e1fb84-8568-4a1c-a1a9-56fd2bf9aac6">
 
 Voor nu ziet de design er dan ook zo uit. Ik wil dan ook fout meldingen toevoegen zodra je een invul veld bent vergeten. 
+
+Na een feedback gesprek zijn we eruit gekomen dat we op de detail pagina geen form willen, omdat het op back end vlak moeilijk wordt. Hiervoor in de plaats gaan we de contact gegevens onder de pagina neer zetten.
 
 
 ## Week 5 
