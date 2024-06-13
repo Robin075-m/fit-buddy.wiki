@@ -80,10 +80,15 @@ De skills van de personal trainer wou ik ook duidelijk aangeven, zodat mensen ge
 
 ## Design van de cards
 
+### Cards v1
+
 <img width="1401" alt="Scherm­afbeelding 2024-05-31 om 09 33 30" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/66f2a996-e254-4fed-aeb0-81b50e1c6f29">
 
 Toen ik dit ging coderen ging ik maar wat uitproberen met hoe de boxen zouden gaan staan. Ik wou nog geen styling toevoegen, omdat we nog niet helemaal uit waren over het kleurgebruik. Om de kaarten er wat uit te laten springen heb ik een background met een linear gradient toegevoegd. Na afloop heb ik de achtergrond weggehaald, want ik vond dat de kleuren niet goed samenwerkten. Ik denk ook dat het gebruik van de paarse gradient iets too much zou zijn. 
 
+
+
+### Card design v2
 
 <img width="585" alt="Scherm­afbeelding 2024-05-31 om 14 06 46" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/5f3b1434-2dde-480d-8b0b-b9ec99ec5784">
 
@@ -98,12 +103,6 @@ De aanpassingen die ik aan de codepen heb gemaakt zijn:
 * Ik heb de curves weggelaten, want ik vond het niet passen binnen onze stijl
 * i.p.v een tijd heb ik data erbij gezet, zodat je ziet wanneer een trainer beschikbaar is.
 
-
-
-Met css heb ik de de overzicht van de skills naar boven laten komen.
-Hiervoor was het idee dan ook dat je een makkelijk overzicht krijgt van de skills die een trainer heeft.
-
-
 <img width="640" alt="Scherm­afbeelding 2024-06-01 om 19 19 40" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/afb98429-003c-4f95-99e0-10a05f24413a">
 
 Hier wou ik een onderscheid maken tussen de naam en de skills van de trainer. 
@@ -113,20 +112,29 @@ Hier wou ik een onderscheid maken tussen de naam en de skills van de trainer.
 Ik wou op de overzichts pagina het mogelijk maken dat je kan filteren op een trainer. Hiervoor heb ik een searchbar gebruikt met list.js. Ik ben hiervoor gaan kijken tussen de lessen en vond daarvoor toen de code. Al snel was een een filter functie werkend.
 
 
+### Form v3
 
 <img width="1355" alt="Scherm­afbeelding 2024-06-02 om 20 03 21" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/de85c32b-2a96-4936-a746-1da57077879a">
 
-Tijdens het coderen had ik moeite om de skills responsive te krijgen. De items met de skills bleven constant te groot. Uiteindelijk dacht ik van "Wat als ik nou een scroll functie zou toevoegen". Aan de hand van de scroll functie werd het al een stuk beter om door de skills heen te gaan. Dit heb ik met behulp van chatgpt w3schools kunnen doen.
+
+Hier is de 3e versie van de card. Ik had nog niet echt styling toegepast, want ik wist nog niet zeker welke font en kleuren ik wilde toepassen om alles duidelijker te maken. 
+
+Tijdens het coderen had ik moeite om de skills responsive te krijgen. De items met de skills bleven constant te groot. Uiteindelijk dacht ik van "Wat als ik nou een scroll functie zou toevoegen". Aan de hand van de scroll functie werd het al een stuk beter om door de skills heen te gaan. Dit heb ik met behulp van chatgpt en stackoverflow kunnen doen.
+
+**Link naar de scroll functie: https://stackoverflow.com/questions/2836827/how-do-you-add-a-scroll-bar-to-a-div**
 
 
 <img width="789" alt="Scherm­afbeelding 2024-06-02 om 20 52 15" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/c8183516-8204-4777-aa87-0fd464b7fa35">
 
 Met deze code van chatgpt heb ik de boxes kunnen laten resizen, zodat ze op elke grootte van de window een beetje wobblen. Dit maakt het iets interessanter om naar de cards te kijken als je ze gaat resizen. Ik heb dan ook de cards naar twee cards gezet zodra je ze naar een nog kleiner scherm gaat resizen. 
 
-
+**Skill geleerd**
+* Het gebruik van transform: translateY(x); Om de positie van het object op de Y as aan te passen
+* Begonnen met het toepassen van kleuren/objecten in de root
+* Vaker het gebruik van width:100%; 
+* Met javascript de kaarten laten bewegen zodra de window wordt geresized
 
 ## Forms
-
 
 <img width="452" alt="Scherm­afbeelding 2024-06-05 om 19 41 10" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/0756b7cd-ec7d-44be-b5ee-0ce0bdff73b2">
 
