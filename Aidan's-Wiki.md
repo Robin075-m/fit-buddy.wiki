@@ -152,7 +152,7 @@ Omdat het me niet lukte ging ik proberen een ander filmpje te gebruiken om toch 
 
 De Tweede form was gelukt, wel simpel gemaakt, maar het was precies wat ik zocht. Deze form gaf me een soort kickstart om echt goed te gaan letten op responsiveness
 
-###form v3
+### Form v3
 
 <img width="491" alt="Scherm­afbeelding 2024-06-06 om 20 07 04" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/49e1fb84-8568-4a1c-a1a9-56fd2bf9aac6">
 
@@ -161,13 +161,23 @@ Voor nu ziet de design er dan ook zo uit. Ik wil dan ook fout meldingen toevoege
 Na een feedback gesprek zijn we eruit gekomen dat we op de detail pagina geen form willen, omdat het op back end vlak moeilijk wordt. Hiervoor in de plaats gaan we de contact gegevens onder de pagina neer zetten.
 
 
-## Week 5 
+# Week 5 
+
+## Banners 
 
 ### Banner v1
 
 Via een youtube video heb ik deze banner kunnen maken. 
 
-Ik vond dit perfect bij FitBuddy passen, omdat het dynamisch is. In de kaarten zou je kunnnen zien wat er allemaal te doen is via Fitbuddy. 
+Ik vond dit perfect bij FitBuddy passen dit kwam door
+* De dynamische cards die afspeelde, dit gaf een soort fit gevoel
+* Je kan makkelijk de cards aanpassen naar de workout waar mensen aan werken
+* Het zou voor mij een challenge zijn om te gaan coderen.
+
+De youtube video heb ik gelukkig makkelijk stap voor stap kunnen volgen. 
+
+Ik heb dit kunnen leren aan de hand van deze video:
+ 
 
 <img width="715" alt="Scherm­afbeelding 2024-06-07 om 15 09 47" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/77967f0e-8024-4def-a93a-8199dc6a045a">
 
@@ -177,7 +187,7 @@ Ik had 1 van de kaarten het probleem dat die niet werd laten zien. In de code wa
 
 Tijdens het coderen had ik het probleem dat de navbar constant achter alle elementen bleef staan. Ik had geprobeerd op een aantal manieren die naar boven te krijgen. 1 manier daarvan was het gebruik van z-index. Met behulp van Sara kregen we het voor elkaar dat de navbar boven alle elementen is gekomen. 
 
-## Week 6 
+# Week 6 
 
 <img width="724" alt="Scherm­afbeelding 2024-06-12 om 19 51 52" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/fff1db3e-aec9-449d-9a31-173213c2d9b9">
 
