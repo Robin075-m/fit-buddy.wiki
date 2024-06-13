@@ -50,7 +50,7 @@ Vervolgens hebben ik met behulp van Danny's tip dit in de `Github Projects` toeg
 
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/37267238-1e53-41fb-aa26-b362f9b2f7dd)
 
-*Feedback sessie week 3*
+## **Feedback sessie week 3**
 
 In de feedback sessie hebben wij de wireframes en de mogelijkheden er van besproken. 
 
