@@ -39,3 +39,10 @@ In de derde les heb ik dit kunnen realiseren om een sample database aan te maken
 }`
 
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/d31bed93-0fb1-42ec-8fac-8ec29acaa377)
+
+# Week 4
+
+In week 4 begonnen wij om langzamerhand een beginnetje te maken aan ons concept met behulp van de wireframes en de besloten designs, functies van onze Fitbuddy webapplicatie. Wij hadden een meeting ingepland via `Discord` om alle taken te verdelen onder ons drie. Dit natuurlijk aan de hand van wie de frontend of backend of eventueel beide op zich heeft genomen. Vóór de meeting had ik met behulp van AdobeXd een opzetje van een overzichtelijke planning gemaakt waarbij we ons naam bij de desbetreffende taak konden slepen ter verduidelijk wie wat doet.
+
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/b0591255-ef78-4fb9-9253-46a99d4bf13e)
+
