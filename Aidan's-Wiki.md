@@ -3,7 +3,8 @@
 Wat heeft Aidan allemaal gemaakt en onderzocht?
 
 
-## Form maken
+## Week 1
+### Form maken
 
 Om weer te oefenen met code heb ik geprobeerd een calculator, tetris en boter kaas en eieren te maken. De calculator is gelukt, alleen was ik met de BKE niet meer verder gegaan en kreeg ik mijn tetris code niet meer werkend. 
 
@@ -28,7 +29,9 @@ Learn Express JS In 35 Minutes - https://www.youtube.com/watch?v=SccSCuHhOw0&t=5
 > 
 
 
-## Begin van de design
+
+
+## Week 4
 
 
 ### Onderzoek
@@ -48,7 +51,6 @@ Als default van de achtergrond wilde ik het ook gelijk op darkmode zetten, zodat
 <img width="606" alt="Scherm­afbeelding 2024-06-11 om 16 35 26" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/596460a1-4fa9-44c4-9748-31de04bcaea8">
 
 <img width="309" alt="Scherm­afbeelding 2024-06-11 om 16 36 32" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/9faa6144-da19-463c-871b-8aa5a45b2c74">
-
 
 
 ## Design van de cards
@@ -105,7 +107,9 @@ Met de forms heb ik ook met behulp van youtube video's geprobeerd om iets te mak
 Voor nu ziet de design er dan ook zo uit. Ik wil dan ook fout meldingen toevoegen zodra je een invul veld bent vergeten. 
 
 
-## Banner
+## Week 5 
+
+### Banner
 
 <img width="715" alt="Scherm­afbeelding 2024-06-07 om 15 09 47" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/77967f0e-8024-4def-a93a-8199dc6a045a">
 
