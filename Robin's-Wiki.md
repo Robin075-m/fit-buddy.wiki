@@ -40,6 +40,11 @@ In de derde les heb ik dit kunnen realiseren om een sample database aan te maken
 
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/d31bed93-0fb1-42ec-8fac-8ec29acaa377)
 
+Voor de team had ik toegewezen om Fork te gebruiken voor github. Dit is een makkelijke manier om je local changes te committen met een message en te pushen en toekomstige merges op te lossen. Ook is dit handig om te backtracken en in te zien wat de vorige aanpassingen waren en dat je toekomstige merges kan voorkomen.
+
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/326351e5-976d-4add-a210-89d0bac84a13)
+Fork
+
 # Week 4
 
 In week 4 begonnen wij om langzamerhand een beginnetje te maken aan ons concept met behulp van de wireframes en de besloten designs, functies van onze Fitbuddy webapplicatie. Wij hadden een meeting ingepland via `Discord` om alle taken te verdelen onder ons drie. Dit natuurlijk aan de hand van wie de frontend of backend of eventueel beide op zich heeft genomen. Vóór de meeting had ik met behulp van AdobeXd een opzetje van een overzichtelijke planning gemaakt waarbij we ons naam bij de desbetreffende taak konden slepen ter verduidelijk wie wat doet.
@@ -77,3 +82,9 @@ De log out JS.
 De register JS.
 
 ![register](https://github.com/Robin075-m/fit-buddy/assets/71768780/e4cd851e-02e8-4cdb-a640-09c46bca6d20)
+
+Met behulp van chatGPT en de MongoDB manual (https://www.mongodb.com/docs/manual/tutorial/insert-documents/) heb ik inspiratie op kunnen doen hoe ik het geïmplementeerd kreeg.
+
+# Week 6
+
+In week 6 zijn de frontenders gestart met het maken van alle pagina's dus kon ik pas hier mee aan de slag wanneer de opzet was gemaakt en gepushed.
