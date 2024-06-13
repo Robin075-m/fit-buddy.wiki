@@ -97,7 +97,7 @@ De styling had ik niet al te veel aandacht aan te geven omdat dit vrij straight 
 
 Hier zie je de front end van de `Mijn Profiel` pagina waar je al je gegevens in kan zien. Voorheen kreeg je de profiel foto niet te zien. Dit omdat ik de path naar de uploads map niet goed verwezen had. Dit had ik later in week 8 kunnen fixen. Daar naast had ik een probleem dat de username, naam en email als null werden geupdate in de database na ik de nieuwe wachtwoord had opgeslagen. Dit kwam simpelweg omdat ik de fields op `disabled` had staan waardoor de velden als leeg gezien worden. Dit had ik onderzocht en kwam ik tot de conclusie dat ik de text fields op `read-only` moest zetten. Hiermee was dit opgelost en werkte de `mijn profiel` pagina volledig als behoren.
 
-## **Feedback week 6
+## **Feedback week 6**
 
 In week 6 was er vrij weinig feedback te geven naar elkaar. De frontenders stemden alleen met elkaar af was de beste ontwerp keuzes zullen zijn en waar ze hun prioriteiten op moesten leggen. Ik gaf aan om aan de overzichtspagina te beginnen zodra het opzetje af was.
 
@@ -120,3 +120,7 @@ Als laatst had ik een authenticatie gemaakt waar bezoekers alleen bepaalde pagin
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/b9adaead-ba42-45fe-8159-ec36573a3a32)
 
 Indien de gebruiker een session heeft, heeft de gebruiker toegang. Zo niet, word hij/zij doorverwezen naar `login`. Met `ensureAuthenticated` kan ik bij elke app.get gemakkelijk de functie neerzetten indien niet-ingelogde gebruikers geen toegang horen te hebben tot die pagina.
+
+## **Feedback week 7**
+
+Bij de feedback van week 7 wilde ik het hebben over de data die we hebben voor de trainers en users. Het was voor mij niet logisch om de gebruiker vele data op te vragen. Dit om onnodige gevoelige data op te slaan van de gebruiker en het niet relevant is om informatie te vragen over sportcategorieën, de niveau en beperking. Dit omdat de gebruiker dit later bij de filters al gaat aanpassen en het dubbel werk zou veroorzaken. Dit had ik voorgelegd met het team en vonden zij het oké om de overbodige data weg te laten. 
