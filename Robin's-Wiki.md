@@ -24,46 +24,12 @@ Met behulp van geavanceerde algoritmen en een intuïtieve interface, maakt FitBu
 
 Het gebruik van FitBuddy is eenvoudig: maak een account aan, geef jouw fitnessdoelen aan en laat FitBuddy de rest doen. Met zijn slimme matchingsysteem ontvang je binnen enkele seconden een lijst met trainers die perfect bij jou passen.
 
-Waar wacht je nog op? Begin vandaag nog aan jouw fitnessreis met FitBuddy en bereik jouw doelen sneller dan ooit tevoren!
+# Week 3
 
-# Competenties
+In week 3 heb ik een beginnetje gemaakt aan de structuur van het project samen met Aidan. Met behulp van `npm init` `npm i express` hadden wij de starting modules die we nodig hadden om te beginnen met het project. De views, stylesheets, images & scripts zaten op de juiste plek en was gepushed in de main branch. 
 
-**A. Oriënteren en Begrijpen**
+In de tweede les van week 3 was het de taak om een beginnetje te maken met `mongodb`. Dit was voor mij nog best vaag hoe dit in zijn werk ging. Ik heb wat tutorials opgezocht die ik thuis kon bestuderen om er al een beginnetje aan te maken.
 
-..
+In de derde les heb ik dit kunnen realiseren om een sample database aan te maken in de `Mongo Compass` App met een table genaamd `users`. Het importeren van een JSON file vanuit mijn eigen expertise. Ik was blij met het resultaat dat ik een werkende database had. Dit kon ik later realiseren in een complete database met meerdere tabellen en verbonden data.
 
-**B. Verbeelden en Conceptualiseren**
-
-Ik vertaalde wat fictieve gebruikers in onze app nuttig zouden vinden en verbeelde dit in een concept samen met mijn team.
-
-**C. Prototypen en Uitwerken**
-
-Samen met het team hebben wij ons al verbeeld hoe onze app er ongeveer uit zal zien. Dit deden we door onder andere data die de gebruiker zouden bevatten en op basis daar van een prototype uit te werken.
-
-**D. Evalueren**
-
-..
-
-**E. Samen Ontwerpen**
-
-Ik gaf en kreeg nuttige feedback en gebruikte die om het project beter te maken. Ik werkte goed samen in een team, kende verschillende rollen en taken, en hielp effectief mee aan het project.
-
-**Competentie: Verbeelden en conceptualiseren**
-
-Bij het bedenken van de back-end van ons concept hebben wij vooraf een lijst gemaakt met de benodigdheden om ons website tot werking te krijgen.
-
-![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/48fcb49c-bce9-49e7-a8c8-eba3dd428d46)
-
-Hier hadden we bedacht welke data wij bijvoorbeeld nodig hadden voor de gebruiker die uiteindelijk zal matchen met de Personal trainer. Dit zijn data die het zoeken van de perfecte trainer zal vergemakkelijken en de evt. de meest relevante personal trainers boven aan zal zetten.
-
-Voor de data van de sporter waren er belangrijke data die de filters zullen ondersteunen die de trainer en de sporter zal koppelen voor meer relevante zoekresultaten. Fitness doelen zijn daar één van.
-
-Filters zijn erg belangrijk voor het vinden van jouw perfecte trainer en vonden wij het van belang om hier ook al direct aan de hand van de data, de soorten filters te bedenken. De taal, wat nodig is bij niet Nederlands sprekende personal trainers of de sporters. Of de persoon buiten de deuren van de sportschool wilt sporten (denk aan bootcamps, cardio etc). Sportcategorieën, als mensen liever een specialist hebben in fitness, cardio en/of bijvoorbeeld calisthenics. De geslacht, als bijvoorbeeld mannen of vrouwen een voorkeur hebben dat zij zich gemakkelijker voelen. Reviews, als sporters zien dat de trainer slechte reviews heeft, zich liever willen aansluiten bij een trainer die gemiddeld betere beoordelingen heeft. Beschikbaarheid, wanneer de sporter het best uitkomt om personal training te krijgen ivm werk, school etc. . Tarieven om een prijs indicatie te geven aan de gebruikers om hun personal trainer te vinden die binnen hun budget valt. En tot slot de toegankelijkheid, als de gebruiker gebarentaal spreekt zal het fijn zijn als de personal trainer hun hier in kan begeleiden voor de beste communicatie.
-
-Deze keuzes hebben we bedacht op basis van de beste gebruikers ervaring om zo het best de meest relevante trainers te laten zien. Dit voorkomt dat de gebruiker onnodig rond dwaalt in de interface als dit vergemakkelijkt kan worden door de website zelf.
-
-Zie hier een voorbeeld van een mobiele versie van de matching overzichtspagina:
-
-![matchpage](https://github.com/Robin075-m/fit-buddy/assets/71768780/5a44cf22-37da-489a-8b5e-6a9cd6bec35a)
-
-Boven aan zullen de filters weergeven worden waarbij de sporters hun filters kunnen aanpassen aan de hand van hun behoeften.
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/d31bed93-0fb1-42ec-8fac-8ec29acaa377)
