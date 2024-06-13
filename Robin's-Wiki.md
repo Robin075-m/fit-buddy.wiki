@@ -88,3 +88,11 @@ Met behulp van chatGPT en de MongoDB manual (https://www.mongodb.com/docs/manual
 # Week 6
 
 In week 6 zijn de frontenders gestart met het maken van alle pagina's dus kon ik pas hier mee aan de slag wanneer de opzet was gemaakt en gepushed.
+
+Als taak begon ik om de login & signup te stylen en een mijn profiel pagina aan te maken. Hiermee kunnen gebruikers hun profiel inzien en eventueel hun wachtwoord wijzigen of uit te loggen uit hun account.
+
+De styling had ik niet al te veel aandacht aan te geven omdat dit vrij straight to the point moet zijn maar wel verzorgd.
+
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/809744fc-c124-4419-a32b-c9650e25940b)
+
+Hier zie je de front end van de `Mijn Profiel` pagina waar je al je gegevens in kan zien. Voorheen kreeg je de profiel foto niet te zien. Dit omdat ik de path naar de uploads map niet goed verwezen had. Dit had ik later in week 8 kunnen fixen. Daar naast had ik een probleem dat de username, naam en email als null werden geupdate in de database na ik de nieuwe wachtwoord had opgeslagen. Dit kwam simpelweg omdat ik de fields op `disabled` had staan waardoor de velden als leeg gezien worden. Dit had ik onderzocht en kwam ik tot de conclusie dat ik de text fields op `read-only` moest zetten. Hiermee was dit opgelost en werkte de `mijn profiel` pagina volledig als behoren.
