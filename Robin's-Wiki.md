@@ -96,3 +96,22 @@ De styling had ik niet al te veel aandacht aan te geven omdat dit vrij straight 
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/809744fc-c124-4419-a32b-c9650e25940b)
 
 Hier zie je de front end van de `Mijn Profiel` pagina waar je al je gegevens in kan zien. Voorheen kreeg je de profiel foto niet te zien. Dit omdat ik de path naar de uploads map niet goed verwezen had. Dit had ik later in week 8 kunnen fixen. Daar naast had ik een probleem dat de username, naam en email als null werden geupdate in de database na ik de nieuwe wachtwoord had opgeslagen. Dit kwam simpelweg omdat ik de fields op `disabled` had staan waardoor de velden als leeg gezien worden. Dit had ik onderzocht en kwam ik tot de conclusie dat ik de text fields op `read-only` moest zetten. Hiermee was dit opgelost en werkte de `mijn profiel` pagina volledig als behoren.
+
+## **Feedback week 6
+
+In week 6 was er vrij weinig feedback te geven naar elkaar. De frontenders stemden alleen met elkaar af was de beste ontwerp keuzes zullen zijn en waar ze hun prioriteiten op moesten leggen. Ik gaf aan om aan de overzichtspagina te beginnen zodra het opzetje af was.
+
+# Week 7
+
+In week 7 kon ik aan de overzichtspagina zitten om de data van de tabel trainers weer te geven op de pagina. Aidan had de kaarten al gemaakt van totaal acht stuks. Dit was niet nodig en heb ik 1 kaart gebruikt. Dit was dan de template die door middel van een for loop herhaald zou worden aan de hand van de aantal records in de database.
+
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/20414b67-3a43-4be6-93a6-519b63c49b59)
+
+Linksboven is de aantal records uitgeprint van hoeveel trainers er beschikbaar zijn. De kaarten worden vervolgens gevuld met data: naam, expertises, profielfoto en beschikbaarheid.
+
+Overzicht/server.js
+![overzicht](https://github.com/Robin075-m/fit-buddy/assets/71768780/cae2b918-7879-4a62-8fbd-f39d43fe8660)
+
+Overzicht.ejs
+![overzicht-html](https://github.com/Robin075-m/fit-buddy/assets/71768780/2812cdf9-ea86-4f58-9e85-d2a184b7a24a)
+
