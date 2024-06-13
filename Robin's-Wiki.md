@@ -72,5 +72,5 @@ De login JS.
 ![logout](https://github.com/Robin075-m/fit-buddy/assets/71768780/425095dd-8843-41e7-a00e-46bb23f1c73d)
 De log out JS.
 
-[img]
+
 De register JS.
