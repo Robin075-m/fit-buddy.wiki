@@ -32,4 +32,10 @@ In de tweede les van week 3 was het de taak om een beginnetje te maken met `mong
 
 In de derde les heb ik dit kunnen realiseren om een sample database aan te maken in de `Mongo Compass` App met een table genaamd `users`. Het importeren van een JSON file vanuit mijn eigen expertise. Ik was blij met het resultaat dat ik een werkende database had. Dit kon ik later realiseren in een complete database met meerdere tabellen en verbonden data.
 
+`{
+  "id": 1,
+  "name": "w",
+  "password": "dssd"
+}`
+
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/d31bed93-0fb1-42ec-8fac-8ec29acaa377)
