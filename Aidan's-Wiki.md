@@ -321,7 +321,7 @@ Voor de error screen wilde ik het simpel houden, maar wel dat je een error scree
 
 Met Raha heb ik besproken dat we de kaarten weg gingen doen in ruil voor een over ons/verhaal. Raha had hiervoor een begin gemaakt, alleen nog niet gestyled in de "huisstijl" hiervoor heb ik uiteindelijk de styling en responsiveness voor gefixt.  
 
-### Banner v
+### Banner v4
 
 <img width="496" alt="Scherm­afbeelding 2024-06-10 om 18 22 14" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/e8b53cf2-b643-4d44-9b0e-43ad5719a2cd">
 
@@ -331,7 +331,16 @@ Bovenaan aan scherm is ook een tijdsbalk waar je kan zien hoeveel tijd er nog ov
 
 Ik merkte hierbij wel dat als die bar heel snel ging, dat ik een beetje duizelig werd. Dit kwam ook doordat de kaarten dan heel snel langs elkaar gingen bewegen. Hiervoor heb ik de javascript de tijd dan ook op 10 secondes gezet, zodat je iets meer rust krijgt zodra je op de homepagina zit. 
 
+
+![Scherm­afbeelding 2024-06-14 om 08 52 14](https://github.com/Robin075-m/fit-buddy/assets/150928246/2edfa62f-b3ad-4d9f-b589-07a4b997f117)
+
+### Banner Final
+
 ![Scherm­afbeelding 2024-06-14 om 08 48 35](https://github.com/Robin075-m/fit-buddy/assets/150928246/0574bddc-a520-4338-af82-70c09246e52a)
+
+Dit is de laatse versie geworden van de banner. Enige probleem is dat de tijdsbalk heel groot wordt aangegeven. Hiervoor heb ik constant geprobeerd verschillende eenheden te gebruiken om dit te fixen. Alleen na een tijdje wordt het op fullscreen een stuk dikker, terwijl als ik het naar beneden scale het gewoon een dun lijntje is. 
+
+Samen met Raha hebben we besproken dat zij de background images zou gaan aanpassen, zodat de foto's consistent bleven.
 
 ### Algemene Bronnen
 
