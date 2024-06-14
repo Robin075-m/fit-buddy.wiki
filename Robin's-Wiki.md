@@ -137,3 +137,8 @@ In week 8 was het tijd om de detailpagina uit te werken. Dit moet ik met behulp 
 ![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/0f147040-eca2-49dc-a870-374d109b1c95)
 
 De front end van de pagina.
+
+# Bronnen
+* Login/Signup: [Login and SignUp System with User Authentication Using Node Js, Express Js & MongoDB](https://www.youtube.com/watch?v=O5kh3sTVSvA&list=LL&index=6)
+* Reviewing en explaining code: **ChatGPT** [Whatsapp Button](https://chatgpt.com/share/fddf4f03-3be3-4840-990a-0990b81d8dc3) [JSON Trainers](https://chatgpt.com/share/90b12aae-8c9c-4b61-86fd-3df53d6b423f)
+* Read-only vs Disabled text fields: [Stackoverflow](https://stackoverflow.com/questions/16883368/select-disable-doesnt-pass-the-value-correctly)
