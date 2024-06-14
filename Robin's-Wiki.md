@@ -10,8 +10,6 @@ Bij deze les heb ik vooral geleerd hoe ik kan navigeren in de terminal van windo
 * cd .. : dit word gebruikt om te navigeren naar de doelmap
 * npm install: het installeren van afhankelijkheden (in dit geval npm)
 
-# Les 2.1
-
 # Les 2.3
 
 **Het conceptualiseren van ons idee.**
@@ -135,3 +133,7 @@ Bij de feedback van week 7 wilde ik het hebben over de data die we hebben voor d
 In week 8 was het tijd om de detailpagina uit te werken. Dit moet ik met behulp van URL params realiseren. Door een standaard template in ejs te maken kan de template elke keer herbruikt worden aan de hand van de url (`trainers/id`).
 
 ![detailpagina](https://github.com/Robin075-m/fit-buddy/assets/71768780/f1a08124-9be7-4db8-ac58-90a585c3aeb5)
+
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/accef665-d4bd-4385-8b1c-bc3a1005fa7a)
+
+De front end van de pagina.
