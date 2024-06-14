@@ -158,16 +158,44 @@ De Tweede form was gelukt, wel simpel gemaakt, maar het was precies wat ik zocht
 
 Voor nu ziet de design er dan ook zo uit. Ik wil dan ook fout meldingen toevoegen zodra je een invul veld bent vergeten. 
 
-Na een feedback gesprek zijn we eruit gekomen dat we op de detail pagina geen form willen, omdat het op back end vlak moeilijk wordt. Hiervoor in de plaats gaan we de contact gegevens onder de pagina neer zetten.
-
 
 # Week 5 
 
 ## Banners 
 
+## Trainer profiel
+
+### Trainer profiel v1
+
+<img width="522" alt="Scherm­afbeelding 2024-06-06 om 20 07 00" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/436efbe9-95d7-4f01-b148-7c39f0b2d589">
+
+<img width="491" alt="Scherm­afbeelding 2024-06-06 om 20 07 04" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/3ea5720e-3de2-4dc7-ad22-a03144639066">
+
+Dit is uiteindelijk de eerste versie geworden van het profiel overzicht. Hierbij wou ik alle overzicht houden op de skills en profiel foto, want daar gaan mensen hun keuze op baseren. 
+
+### Week 6
+
+## Form v4
+
+Dit was de laatsde design van de form
+
+Na een feedback gesprek zijn we eruit gekomen dat we op de detail pagina geen form willen, omdat het op back end vlak too much wordt dis hebben we dit uitendelijk weg gelaten. 
+
+<img width="447" alt="Scherm­afbeelding 2024-06-11 om 15 21 57" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/8e1233ba-0fb2-473a-b18d-aa40ae86e480">
+
+## Over ons / Footer
+
+Ik heb hierbij een simpele Over ons pagina aangemaakt. Hier wou ik dan ook weer niet veel informatie hebben. Onderaaan heb ik ook de footer toegepast. Dit heb ik dan met behulp van chatgpt gedaan, omdat ik hier nog een beetje aan het uitvogelen was hoe het ook alweer zat met grid.
+
+Het ding hierbij was dat ik uiteindelijk mijn html niet goed genest had, waardoor de design zich niet ging aanpassen.
+
+![Scherm­afbeelding 2024-06-14 om 08 22 58](https://github.com/Robin075-m/fit-buddy/assets/150928246/a1429c46-e89c-4aa1-a383-cb348d98b7d1)
+
+<img width="1433" alt="Scherm­afbeelding 2024-06-07 om 15 43 13" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/1f6901c5-bd07-418a-b0d2-11f9bbce6e1b">
 
 
-# Week 6 
+
+# Week 7 
 
 ### Banner v1
 
@@ -215,17 +243,7 @@ Ik heb simpele cards gemaakt die iets meer konden vertellen over FitBuddy. Hierd
 Na een feedback sessie hebben Raha en ik besproken over de design van de homepage. We hebben besloten om de cards weg te zetten om daarvoor in de plaats de Over ons section toe te passen. 
 
 
-# Week 7 
-
-## Trainer profiel
-
-### Trainer profiel v1
-
-<img width="522" alt="Scherm­afbeelding 2024-06-06 om 20 07 00" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/436efbe9-95d7-4f01-b148-7c39f0b2d589">
-
-<img width="491" alt="Scherm­afbeelding 2024-06-06 om 20 07 04" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/3ea5720e-3de2-4dc7-ad22-a03144639066">
-
-Dit is uiteindelijk de eerste versie geworden van het profiel overzicht. Hierbij wou ik alle overzicht houden op de skills en profiel foto, want daar gaan mensen hun keuze op baseren. 
+# Week 8 
 
 ### Trainer profiel v2
 <img width="445" alt="Scherm­afbeelding 2024-06-12 om 16 21 16" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/485f5397-8b11-4150-b0d0-52279000d80e">
@@ -249,15 +267,46 @@ Ik vond het niet logisch dat leeftijd en geslacht bij contact informatie zou kom
 
 ### Trainer profiel v5
 
+Op desktop kreeg ik de design nog steeds niet echt heel goed. Ik heb samen met robin besproken dat hij alvast de data van de database in de html ging toepassen, want anders had ik het gevoel dat ik hier te lang mee bezig zou zijn
+
+![Scherm­afbeelding 2024-06-14 om 08 31 28](https://github.com/Robin075-m/fit-buddy/assets/150928246/06c35cbc-b123-45d2-b5dd-9ddd248f4b5f)
+
+
+
+<img width="789" alt="Scherm­afbeelding 2024-06-12 om 20 02 40" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/388fc219-ad5d-4769-93a1-e2950a56b117">
+
+Het probleem dat ik hier had was dat de profiel foto niet goed zou gaan samenwerken met de informatie aan de rechterkan. Het voelde ook heel off, omdat er niet genoeg ruimte tussen de profiel en informatie zat. 
+
+
+<img width="467" alt="Scherm­afbeelding 2024-06-12 om 22 09 30" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/73c6167d-62d1-4467-adbf-72e4934d18d9">
+
+Hier heb ik uitendlijk **breadcrumbs** toegepast, omdat het wel handig was om te zien op welke pagina je zou zitten. 
+
+### Profieloverzicht v6 - Mobile
+
+<img width="517" alt="Scherm­afbeelding 2024-06-12 om 23 00 05" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/fad952e2-9086-4750-91d8-75ae5a39c132">
+
+
+Voor mobile ben ik uiteindelijk weer terug gegaan naar de eerste design. Hiervoor was de keuze dat het: 
+* Veel overzichtelijker werd
+* De informatie was veel groter te zien
+* Alles zit dan net iets netter onder elkaar
+
+Ik heb uitendelijk ook aan de zijkant van de heading een border toegepast zodat de belangrijke informatie iets duidelijker te zien is. 
+
+### Profieloverzicht v6 - Desktop
+
+<img width="1215" alt="Scherm­afbeelding 2024-06-13 om 11 49 00" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/63c0db02-aeaa-4acc-bc5b-8485b89d6d7c">
+
+Voor op desktop heb ik de profiel foto in een vierkant veranderd. Het pastte iets beter binnen onze stijl.
+
+
 
 ## Error screen
 
 Voor de error screen wilde ik het simpel houden, maar wel dat je een error screen kreeg met een leuk effectje. Hiervoor heb ik een video gekeken met uitleg van de typewriter effect. 
 
 <img width="573" alt="Scherm­afbeelding 2024-06-13 om 22 52 43" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/8e5826f0-0db4-4d50-8e97-1a4c858454c3">
-
-
-
 
 <img width="589" alt="Scherm­afbeelding 2024-06-13 om 22 57 16" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/9d45f2bf-ceee-4e55-83ee-7de3112e19f3">
 
@@ -266,6 +315,13 @@ Voor de error screen wilde ik het simpel houden, maar wel dat je een error scree
 
 **Link naar de video: https://www.youtube.com/watch?v=MiTJnYHX3iA&t=410s**
 
+
+## Over ons
+<img width="830" alt="Scherm­afbeelding 2024-06-13 om 13 32 24" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/aafe8ad7-6841-4785-a204-65ab676e52ec">
+
+Met Raha heb ik besproken dat we de kaarten weg gingen doen in ruil voor een over ons/verhaal. Raha had hiervoor een begin gemaakt, alleen nog niet gestyled in de "huisstijl" hievoor heb ik uitendelijk de styling en responsiveness voor gefixt.  
+
+### Banner 
 
 ### Algemene Bronnen
 
