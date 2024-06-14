@@ -69,6 +69,8 @@ Ik heb in figma een paar verschillende versies gemaakt van onze design. Van de p
 
 Om de achtergrond mooier te maken is de kleur paars met een gradient toegepast. Zo zou er iets van een ambiance in zitten. 
 
+De belanrgrijke informatie heb ik aangegeven met geel, omdat het beter eruit springt als het gaat om donkere kleuren. Dit heb ik uiteindelijk kunnen zien met de contrast checker.
+
 De skills van de personal trainer wou ik ook duidelijk aangeven, zodat mensen gelijk kunnen zien wat voor hun van toepassing is. 
 
 <img width="606" alt="Scherm­afbeelding 2024-06-11 om 16 35 26" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/596460a1-4fa9-44c4-9748-31de04bcaea8">
