@@ -331,12 +331,14 @@ Bovenaan aan scherm is ook een tijdsbalk waar je kan zien hoeveel tijd er nog ov
 
 Ik merkte hierbij wel dat als die bar heel snel ging, dat ik een beetje duizelig werd. Dit kwam ook doordat de kaarten dan heel snel langs elkaar gingen bewegen. Hiervoor heb ik de javascript de tijd dan ook op 10 secondes gezet, zodat je iets meer rust krijgt zodra je op de homepagina zit. 
 
+![Scherm­afbeelding 2024-06-14 om 08 48 35](https://github.com/Robin075-m/fit-buddy/assets/150928246/0574bddc-a520-4338-af82-70c09246e52a)
 
-![Scherm­afbeelding 2024-06-14 om 08 52 14](https://github.com/Robin075-m/fit-buddy/assets/150928246/2edfa62f-b3ad-4d9f-b589-07a4b997f117)
 
 ### Banner Final
 
-![Scherm­afbeelding 2024-06-14 om 08 48 35](https://github.com/Robin075-m/fit-buddy/assets/150928246/0574bddc-a520-4338-af82-70c09246e52a)
+
+
+![Scherm­afbeelding 2024-06-14 om 08 52 14](https://github.com/Robin075-m/fit-buddy/assets/150928246/2edfa62f-b3ad-4d9f-b589-07a4b997f117)
 
 Dit is de laatse versie geworden van de banner. Enige probleem is dat de tijdsbalk heel groot wordt aangegeven. Hiervoor heb ik constant geprobeerd verschillende eenheden te gebruiken om dit te fixen. Alleen na een tijdje wordt het op fullscreen een stuk dikker, terwijl als ik het naar beneden scale het gewoon een dun lijntje is. 
 
