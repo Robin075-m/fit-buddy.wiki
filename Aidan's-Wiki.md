@@ -145,7 +145,7 @@ Met deze code van chatgpt heb ik de boxes kunnen laten resizen, zodat ze op elke
 Dit is de eerste form die ik begon te maken met behulp van een youtube video. Ik wou een bepaalde design, maar ik had eerst nog een soort reference nodig voor mezelf om te zien hoe ik form moes maken. Met behulp van deze video is het ongeveer gelukt, maar na een tijd ging het fout, omdat ik waarschijnlijk iets verkeerd had gedaan met het correct zetten van de volgorde van mijn html, waardoor ik in de war raakte. 
 Omdat het me niet lukte ging ik proberen een ander filmpje te gebruiken om toch een form te maken
 
-**link naar de youtubevideo: https://youtu.be/rpujWVkmiPE?si=8f9UYM0zi-bTCXYN**
+**link naar de youtube video: https://youtu.be/rpujWVkmiPE?si=8f9UYM0zi-bTCXYN**
 
 ### Form v2
 <img width="580" alt="Scherm­afbeelding 2024-06-05 om 21 15 10" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/d1a0caf0-410b-4d16-85a6-b97750ecbd8d">
@@ -358,6 +358,6 @@ Dit is de final design van de cards. Ik heb de kaart nog steeds grijs gehouden. 
 * Form video - https://www.youtube.com/watch?v=Pcrd_ObbScs
 * Learn Express JS In 35 Minutes - https://www.youtube.com/watch?v=SccSCuHhOw0&t=570s
 * Donkere scrollbar - https://stackoverflow.com/questions/65940522/how-do-i-switch-to-chromes-dark-scrollbar-like-github-does
-
+* Font toevoegen - https://www.w3schools.com/css/css3_fonts.asp
 
 
