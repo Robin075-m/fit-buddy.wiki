@@ -159,9 +159,6 @@ De Tweede form was gelukt, wel simpel gemaakt, maar het was precies wat ik zocht
 Voor nu ziet de design er dan ook zo uit. Ik wil dan ook fout meldingen toevoegen zodra je een invul veld bent vergeten. 
 
 
-# Week 5 
-
-## Banners 
 
 ## Trainer profiel
 
@@ -177,9 +174,9 @@ Dit is uiteindelijk de eerste versie geworden van het profiel overzicht. Hierbij
 
 ## Form v4
 
-Dit was de laatsde design van de form
+Dit was de laatste design van de form
 
-Na een feedback gesprek zijn we eruit gekomen dat we op de detail pagina geen form willen, omdat het op back end vlak too much wordt dis hebben we dit uitendelijk weg gelaten. 
+Na een feedback gesprek zijn we eruit gekomen dat we op de detail pagina geen form willen, omdat het op back end vlak too much wordt dis hebben we dit uitenidelijk weg gelaten. 
 
 <img width="447" alt="Scherm­afbeelding 2024-06-11 om 15 21 57" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/8e1233ba-0fb2-473a-b18d-aa40ae86e480">
 
@@ -196,6 +193,9 @@ Het ding hierbij was dat ik uiteindelijk mijn html niet goed genest had, waardoo
 
 
 # Week 7 
+
+
+## Banners 
 
 ### Banner v1
 
@@ -257,7 +257,7 @@ Hier wou ik alle informatie aan de rechterkant van het scherm hebben, zodat het 
 
 het design begon op dit moment iets meer overzicht te krijgen. Aan de hand van de strepen gesectioned zodat je in principe gelijk naar de contact informatie zou kunnen kijken als je dat wou. 
 
-Hier leek het mij uitendelijk niet handig dat alle informatie aan de rechterkant van het scherm zou gaan zitten op mobiel. Hier krijg je als mobile user denk ik een heel krap gevoel bij. 
+Hier leek het mij uiteindelijk niet handig dat alle informatie aan de rechterkant van het scherm zou gaan zitten op mobiel. Hier krijg je als mobile user denk ik een heel krap gevoel bij. 
 
 ### Trainer profiel v4
 
@@ -280,7 +280,7 @@ Het probleem dat ik hier had was dat de profiel foto niet goed zou gaan samenwer
 
 <img width="467" alt="Scherm­afbeelding 2024-06-12 om 22 09 30" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/73c6167d-62d1-4467-adbf-72e4934d18d9">
 
-Hier heb ik uitendlijk **breadcrumbs** toegepast, omdat het wel handig was om te zien op welke pagina je zou zitten. 
+Hier heb ik uiteindlijk **breadcrumbs** toegepast, omdat het wel handig was om te zien op welke pagina je zou zitten. 
 
 ### Profieloverzicht v6 - Mobile
 
@@ -292,7 +292,7 @@ Voor mobile ben ik uiteindelijk weer terug gegaan naar de eerste design. Hiervoo
 * De informatie was veel groter te zien
 * Alles zit dan net iets netter onder elkaar
 
-Ik heb uitendelijk ook aan de zijkant van de heading een border toegepast zodat de belangrijke informatie iets duidelijker te zien is. 
+Ik heb uitenidelijk ook aan de zijkant van de heading een border toegepast zodat de belangrijke informatie iets duidelijker te zien is. 
 
 ### Profieloverzicht v6 - Desktop
 
@@ -319,9 +319,19 @@ Voor de error screen wilde ik het simpel houden, maar wel dat je een error scree
 ## Over ons
 <img width="830" alt="Scherm­afbeelding 2024-06-13 om 13 32 24" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/aafe8ad7-6841-4785-a204-65ab676e52ec">
 
-Met Raha heb ik besproken dat we de kaarten weg gingen doen in ruil voor een over ons/verhaal. Raha had hiervoor een begin gemaakt, alleen nog niet gestyled in de "huisstijl" hievoor heb ik uitendelijk de styling en responsiveness voor gefixt.  
+Met Raha heb ik besproken dat we de kaarten weg gingen doen in ruil voor een over ons/verhaal. Raha had hiervoor een begin gemaakt, alleen nog niet gestyled in de "huisstijl" hiervoor heb ik uiteindelijk de styling en responsiveness voor gefixt.  
 
-### Banner 
+### Banner v
+
+<img width="496" alt="Scherm­afbeelding 2024-06-10 om 18 22 14" src="https://github.com/Robin075-m/fit-buddy/assets/150928246/e8b53cf2-b643-4d44-9b0e-43ad5719a2cd">
+
+Voor op mobile heb ik de kaarten naar beneden geschoven. De kaarten loopen achter elkaar door.
+
+Bovenaan aan scherm is ook een tijdsbalk waar je kan zien hoeveel tijd er nog over is voordat de kaart naar de volgende kaart transitioned.
+
+Ik merkte hierbij wel dat als die bar heel snel ging, dat ik een beetje duizelig werd. Dit kwam ook doordat de kaarten dan heel snel langs elkaar gingen bewegen. Hiervoor heb ik de javascript de tijd dan ook op 10 secondes gezet, zodat je iets meer rust krijgt zodra je op de homepagina zit. 
+
+![Scherm­afbeelding 2024-06-14 om 08 48 35](https://github.com/Robin075-m/fit-buddy/assets/150928246/0574bddc-a520-4338-af82-70c09246e52a)
 
 ### Algemene Bronnen
 
