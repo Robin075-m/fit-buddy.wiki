@@ -344,11 +344,20 @@ Dit is de laatse versie geworden van de banner. Enige probleem is dat de tijdsba
 
 Samen met Raha hebben we besproken dat zij de background images zou gaan aanpassen, zodat de foto's consistent bleven.
 
+
+### Cards Final
+
+![Scherm­afbeelding 2024-06-14 om 09 03 29](https://github.com/Robin075-m/fit-buddy/assets/150928246/2550415d-54a5-43f5-9359-b419faba1963)
+
+Dit is de final design van de cards. Ik heb de kaart nog steeds grijs gehouden. Om nog meet duidelijkheid te creëren heb ik een border top gezet aan de skills container. De banner en de profiel foto images zitten op de computer van Robin.
+
+
 ### Algemene Bronnen
 
 * Dropshadow - https://www.w3schools.com/css/css3_shadows.asp
 * Form video - https://www.youtube.com/watch?v=Pcrd_ObbScs
 * Learn Express JS In 35 Minutes - https://www.youtube.com/watch?v=SccSCuHhOw0&t=570s
+* Donkere scrollbar - https://stackoverflow.com/questions/65940522/how-do-i-switch-to-chromes-dark-scrollbar-like-github-does
 
 
 
