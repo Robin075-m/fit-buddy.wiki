@@ -85,6 +85,11 @@ De register JS.
 
 Met behulp van chatGPT en de MongoDB manual (https://www.mongodb.com/docs/manual/tutorial/insert-documents/) heb ik inspiratie op kunnen doen hoe ik het geïmplementeerd kreeg.
 
+Voor het uploaden van profielfoto's heb ik de module `npm i **multer**` gebruikt. Hier bij worden geüploade foto's lokaal bewaard en zal de locatie van de opgeslagen foto de path meegeven naar de database.
+
+![profileimage](https://github.com/Robin075-m/fit-buddy/assets/71768780/e2045cde-2269-4a6f-be05-834143889c28)
+
+
 # Week 6
 
 In week 6 zijn de frontenders gestart met het maken van alle pagina's dus kon ik pas hier mee aan de slag wanneer de opzet was gemaakt en gepushed.
@@ -124,3 +129,9 @@ Indien de gebruiker een session heeft, heeft de gebruiker toegang. Zo niet, word
 ## **Feedback week 7**
 
 Bij de feedback van week 7 wilde ik het hebben over de data die we hebben voor de trainers en users. Het was voor mij niet logisch om de gebruiker vele data op te vragen. Dit om onnodige gevoelige data op te slaan van de gebruiker en het niet relevant is om informatie te vragen over sportcategorieën, de niveau en beperking. Dit omdat de gebruiker dit later bij de filters al gaat aanpassen en het dubbel werk zou veroorzaken. Dit had ik voorgelegd met het team en vonden zij het oké om de overbodige data weg te laten. 
+
+# Week 8
+
+In week 8 was het tijd om de detailpagina uit te werken. Dit moet ik met behulp van URL params realiseren. Door een standaard template in ejs te maken kan de template elke keer herbruikt worden aan de hand van de url (`trainers/id`).
+
+![detailpagina](https://github.com/Robin075-m/fit-buddy/assets/71768780/f1a08124-9be7-4db8-ac58-90a585c3aeb5)
