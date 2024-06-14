@@ -134,6 +134,6 @@ In week 8 was het tijd om de detailpagina uit te werken. Dit moet ik met behulp 
 
 ![detailpagina](https://github.com/Robin075-m/fit-buddy/assets/71768780/f1a08124-9be7-4db8-ac58-90a585c3aeb5)
 
-![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/accef665-d4bd-4385-8b1c-bc3a1005fa7a)
+![image](https://github.com/Robin075-m/fit-buddy/assets/71768780/0f147040-eca2-49dc-a870-374d109b1c95)
 
 De front end van de pagina.
