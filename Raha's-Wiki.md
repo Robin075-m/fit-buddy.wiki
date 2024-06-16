@@ -1,4 +1,4 @@
-# Beschrijving
+# Beschrijving. 
 Deze wiki is een verzameling van mijn oefeningen, experimenten, leermomenten, mislukkingen en de bronnen die ik heb geraadpleegd. Het omvat ook mijn samenwerkingen met anderen en de feedback die ik heb ontvangen.
 
 # Les 1.1
@@ -118,6 +118,13 @@ Deze week hebben we verschillende wireframes gemaakt. Hieronder zijn verschillen
 
 
 ### Ontwerponderzoek
+$\textcolor{red}{\textsf{** Evaluatie methode**}}$. :recycle:
+***
+
+
+<img width="296" alt="Screenshot 2024-06-16 at 13 52 50 copy" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/55483ce0-cc10-4d7d-ab2f-33c469d6ea75">
+<img width="295" alt="Screenshot 2024-06-16 at 13 52 50" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/f6b0d5ed-e693-42e4-a381-faf56af440d4">
+
 
 Om een beter inzicht te krijgen in moderne webdesign-elementen, heb ik diverse onderzoeken uitgevoerd. Hier is een lijst met de meest voorkomende bevindingen:
 - Interactiviteit en Motion Effects
@@ -175,3 +182,7 @@ Bronnen:
 - [100 Navigation Bar HTML and CSS Free Demo Source Code](https://medium.com/@codewithrandomartical/100-navigation-bar-html-and-css-free-demo-source-code-0cf14eae0abf)
 
 
+
+***
+
+***
