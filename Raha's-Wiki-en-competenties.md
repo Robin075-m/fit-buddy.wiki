@@ -1,120 +1,159 @@
 
-# <span style="color:#6e7f80">**FitBuddy Project Wiki**</span> 🏋️‍♂️💼
+# 🟣 **FitBuddy Project Wiki**
 
-## <span style="color:#0074D9">**Inleiding**</span> 🌟
+## 🟢 **Inleiding**
 
-### <span style="color:#2ECC40">**Projectoverzicht**</span>
-FitBuddy is een online platform ontwikkeld om gebruikers te helpen bij het vinden van persoonlijke trainers die voldoen aan hun specifieke fitnessbehoeften. Het doel van FitBuddy is om een intuïtieve en gebruiksvriendelijke omgeving te bieden waar gebruikers hun fitnessdoelen kunnen bereiken door middel van gepersonaliseerde begeleiding.
+### 🟡 **Projectoverzicht**
+$\textcolor{purple}{\textsf{FitBuddy is een online platform ontwikkeld om gebruikers te helpen bij het vinden van persoonlijke trainers die voldoen aan hun 
+specifieke fitnessbehoeften Het 
+doel van FitBuddy is om een intuïtieve en gebruiksvriendelijke omgeving te bieden waar gebruikers hun fitnessdoelen kunnen bereiken door middel van gepersonaliseerde begeleiding.}}$
 
-### <span style="color:#FF851B">**Doelgroep**</span>
-FitBuddy richt zich op zowel beginnende sporters als ervaren fitnessliefhebbers die op zoek zijn naar gekwalificeerde trainers om hen te helpen hun persoonlijke fitnessdoelen te bereiken.
+
 
 ---
+# Fase 1: Ideeontwikkeling en Concept    
+|<img width="200" alt="Screenshot 2024-06-16 at 18 34 03" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/a291da5c-6d6b-46b0-abc7-1fccee206726"> | - $\textcolor{purple}{\textsf{Beschrijving: Initiëren van het project van concept tot FitBuddy.}}$|                                  
+                    | - $\textcolor{purple}{\textsf{Identificeren van problemen in de fitnessmarkt en mogelijke oplossingen.}}$ |
+                    | - $\textcolor{purple}{\textsf{Selectie van het concept FitBuddy na evaluatie van verschillende ideeën.}}$ |
+                    | - $\textcolor{purple}{\textsf{Definiëren van de primaire doelen en functionaliteiten van het platform.}}$ |
+                                                                                                                          |
 
-## <span style="color:#7FDBFF">**Fase 1: Ideeontwikkeling en Concept**</span> 🧠💡
+         
 
-### <span style="color:#FFDC00">**1. Brainstorming en Conceptontwikkeling**</span>
-- **Beschrijving**: Initiëren van het project van concept tot FitBuddy.
+
+
+
+
+## 🟣 **Brainstorming en Conceptontwikkeling**  
+
+ - **Mind Mapping**   
+
+Voor onze eerste opdracht hebben we nagedacht over een concept voor onze matching site. We hebben ons afgevraagd wie we willen matchen en wat het doel is. Om de samenwerking te vergemakkelijken, hebben we meteen een gezamenlijke figma aangemaakt om alles overzichtelijk te houden. Door middel van brainstorming hebben we verschillende mogelijkheden verkend, waarbij paar ons het meest inspireerde. 
+
+<img width="863" alt="Screenshot 2024-06-16 at 18 15 35" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/dfefc970-aa57-4aef-8ae2-073c541cd051">
+
+
+
+ - **Job Stories** 
+Hiervan hebben we job stories gemaakt. Hieronder zie je een foto van de gekozen jobstories.
+
+
+
+![](https://private-user-images.githubusercontent.com/117133391/331146213-68574a65-4066-4237-9006-065db9ec0ab7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTg1NDk2NTksIm5iZiI6MTcxODU0OTM1OSwicGF0aCI6Ii8xMTcxMzMzOTEvMzMxMTQ2MjEzLTY4NTc0YTY1LTQwNjYtNDIzNy05MDA2LTA2NWRiOWVjMGFiNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwNjE2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDYxNlQxNDQ5MTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00ZTVhYzI2NzllOTY0NzI5ODYwNGYzYjI2ZTg1MTkzZmYxZjNmNTk5NjVhYTE2OGVhNzE0ZjRmOTQ1Yjg4ZTE5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.t6FGcJowPluSuG6MgFjsWEx4Pummd8Y_ng6f6too0UU)
+
+
+**Gekozen Jobstory**: Als een fitnessliefhebber die nieuw is in de sportschool, wil ik een betrouwbare bron om gekwalificeerde personal trainers te vinden, zodat ik kan beginnen met mijn fitnessreis met de juiste begeleiding en ondersteuning.
+
+
+- **Mind Mapping**
+![2](https://github.com/Robin075-m/fit-buddy/assets/117133391/52853214-ed31-4d40-8e28-f7220e87c4ce) 
+<img width="1067" alt="Screenshot 2024-06-16 at 18 15 58" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/04693adc-b14d-45b4-9065-5b77b8c0b204">
+
+
+
+****FitBuddy** is de naam dat we hebben gekozen voor onze concept.**
+
+
+
+**Doelgroep:** 
+We denken dat FitBuddy vooral aantrekkelijk zou zijn voor mensen zoals wijzelf: jonge professionals of studenten die graag fit willen blijven, maar die ook druk zijn met werk, studie of andere verplichtingen.
+
+**Kenmerken van de Doelgroep:**
+Het gaat om mensen die gezond willen leven, maar die ook wel eens worstelen om tijd te vinden voor regelmatige workouts.
+
+**Interesses en Verwachtingen:**
+Wat we leuk zouden vinden aan FitBuddy is dat het ons een gemakkelijke manier biedt om een personal trainer te vinden die bij ons past. We willen iemand die ons kan helpen onze doelen te bereiken, maar die ook begrijpt dat we niet altijd de hele dag beschikbaar zijn om te trainen.
+
+**Wensen en Uitdagingen:**
+Een grote uitdaging voor ons is tijdgebrek. Het is niet altijd makkelijk om naar de sportschool te gaan. En laten we eerlijk zijn, het is best lastig om uit al die personal trainers die op internet te vinden zijn, de juiste match te vinden.
+
+
+#### 🟢 **CMD Methode: [Bottle Opener](https://cmdmethods.nl/methoden/bottle-opener/)**
+- $\textcolor{purple}{\textsf{Beschrijving: Gebruik van de Bottle Opener methode voor conceptselectie.}}$
 - **Activiteiten**:
-  - Identificeren van problemen in de fitnessmarkt en mogelijke oplossingen.
-  - Selectie van het concept FitBuddy na evaluatie van verschillende ideeën.
-  - Definiëren van de primaire doelen en functionaliteiten van het platform.
+  - $\textcolor{purple}{\textsf{Analyse van gebruikersbehoeften en marktvraag.}}$
+  - $\textcolor{purple}{\textsf{Besluitvorming op basis van technische haalbaarheid en innovatieve potentie.}}$
 
-#### <span style="color:#FF4136">**CMD Methode: [Bottle Opener](https://cmdmethods.nl/methoden/bottle-opener/)**</span>
-- **Beschrijving**: Gebruik van de Bottle Opener methode voor conceptselectie.
-- **Activiteiten**:
-  - Analyse van gebruikersbehoeften en marktvraag.
-  - Besluitvorming op basis van technische haalbaarheid en innovatieve potentie.
-
-### <span style="color:#2ECC40">**2. User Stories en Requirements**</span>
+### 🟡 **2. User Stories en Requirements**
 - **CMD Methode: [ZebraZit](https://cmdmethods.nl/methoden/zebrazit/)**
-- **Beschrijving**: Analyse van gebruikersbehoeften en vertaling naar concrete vereisten.
+- $\textcolor{purple}{\textsf{Beschrijving: Analyse van gebruikersbehoeften en vertaling naar concrete vereisten.}}$
 - **Activiteiten**:
-  - Interviewen van potentiële gebruikers en opstellen van persona's.
-  - Opstellen van een lijst met gedetailleerde job stories en requirements (Must have, Should have, Could have, Would have).
+  - $\textcolor{purple}{\textsf{Interviewen van potentiële gebruikers en opstellen van persona's.}}$
+  - $\textcolor{purple}{\textsf{Opstellen van een lijst met gedetailleerde job stories en requirements (Must have, Should have, Could have, Would have).}}$
 
-### <span style="color:#FF851B">**Bewijsstukken**</span>
-- **Brainstorm Notities**: Gedocumenteerde sessies en beslissingen.
-- **User Stories**: Gedetailleerde beschrijvingen van gebruikersscenario's.
-- **Requirement List**: Lijst van functionele en niet-functionele vereisten.
+### 🟠 **Bewijsstukken**
+- $\textcolor{orange}{\textsf{Brainstorm Notities: Gedocumenteerde sessies en beslissingen.}}$
+- $\textcolor{orange}{\textsf{User Stories: Gedetailleerde beschrijvingen van gebruikersscenario's.}}$
+- $\textcolor{orange}{\textsf{Requirement List: Lijst van functionele en niet-functionele vereisten.}}$
 
 ---
 
-## <span style="color:#FFDC00">**Fase 2: Oriënteren en Begrijpen**</span> 🔍📚
+## 🔵 **Fase 2: Oriënteren en Begrijpen**
 
-### <span style="color:#7FDBFF">**1. Technisch Onderzoek**</span>
+### 🟣 **1. Technisch Onderzoek**
 - **CMD Methode: [Diving for Pearls](https://cmdmethods.nl/methoden/diving-for-pearls/)**
-- **Beschrijving**: Diepgaand onderzoek naar technologieën en trends voor FitBuddy.
+- $\textcolor{purple}{\textsf{Beschrijving: Diepgaand onderzoek naar technologieën en trends voor FitBuddy.}}$
 - **Activiteiten**:
-  - Onderzoek naar veilige webontwikkeling en actuele trends.
-  - Analyse van methoden voor betrouwbare backend- en frontendimplementaties.
+  - $\textcolor{purple}{\textsf{Onderzoek naar veilige webontwikkeling en actuele trends.}}$
+  - $\textcolor{purple}{\textsf{Analyse van methoden voor betrouwbare backend- en frontendimplementaties.}}$
 
-### <span style="color:#2ECC40">**2. Technische Besluitvorming**</span>
+### 🟢 **2. Technische Besluitvorming**
 - **CMD Methode: [Bubble-Up](https://cmdmethods.nl/methoden/bubble-up/)**
-- **Beschrijving**: Verantwoording van technische keuzes met diepgaand begrip van technologie en context.
+- $\textcolor{purple}{\textsf{Beschrijving: Verantwoording van technische keuzes met diepgaand begrip van technologie en context.}}$
 - **Activiteiten**:
-  - Evaluatie van frontend-frameworks (bv. React, Vue.js) voor de gebruikersinterface.
-  - Keuze van databases (bv. MongoDB, PostgreSQL) op basis van schaalbaarheid en flexibiliteit.
+  - $\textcolor{purple}{\textsf{Evaluatie van frontend-frameworks (bv. React, Vue.js) voor de gebruikersinterface.}}$
+  - $\textcolor{purple}{\textsf{Keuze van databases (bv. MongoDB, PostgreSQL) op basis van schaalbaarheid en flexibiliteit.}}$
 
-### <span style="color:#FF851B">**3. Onderzoek naar Webtrends**</span>
+### 🟠 **3. Research on Web Trends**
 - **CMD Methode: [Backstage Pass](https://cmdmethods.nl/methoden/backstage-pass/)**
-- **Beschrijving**: Analyse van trends en best practices in webontwikkeling.
+- $\textcolor{purple}{\textsf{Beschrijving: Analyse van trends en best practices in webontwikkeling.}}$
 - **Activiteiten**:
-  - Studie naar moderne UX/UI-trends voor een intuïtieve gebruikerservaring.
-  - Verkenning van innovatieve ontwerp- en interactiemethoden (bv. micro-interacties, storytelling in UX).
+  - $\textcolor{purple}{\textsf{Studie naar moderne UX/UI-trends voor een intuïtieve gebruikerservaring.}}$
+  - $\textcolor{purple}{\textsf{Verkenning van innovatieve ontwerp- en interactiemethoden (bv. micro-interacties, storytelling in UX).}}$
 
-### <span style="color:#FF4136">**Bewijsstukken**</span>
-- **Technisch Onderzoek**: Gedocumenteerde analyse van technologieën.
-- **Trendanalyse**: Verslagen en conclusies over webtrends.
-- **Veiligheidsonderzoek**: Gedetailleerde aanpak voor veilige webontwikkeling.
+### 🟢 **Bewijsstukken**
+- $\textcolor{orange}{\textsf{Technisch Onderzoek: Gedocumenteerde analyse van technologieën.}}$
+- $\textcolor{orange}{\textsf{Trendanalyse: Verslagen en conclusies over webtrends.}}$
+- $\textcolor{orange}{\textsf{Veiligheidsonderzoek: Gedetailleerde aanpak voor veilige webontwikkeling.}}$
 
 ---
 
-## <span style="color:#7FDBFF">**Fase 3: Verbeelden en Conceptualiseren**</span> 🎨✨
+## 🟣 **Fase 3: Verbeelden en Conceptualiseren**
 
-### <span style="color:#FFDC00">**1. Conceptuele Ontwikkeling**</span>
+### 🟡 **1. Conceptuele Ontwikkeling**
 - **CMD Methode: [Schelpenpad](https://cmdmethods.nl/methoden/schelpenpad/)**
-- **Beschrijving**: Vertaling van gebruikersbehoeften naar concrete ontwerpconcepten.
+- $\textcolor{purple}{\textsf{Beschrijving: Vertaling van gebruikersbehoeften naar concrete ontwerpconcepten.}}$
 - **Activiteiten**:
-  - Ontwikkeling van wireframes en prototypes op basis van gebruikersfeedback.
-  - Creatie van een stijlgids en moodboard voor de visuele identiteit van FitBuddy.
+  - $\textcolor{purple}{\textsf{Ontwikkeling van wireframes en prototypes op basis van gebruikersfeedback.}}$
+  - $\textcolor{purple}{\textsf{Creatie van een stijlgids en moodboard voor de visuele identiteit van FitBuddy.}}$
 
-### <span style="color:#2ECC40">**2. Gebruiksvriendelijk Interfaceontwerp**</span>
+### 🟠 **2. User-Friendly Interface Design**
 - **CMD Methode: [Stereoscope](https://cmdmethods.nl/methoden/stereoscoop/)**
-- **Beschrijving**: Ontwerp van een gebruiksvriendelijke interface.
+- $\textcolor{purple}{\textsf{Beschrijving: Ontwerp van een gebruiksvriendelijke interface.}}$
 - **Activiteiten**:
-  - Iteratieve ontwikkeling van wireframes en mockups.
-  - Implementatie van interactieve elementen en animaties voor een rijke gebruikerservaring.
+  - $\textcolor{purple}{\textsf{Iteratieve ontwikkeling van wireframes en mockups.}}$
+  - $\textcolor{purple}{\textsf{Implementatie van interactieve elementen en animaties voor een rijke gebruikerservaring.}}$
 
-### <span style="color:#FF851B">**3. Figma Team Workspace**</span>
+### 🟢 **3. Figma Team Workspace**
 - **CMD Methode: [Showtime](https://cmdmethods.nl/methoden/showtime/)**
-- **Beschrijving**: Samenwerking in Figma voor gezamenlijke ontwerpsessies.
+- $\textcolor{purple}{\textsf{Beschrijving: Samenwerking in Figma voor gezamenlijke ontwerpsessies.}}$
 - **Activiteiten**:
-  - Gebruik van Figma voor het delen van ontwerpelementen en het verzamelen van feedback.
-  - Documentatie van de evolutie van ontwerpen en beslissingen tijdens teamvergaderingen.
+  - $\textcolor{purple}{\textsf{Gebruik van Figma voor het delen van ontwerpelementen en het verzamelen van feedback.}}$
+  - $\textcolor{purple}{\textsf{Documentatie van de evolutie van ontwerpen en beslissingen tijdens teamvergaderingen.}}$
 
-### <span style="color:#FF4136">**Bewijsstukken**</span>
-- **Wireframes**: Ontwerpen van belangrijke schermen en interacties.
-- **Moodboard**: Visuele inspiratie en kleurenschema's.
-- **Stijlgids**: Documentatie van ontwerpbeslissingen en richtlijnen.
-- **Figma Link**: Link naar gedeelde Figma-werkruimte voor teamcollaboratie.
+### 🟣 **Bewijsstukken**
+- $\textcolor{orange}{\textsf{Wireframes: Ontwerpen van belangrijke schermen en interacties.}}$
+- $\textcolor{orange}{\textsf{Moodboard: Visuele inspiratie en kleurenschema's.}}$
+- $\textcolor{orange}{\textsf{Stijlgids: Documentatie van ontwerpbeslissingen en richtlijnen.}}$
+- $\textcolor{orange}{\textsf{Figma Link: Link naar gedeelde Figma-werkruimte voor teamcollaboratie.}}$
 
 ---
 
-## <span style="color:#7FDBFF">**Competentie C: Prototypen en Uitwerken**</span> 🛠️🖥️
+## 🔵 **Competentie C: Prototypen en Uitwerken**
 
-### <span style="color:#FFDC00">**1. Functioneel Prototype**</span>
+### 🟣 **1. Functioneel Prototype**
 - **CMD Methode: [Spinnenweb](https://cmdmethods.nl/methoden/spinnenweb/)**
-- **Beschrijving**: Ontwikkeling van een functioneel prototype volgens best practices.
+- $\textcolor{purple}{\textsf{Beschrijving: Ontwikkeling van een functioneel prototype volgens best practices.}}$
 - **Activiteiten**:
-  - Integratie van interacties en animaties voor een dynamische gebruikerservaring.
-  - Implementatie van responsieve ontwerpen en toegankelijkheidsfuncties.
-
-### <span style="color:#2ECC40">**2. Kwaliteitsborging**</span>
-- **CMD Methode: [Hotspot](https://cmdmethods.nl/methoden/hotspot/)**
-- **Beschrijving**: Gebruik van methoden en technologieën voor kwaliteitsborging.
-- **Activiteiten**:
-  - Code review en linter-configuratie voor consistentie en kwaliteit.
-  - Integratie van testmethoden (unit tests, end-to-end tests) voor robuustheid en betrouwbaarheid.
-
-### <span style="color:#FF851B">**3.
+  - $\textcolor{purple}{\textsf{Integratie van interacties en animaties voor een dynamische gebruikerservaring.}}$
+ 
