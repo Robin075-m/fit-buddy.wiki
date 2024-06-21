@@ -4,7 +4,7 @@ Deze wiki is een verzameling van mijn oefeningen, experimenten, leermomenten, mi
 
 
 
-## $\textcolor{Orange}{\textsf{💡 Fase 1: Ideeontwikkeling en Concept}}$ 
+## $\textcolor{Orange}{💡 Fase 1: Ideeontwikkeling en Concept}$ 
 
 - $\textcolor{green}{\textsf{Beschrijving: Initiëren van het project van concept tot FitBuddy.}}$
 - $\textcolor{green}{\textsf{Identificeren van problemen in de fitnessmarkt en mogelijke oplossingen.}}$
