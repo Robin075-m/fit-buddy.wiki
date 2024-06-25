@@ -258,9 +258,9 @@ Op basis van de requirement list uit fase 1 en je bevindingen uit fase 2 heb ik 
 hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de bevindingen op MoSCow volgerde gezet.
 ![WhatsApp Image 2024-06-17 at 03 30 06](https://github.com/Robin075-m/fit-buddy/assets/117133391/55fe7157-1a34-479b-b1d1-b95a8dea0739)
 
-Natuurlijk, hier is een minder formele en kortere versie van de MoSCoW-analyse voor FitBuddy:
 
----
+***
+
 
 ### 🎯 $\textcolor{darkblue}{\textsf{Must have}}$
 - **👥 Registratie en profielen**: Maak accounts aan voor gebruikers en trainers.
@@ -301,4 +301,374 @@ Natuurlijk, hier is een minder formele en kortere versie van de MoSCoW-analyse v
 - **📝 Sportblog**: Extra artikelen en tips.
 
 ---
+
+## 🛠️ 📐 $\textcolor{Orange}{\textsf{Fase 3: Verbeelden en Conceptualiseren}}$
+📌 Deze fase is gewijd aan het verbeelden en conceptualiseren van FitBuddy. We zullen prototypes creëren, de gekozen stijl visualiseren, en onze technische oplossingen implementeren. De focus ligt op het omzetten van ideeën en analyses uit fase 1 en 2 in tastbare ontwerpen en werkende componenten.
+
+$\textcolor{teal}{\textsf{🖥️ **Ontwikkelen van wireframes**: Creëren van fundamentele lay-outs en structuren om het ontwerp en de layout van de website te visualiseren.}}$
+
+$\textcolor{teal}{\textsf{ 📅 Taaktoewijzing en planning: Toewijzen van verantwoordelijkheden en maken van een gedetailleerde planning om tijdige voltooiing van projectmijlpalen te waarborgen.}}$
+
+$\textcolor{teal}{\textsf{🎨 Ontwerpen van stijlgids: Vaststellen van richtlijnen voor visuele en interactieve elementen, om consistentie in het ontwerp over de website te waarborgen.}}$
+
+$\textcolor{teal}{\textsf{ 🛠️ Bouwen van frontend-componenten: Construeren van gebruikersgerichte onderdelen van de website, zoals navigatiebalken, sliders en formulieren, op basis van wireframe- en stijlgidspecificaties.}}$
+
+$\textcolor{teal}{\textsf{🌟 Implementeren van dynamische frontend-elementen: Integreren van geavanceerde frontend-functies zoals uitklapbare sliders en Hero banners en etc, om de gebruikersinteractie te verbeteren.}}$
+
+$\textcolor{teal}{\textsf{ 💻 Backend-integratie en filtering: Ontwikkelen van backend-functionaliteiten voor het beheren van gegevensverwerking, inclusief database-integratie en gebruikersinteractielogica.}}$
+
+$\textcolor{teal}{\textsf{ 🔄 Revisie en iteratie: Voortdurend verzamelen van feedback, herzien van ontwerp en functionaliteit, en iteratieve verbeteringen doorvoeren om aan projectdoelen en verwachtingen te voldoen.}}$
+
+---
+
+
+
+### 📝 **Wireframes**
+$\textcolor{teal}{\textsf{📐 Ontwikkelen van wireframes gebaseerd op MoSCoW-eisen en feedbacksessies.}}$
+$\textcolor{teal}{\textsf{📋 Selecteren van de beste elementen uit verschillende wireframes en maken van een definitieve versie.}}$
+$\textcolor{teal}{\textsf{🧩 Verdeling van taken binnen het team op basis van de uiteindelijke wireframes.}}$
+
+$\textcolor{teal}{\textsf{🎨 Ontwerpen van de stijl gids met kleuren, typografie, en knoppenstijlen.}}$
+
+$\textcolor{teal}{\textsf{🔍 Ontwikkelen van responsieve sliders met animaties en hover effecten.}}$
+
+$\textcolor{teal}{\textsf{🏞️ Creëren van hero banners met videobackgrounds en dynamische inhoud.}}$
+
+$\textcolor{teal}{\textsf{💡 Implementeren van frontend en backend oplossingen, inclusief pop-up knoppen en data filtering.}}$
+
+
+
+
+**Proces:**
+We hebben besloten om verschillende soorten wireframes te maken die voldoen aan de MoSCoW eisen (Must have, Should have, Could have, en Won't have). Op basis hiervan hebben we een feedbacksessie gehouden, waarna we elementen hebben gekozen uit elke wireframe die het beste werkten. Vervolgens hebben we een definitieve wireframe gemaakt waar iedereen tevreden mee was en die haalbaar was qua codering.
+
+1. **Initiële Wireframes:** We hebben meerdere wireframes ontwikkeld voor verschillende pagina's, elk met een focus op specifieke functionaliteiten en designkenmerken volgens de MoSCoW-methode.
+ 
+
+<img width="1049" alt="Screenshot 2024-06-25 at 18 22 15" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/69e119c7-833b-4c9c-b786-c3aa86f42915">
+
+**Wireframes Raha versie 0.1**
+
+Bij deze wireframes heb ik geprobeerd om zoveel mogelijk de bevindingen uit het trendonderzoek toe te passen en een gebruiksvriendelijke ervaring te creëren. Ik heb de wireframes als een one-page ontwerp gemaakt met smooth scrolling tussen elke sectie. Elk scherm richt zich op één interactie en eenvoudige content om het gebruik zo simpel mogelijk te maken voor gebruikers (One primary action per screen). Ik heb bolletjes in de hoek van het scherm gebruikt om gebruikers te helpen navigeren en te laten weten waar ze zich bevinden; het aantal bolletjes komt overeen met het aantal secties/schermen en het geactiveerde bolletje toont op welke pagina de gebruiker zich bevindt. Op deze manier kunnen ze gemakkelijk door de pagina's navigeren zonder door alle content te hoeven scrollen of afgeleid te worden door overbodige informatie. Verder heb ik de stijlgids toegepast die voortkwam uit onze bevindingen in fase twee, om verschillende elementen te benadrukken en de gebruikerservaring te verbeteren. Hieronder volgen de ontvangen feedbackpunten op deze versie van mijn wireframes.
+
+
+
+2. **Feedback:**
+ - **Feedbackpunten:** Na het ontvangen van feedback op mijn wireframes had ik verschillende reacties. Berry vond het er goed uitzien en modern, wat me positief stemde. Aidin daarentegen merkte op dat het te veel op een app leek, terwijl ik juist dacht dat dit een moderne en intuïtieve benadering was. Robin waardeerde de achtergronden en de kleuren, maar vond sommige elementen te kleurrijk en suggereerde een meer gebalanceerd gebruik van kleuren.
+
+Over het algemeen vond men het idee van het hamburgermenu in plaats van een vaste navigatiebalk slim, omdat het minder ruimte inneemt op het scherm. Ook werd de moderne stijl gewaardeerd, hoewel er opgemerkt werd dat de kleuren beter gebruikt konden worden voor een meer gebalanceerd visueel effect. Het idee van een one-pager werd als minder praktisch gezien vanwege de hoeveelheid content die mogelijk nodig is, wat kan leiden tot langere laadtijden.
+
+Omdat ik en Aidin samen aan front-end werken hadden we de uitdaging om de keuze te maken. Hoewel hij niet helemaal tevreden was met de stijl, waren er veel positieve aspecten van de wireframes waar hij wel enthousiast over was. Samen hebben we geprobeerd een compromis te vinden dat de sterke punten van de wireframes behield, maar ook rekening hield met zijn suggesties voor verbetering.
+
+Het proces van besluitvorming was soms lastig en ik had het gevoel dat we minder tijd hadden kunnen besteden aan het vinden van een evenwichtige oplossing. De communicatie verliep over het algemeen goed, maar er is altijd ruimte voor verbetering om efficiënter te kunnen beslissen en tot een consensus te komen.
+   
+- **Actiepunten:** Na de feedback hebben we samen gezeten om elkaars stijlen en verwachtingen beter te begrijpen. We hebben besproken wat we mooi vinden en tegelijk praktisch is. Hierdoor hebben we enkele nieuwe  elementen gemaakt die we allemaal waarderen, om duidelijkheid te krijgen over de richting die we willen volgen en daardoor keuzes gemaakt. Hieronder is een foto van wat we samen hebben gemaakt.
+
+<img width="1154" alt="Screenshot 2024-06-25 at 18 58 14" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/e464593d-b2d7-40c0-8baf-cf60aabb0de7">
+
+
+
+3. **Definitieve Wireframes:** We hebben een definitieve set wireframes ontwikkeld op basis van de ontvangen feedback. Deze wireframes combineren de meest effectieve elementen uit onze initiële ontwerpen, en waren praktisch uitvoerbaar voor het gehele team. Aidin heeft deze wireframes ontworpen voor mobiele apparaten, mijn voorkeur ligt aan het starten met het ontwerp voor grotere schermen. Dit was vooral een kwestie van persoonlijke voorkeur, aangezien het niet veel invloed had op het uiteindelijke ontwerp.
+
+<img width="1000" alt="Screenshot 2024-06-25 at 19 06 49" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/f65c8fc8-7e54-4297-a467-4006643cd84c">
+
+
+
+---
+
+
+
+### **Teamleden en Rollen:**
+- $\textcolor{teal}{\textsf{📋 Takenverdeling en planning}}$:
+  - $\textcolor{green}{\textsf{Verdelen van taken op basis van de definitieve wireframes.}}$
+  - $\textcolor{green}{\textsf{Opstellen van een projectplanning met mijlpalen en deadlines.}}$
+
+
+**Taakverdeling:** Op basis van de definitieve wireframes hebben we taken verdeeld onder teamleden en zijn we aan de slag gegaan met de ontwikkeling. 
+
+<img width="538" alt="Screenshot 2024-06-25 at 19 21 09" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/6500868b-4148-4e8d-8294-0285e76cce91">
+
+Voor dit project heb ik zowel frontend als backend componenten aangepakt. Hoewel ik meer ervaring heb met frontend en daar mijn passie ligt, wilde ik mezelf uitdagen door ook de backend te verkennen. Dit proces heeft me waardevolle inzichten gegeven in hoe beide delen samenwerken en ik ben blij met de groei die ik heb doorgemaakt, ondanks de uitdagingen en mislukkingen die ik onderweg tegenkwam.
+
+---
+
+### 🎨 **Stijl Gids**
+
+  - $\textcolor{green}{\textsf{Bepalen van kleurenschema's, typografie en knoppenstijlen.}}$
+  - $\textcolor{green}{\textsf{Definiëren van animaties en overgangen voor de interface.}}$
+  - $\textcolor{green}{\textsf{Creëren van een moodboard om de algemene look-and-feel te illustreren.}}$
+
+
+#### **Kleurenpalet:**
+- **Primaire kleuren:** Blauw (#4A90E2), Groen (#50E3C2)
+- **Secundaire kleuren:** Oranje (#F5A623), Grijs (#4A4A4A)
+
+#### **Typografie:**
+- **Hoofdlettertype:** Roboto, sans-serif
+- **Koppen:** Bold, 24px
+- **Paragrafen:** Regular, 16px
+
+#### **Buttons:**
+- **Stijl:** Ronde hoeken, subtiele schaduw.
+- **Hover Effect:** Lichte kleurverandering en schaduw.
+
+#### **Mood en Feel:**
+- **Mood:** Energiek, motiverend.
+- **Feel:** Modern, gebruiksvriendelijk.
+
+#### **Animaties:**
+- **Voorbeelden:** Subtiele hover effecten, fade-in effecten voor content.
+- **Gebruik:** Gecontroleerd om laadtijd en prestaties te optimaliseren.
+
+**Voorbeeld Stijlgids:**
+<img width="600" alt="Stijlvoorbeeld" src="https://example.com/style-guide.png">
+
+
+---
+
+### 🧭 **Navigatiebalk**
+
+**Omschrijving:**
+De navigatiebalk biedt gebruikers eenvoudige toegang tot de hoofdsecties van FitBuddy met animaties en hover effecten voor een interactieve ervaring.
+
+#### **Kenmerken:**
+- **Animatie:** Fading in/uit van menu items.
+- **Vorm:** Ronde hoeken voor een modern uiterlijk.
+- **Responsive:** Past zich aan op verschillende schermformaten.
+- **Hover Effect:** Kleurverandering en schaduw.
+- **Curve Text:** Poging gedaan maar niet succesvol.
+
+#### **Code Voorbeeld:**
+
+```html
+<nav class="navbar">
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#trainers">Trainers</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<style>
+.navbar ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: #4A90E2;
+  border-radius: 10px;
+}
+.navbar ul li {
+  margin: 0 15px;
+}
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  transition: background-color 0.3s ease;
+}
+.navbar ul li a:hover {
+  background-color: #50E3C2;
+}
+</style>
+```
+
+**Voorbeeld Navigatiebalk:**
+<img width="600" alt="Navigatiebalk" src="https://example.com/nav-bar.png">
+
+---
+
+### 📱 **Responsieve Slider**
+
+**Omschrijving:**
+De slider toont testimonials en informatie op een aantrekkelijke manier en past zich aan op verschillende schermformaten.
+
+#### **Kenmerken:**
+- **Hover Effect:** Highlight en extra informatie.
+- **Animatie:** Vloeiende overgangen.
+- **Responsive:** Schaalbaar naar verschillende schermformaten.
+- **Stijl:** Aangepast op de algehele visuele stijl.
+- **Foto's:** Hogere resolutie voor duidelijkheid.
+- **JavaScript:** Voor hide en show functies, en linken.
+
+#### **Code Voorbeeld:**
+
+```html
+<div class="slider">
+  <div class="slide">Slide 1 Content</div>
+  <div class="slide">Slide 2 Content</div>
+  <div class="slide">Slide 3 Content</div>
+  <button class="next-btn">Next</button>
+</div>
+
+<style>
+.slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+.slide {
+  width: 100%;
+  display: none;
+  transition: transform 0.5s ease;
+}
+.slide.show {
+  display: block;
+}
+</style>
+
+<script>
+  let currentIndex = 0;
+  const slides = document.querySelectorAll('.slide');
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.toggle('show', i === index);
+    });
+  }
+  document.querySelector('.next-btn').addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % slides.length;
+    showSlide(currentIndex);
+  });
+  showSlide(currentIndex);
+</script>
+```
+
+**Voorbeeld Slider:**
+<img width="600" alt="Responsieve Slider" src="https://example.com/slider.png">
+
+---
+
+### 🏞️ **Hero Banner**
+
+**Omschrijving:**
+De hero banner trekt aandacht met een sterke visuele boodschap en een call-to-action, inclusief een videobackground.
+
+#### **Kenmerken:**
+- **Bron:** Adobe Express voor assets.
+- **JavaScript:** Beheer van dynamische inhoud.
+- **Wijzigingen t.o.v. origineel:** Toevoeging van progress bar en aanpassingen in animaties.
+- **Videobackground:** Voor visuele impact.
+- **Foto Cover:** Alternatief voor niet-videoweergave.
+- **Navigatie:** Ingebouwd voor een naadloze ervaring.
+
+#### **Code Voorbeeld:**
+
+```html
+<div class="hero-banner">
+  <video autoplay muted loop id="bg-video">
+    <source src="video.mp4" type="video/mp4">
+  </video>
+  <div class="content">
+    <h1>Welcome
+
+ to FitBuddy</h1>
+    <a href="#trainers" class="cta">Meet Our Trainers</a>
+  </div>
+</div>
+
+<style>
+.hero-banner {
+  position: relative;
+  height: 60vh;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+#bg-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.cta {
+  background: #50E3C2;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+</style>
+```
+
+**Voorbeeld Hero Banner:**
+<img width="600" alt="Hero Banner" src="https://example.com/hero-banner.png">
+
+---
+
+### 📂 **Backend Implementatie**
+
+**Omschrijving:**
+Gebruik van MongoDB voor gegevensbeheer en JavaScript voor het filteren van gegevens.
+
+#### **Kenmerken:**
+- **JavaScript voor Filtering:** Voor filteren van MongoDB arrays.
+- **Mislukte Codes:** Lessen geleerd uit pogingen die niet werkten.
+- **Gegevensbeheer:** Structuur van databases.
+
+#### **Code Voorbeeld:**
+
+```javascript
+const filterData = (data, criteria) => {
+  return data.filter(item => item.category === criteria);
+}
+
+// Voorbeeld gebruik:
+const data = [
+  { name: "Trainer A", category: "Strength" },
+  { name: "Trainer B", category: "Cardio" }
+];
+const filtered = filterData(data, "Strength");
+console.log(filtered); // Output: [{ name: "Trainer A", category: "Strength" }]
+```
+
+**Voorbeeld Backend Filtering:**
+<img width="600" alt="Backend Filtering" src="https://example.com/backend-filtering.png">
+
+**Lessen Geleerd:**
+- **Databeheer:** Effectieve organisatie en toegang van gegevens in MongoDB.
+- **Uitdagingen:** Oplossen van fouten in queries en filtering logica.
+
+---
+
+**Projectbestand:**
+Het volledige projectbestand, inclusief wireframes, prototypes en codes, is beschikbaar in de [projectrepository](https://example.com/project-repo).
+
+---
+
+
+
+
+- $\textcolor{teal}{\textsf{📚 Ontwikkelen van frontend-componenten}}$:
+  - $\textcolor{green}{\textsf{Implementeren van een responsieve navigatiebalk met animaties en hover-effecten.}}$
+  - $\textcolor{green}{\textsf{Ontwerpen van een curve-text-effect voor speciale elementen.}}$
+  - $\textcolor{green}{\textsf{Creëren van sliders met interactieve functies en responsiviteit.}}$
+  - $\textcolor{green}{\textsf{Ontwikkelen van hero banners met videoachtergronden en fotocovers.}}$
+
+- $\textcolor{teal}{\textsf{💻 Implementeren van dynamische frontend-elementen}}$:
+  - $\textcolor{green}{\textsf{Opzetten van een collapsible dropdown slider met hover- en klikacties.}}$
+  - $\textcolor{green}{\textsf{Importeren van animatielibraries en integreren van SVG-animaties.}}$
+  - $\textcolor{green}{\textsf{Maken van pop-upformulieren met dynamische knoppen en iconen.}}$
+
+- $\textcolor{teal}{\textsf{⚙️ Backend-integratie en filtering}}$:
+  - $\textcolor{green}{\textsf{Filteren van MongoDB-arrays met JavaScript voor dynamische inhoud.}}$
+  - $\textcolor{green}{\textsf{Analyseren en oplossen van backend-problemen door experimenteren met codes.}}$
+  - $\textcolor{green}{\textsf{Leren en toepassen van backend technieken door vallen en opstaan.}}$
+
+- $\textcolor{teal}{\textsf{📺 Integreren van YouTube-video's}}$:
+  - $\textcolor{green}{\textsf{Embedden van video's op de website en aanpassen voor responsiviteit.}}$
+  - $\textcolor{green}{\textsf{Optimaliseren van video-integratie voor verschillende apparaten.}}$
+
+- $\textcolor{teal}{\textsf{🔄 Revisie en iteratie}}$:
+  - $\textcolor{green}{\textsf{Doorlopen van revisierondes op basis van feedback van teamleden en testers.}}$
+  - $\textcolor{green}{\textsf{Aanscherpen van ontwerp en functionaliteit om aan de projectdoelen te voldoen.}}$
+  - $\textcolor{green}{\textsf{Documenteren van beslissingen en aanpassingen tijdens het proces.}}$
+
+---
+
+
 
