@@ -307,34 +307,25 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 
 $\textcolor{teal}{\textsf{🖥️ **Ontwikkelen van wireframes**: Creëren van fundamentele lay-outs en structuren om het ontwerp en de layout van de website te visualiseren.}}$
 
-$\textcolor{teal}{\textsf{ 📅 Taaktoewijzing en planning: Toewijzen van verantwoordelijkheden en maken van een gedetailleerde planning om tijdige voltooiing van projectmijlpalen te waarborgen.}}$
-
-$\textcolor{teal}{\textsf{🎨 Ontwerpen van stijlgids: Vaststellen van richtlijnen voor visuele en interactieve elementen, om consistentie in het ontwerp over de website te waarborgen.}}$
-
-$\textcolor{teal}{\textsf{ 🛠️ Bouwen van frontend-componenten: Construeren van gebruikersgerichte onderdelen van de website, zoals navigatiebalken, sliders en formulieren, op basis van wireframe- en stijlgidspecificaties.}}$
-
-$\textcolor{teal}{\textsf{🌟 Implementeren van dynamische frontend-elementen: Integreren van geavanceerde frontend-functies zoals uitklapbare sliders en Hero banners en etc, om de gebruikersinteractie te verbeteren.}}$
-
-$\textcolor{teal}{\textsf{ 💻 Backend-integratie en filtering: Ontwikkelen van backend-functionaliteiten voor het beheren van gegevensverwerking, inclusief database-integratie en gebruikersinteractielogica.}}$
-
-$\textcolor{teal}{\textsf{ 🔄 Revisie en iteratie: Voortdurend verzamelen van feedback, herzien van ontwerp en functionaliteit, en iteratieve verbeteringen doorvoeren om aan projectdoelen en verwachtingen te voldoen.}}$
+- $\textcolor{teal}{\textsf{ 📅 Taaktoewijzing en planning: Toewijzen van verantwoordelijkheden en maken van een gedetailleerde planning om tijdige voltooiing van projectmijlpalen te waarborgen.}}$
+- $\textcolor{teal}{\textsf{🎨 Ontwerpen van stijlgids: Vaststellen van richtlijnen voor visuele en interactieve elementen, om consistentie in het ontwerp over de website te waarborgen.}}$
+- $\textcolor{teal}{\textsf{ 🛠️ Bouwen van frontend-componenten: Construeren van gebruikersgerichte onderdelen van de website, zoals navigatiebalken, sliders en formulieren, op basis van wireframe- en stijlgidspecificaties.}}$
+- $\textcolor{teal}{\textsf{🌟 Implementeren van dynamische frontend-elementen: Integreren van geavanceerde frontend-functies zoals uitklapbare sliders en Hero banners en etc, om de gebruikersinteractie te verbeteren.}}$
+- $\textcolor{teal}{\textsf{ 💻 Backend-integratie en filtering: Ontwikkelen van backend-functionaliteiten voor het beheren van gegevensverwerking, inclusief database-integratie en gebruikersinteractielogica.}}$
+- $\textcolor{teal}{\textsf{ 🔄 Revisie en iteratie: Voortdurend verzamelen van feedback, herzien van ontwerp en functionaliteit, en iteratieve verbeteringen doorvoeren om aan projectdoelen en verwachtingen te voldoen.}}$
 
 ---
 
 
 
 ### 📝 **Wireframes**
-$\textcolor{teal}{\textsf{📐 Ontwikkelen van wireframes gebaseerd op MoSCoW-eisen en feedbacksessies.}}$
-$\textcolor{teal}{\textsf{📋 Selecteren van de beste elementen uit verschillende wireframes en maken van een definitieve versie.}}$
-$\textcolor{teal}{\textsf{🧩 Verdeling van taken binnen het team op basis van de uiteindelijke wireframes.}}$
-
-$\textcolor{teal}{\textsf{🎨 Ontwerpen van de stijl gids met kleuren, typografie, en knoppenstijlen.}}$
-
-$\textcolor{teal}{\textsf{🔍 Ontwikkelen van responsieve sliders met animaties en hover effecten.}}$
-
-$\textcolor{teal}{\textsf{🏞️ Creëren van hero banners met videobackgrounds en dynamische inhoud.}}$
-
-$\textcolor{teal}{\textsf{💡 Implementeren van frontend en backend oplossingen, inclusief pop-up knoppen en data filtering.}}$
+ $\textcolor{teal}{\textsf{📐 Ontwikkelen van wireframes gebaseerd op MoSCoW-eisen en feedbacksessies.}}$
+ $\textcolor{teal}{\textsf{📋 Selecteren van de beste elementen uit verschillende wireframes en maken van een definitieve versie.}}$
+ $\textcolor{teal}{\textsf{🧩 Verdeling van taken binnen het team op basis van de uiteindelijke wireframes.}}$
+ $\textcolor{teal}{\textsf{🎨 Ontwerpen van de stijl gids met kleuren, typografie, en knoppenstijlen.}}$
+ $\textcolor{teal}{\textsf{🔍 Ontwikkelen van responsieve sliders met animaties en hover effecten.}}$
+ $\textcolor{teal}{\textsf{🏞️ Creëren van hero banners met videobackgrounds en dynamische inhoud.}}$
+ $\textcolor{teal}{\textsf{💡 Implementeren van frontend en backend oplossingen, inclusief pop-up knoppen en data filtering.}}$
 
 
 
@@ -374,12 +365,11 @@ Het proces van besluitvorming was soms lastig en ik had het gevoel dat we minder
 
 
 
----
+
 
 
 
 ### **Teamleden en Rollen:**
-- $\textcolor{teal}{\textsf{📋 Takenverdeling en planning}}$:
   - $\textcolor{green}{\textsf{Verdelen van taken op basis van de definitieve wireframes.}}$
   - $\textcolor{green}{\textsf{Opstellen van een projectplanning met mijlpalen en deadlines.}}$
 
@@ -390,7 +380,7 @@ Het proces van besluitvorming was soms lastig en ik had het gevoel dat we minder
 
 Voor dit project heb ik zowel frontend als backend componenten aangepakt. Hoewel ik meer ervaring heb met frontend en daar mijn passie ligt, wilde ik mezelf uitdagen door ook de backend te verkennen. Dit proces heeft me waardevolle inzichten gegeven in hoe beide delen samenwerken en ik ben blij met de groei die ik heb doorgemaakt, ondanks de uitdagingen en mislukkingen die ik onderweg tegenkwam.
 
----
+
 
 ### 🎨 **Stijl Gids**
 
@@ -400,31 +390,37 @@ Voor dit project heb ik zowel frontend als backend componenten aangepakt. Hoewel
 
 
 #### **Kleurenpalet:**
-- **Primaire kleuren:** Blauw (#4A90E2), Groen (#50E3C2)
-- **Secundaire kleuren:** Oranje (#F5A623), Grijs (#4A4A4A)
+- **Primaire kleuren:** Wit rgba(255, 255, 255, 1), Zwart rgba(0, 0, 0, 1), 
+- **Secundaire kleuren:** Paars rgba(84, 90, 156, 1), Geel rgba(245, 206, 103, 1), Grijs rgba(62, 62, 62, 1), Rood rgba(255, 13, 0, 1)
 
 #### **Typografie:**
-- **Hoofdlettertype:** Roboto, sans-serif
-- **Koppen:** Bold, 24px
-- **Paragrafen:** Regular, 16px
+- **Hoofdlettertype:** monument extended , open sans
+
 
 #### **Buttons:**
-- **Stijl:** Ronde hoeken, subtiele schaduw.
-- **Hover Effect:** Lichte kleurverandering en schaduw.
+- **Stijl:** Ronde hoeken, subtiele schaduw, borders.
+- **Hover Effect:** kleurverandering .
+<img width="770" alt="Screenshot 2024-06-26 at 03 22 28" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/e4bc0b1f-af7f-42aa-b745-e08606fb5a23">
+
 
 #### **Mood en Feel:**
-- **Mood:** Energiek, motiverend.
-- **Feel:** Modern, gebruiksvriendelijk.
+- **Mood:** Energiek, motiverend , simple.
+- **Feel:** Modern, gebruiksvriendelijk, herkenbaar
 
 #### **Animaties:**
 - **Voorbeelden:** Subtiele hover effecten, fade-in effecten voor content.
 - **Gebruik:** Gecontroleerd om laadtijd en prestaties te optimaliseren.
 
-**Voorbeeld Stijlgids:**
-<img width="600" alt="Stijlvoorbeeld" src="https://example.com/style-guide.png">
+**Voorbeeld Stijl
+<img width="503" alt="Screenshot 2024-06-26 at 03 25 07" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/6a8a5676-5e47-4976-9e84-784395a92dbd">
+gids:**
 
 
----
+
+
+
+
+
 
 ### 🧭 **Navigatiebalk**
 
@@ -438,105 +434,387 @@ De navigatiebalk biedt gebruikers eenvoudige toegang tot de hoofdsecties van Fit
 - **Hover Effect:** Kleurverandering en schaduw.
 - **Curve Text:** Poging gedaan maar niet succesvol.
 
-#### **Code Voorbeeld:**
+### **Code Voorbeeld:**
 
-```html
-<nav class="navbar">
-  <ul>
-    <li><a href="#home">Home</a></li>
-    <li><a href="#trainers">Trainers</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
-
-<style>
-.navbar ul {
-  display: flex;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  background-color: #4A90E2;
-  border-radius: 10px;
-}
-.navbar ul li {
-  margin: 0 15px;
-}
-.navbar ul li a {
-  color: white;
-  text-decoration: none;
-  padding: 10px;
-  transition: background-color 0.3s ease;
-}
-.navbar ul li a:hover {
-  background-color: #50E3C2;
-}
-</style>
-```
-
-**Voorbeeld Navigatiebalk:**
-<img width="600" alt="Navigatiebalk" src="https://example.com/nav-bar.png">
+Voor het implementeren van de navigatiebalk gebruikte ik als bron [deze link](https://codepen.io/alexakasanjeev/pen/wMYBgE/). Vervolgens heb ik de code aangepast om aan onze specifieke projectvereisten te voldoen. Hieronder worden de gemaakte wijzigingen en de uiteindelijke code uitgelegd, inclusief commentaar bij elke sectie.
 
 ---
 
-### 📱 **Responsieve Slider**
-
-**Omschrijving:**
-De slider toont testimonials en informatie op een aantrekkelijke manier en past zich aan op verschillende schermformaten.
-
-#### **Kenmerken:**
-- **Hover Effect:** Highlight en extra informatie.
-- **Animatie:** Vloeiende overgangen.
-- **Responsive:** Schaalbaar naar verschillende schermformaten.
-- **Stijl:** Aangepast op de algehele visuele stijl.
-- **Foto's:** Hogere resolutie voor duidelijkheid.
-- **JavaScript:** Voor hide en show functies, en linken.
-
-#### **Code Voorbeeld:**
+#### **HTML Code**
 
 ```html
-<div class="slider">
-  <div class="slide">Slide 1 Content</div>
-  <div class="slide">Slide 2 Content</div>
-  <div class="slide">Slide 3 Content</div>
-  <button class="next-btn">Next</button>
-</div>
 
-<style>
-.slider {
-  position: relative;
-  width: 100%;
-  overflow: hidden;
+<!-- Header die de navigatie en het hamburger-icoon bevat -->
+<header>
+  <!-- Hamburger-icoon -->
+  <div class="bars" id="nav-action">
+    <span class="bar"></span>
+  </div>
+
+  <!-- Navigatielist -->
+  <nav id="nav">
+    <ul class="navlist">
+      <li class="shape-circle circle-one">
+        <a href="/overzicht">Overzicht</a>
+      </li>
+      <li class="shape-circle circle-two">
+        <a href="/trendingworkouts.ejs">Trending Workouts</a>
+      </li>
+      <li class="shape-circle circle-three">
+        <a href="/login">Login</a>
+      </li>
+      <li class="shape-circle circle-five">
+        <a href="/">Home</a>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+```
+
+**Uitleg:**
+- **Navigatielist:** De links in de navigatiebalk zijn gewijzigd naar "Overzicht," "Trending Workouts," "Login," en "Home," in plaats van de oorspronkelijke links.
+- **Navigatiestructuur:** De cirkelvormige structuur van de links is behouden en aangepast voor de nieuwe inhoud.
+- **Hamburger-icoon:** Gebruikt voor het toggelen van de zichtbaarheid van de navigatielinks op kleinere schermen.
+
+---
+
+#### **CSS Code**
+
+```css
+/* Styling voor het hamburger-icoon */
+.bars {
+  position: absolute;
+  width: 35px;
+  height: 40px;
+  top: 40px;
+  right: 50px;
+  cursor: pointer;
+  z-index: 101;
+  padding-top: 10px;
 }
-.slide {
+
+.bar {
   width: 100%;
-  display: none;
-  transition: transform 0.5s ease;
+  height: 4px;
+  background-color: #fff;
+  position: absolute;
 }
-.slide.show {
+
+.bars span::before,
+.bars span::after {
+  content: "";
   display: block;
+  background-color: #fff;
+  width: 100%;
+  height: 4px;
+  position: absolute;
 }
-</style>
 
-<script>
-  let currentIndex = 0;
-  const slides = document.querySelectorAll('.slide');
-  function showSlide(index) {
-    slides.forEach((slide, i) => {
-      slide.classList.toggle('show', i === index);
-    });
+.bar::before {
+  transform: translateY(-9px);
+}
+
+.bar::after {
+  transform: translateY(9px);
+}
+
+.bars.active .bar {
+  background-color: transparent;
+}
+
+.bars.active span::before {
+  animation: top-bar 1s;
+  animation-fill-mode: forwards;
+}
+
+.bars.active span::after {
+  animation: bottom-bar 1s;
+  animation-fill-mode: forwards;
+}
+
+/* Styling voor de navigatielinks */
+#nav {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  transition: all 1s;
+  z-index: -1;
+  overflow: hidden;
+  opacity: 0;
+}
+
+#nav a {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  line-height: 60vw;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  text-indent: 50vw;
+  border-radius: 50%;
+  transition: all .5s;
+}
+
+#nav a:hover {
+  background: rgb(255, 255, 255);
+}
+
+.navlist ul {
+  list-style: none;
+}
+
+/* Zichtbare navigatie-instellingen */
+.visible {
+  z-index: 100 !important;
+  opacity: 1 !important;
+}
+
+/* Styling voor de cirkelvormige list */
+.shape-circle {
+  border-radius: 50%;
+  width: 20vw;
+  height: 20vw;
+  top: -10vw;
+  right: -10vw;
+  position: absolute;
+  transition: all 1s ease-in-out;
+  background: rgba(195, 148, 0, 1);
+  box-shadow: 0 0px 0px rgb(124, 95, 0);
+}
+
+nav.visible li:first-child {
+  width: 200vw;
+  height: 200vw;
+  top: -100vw;
+  right: -100vw;
+  z-index: 5;
+  transition: all .5s ease-in-out;
+  box-shadow: 0 0px 80px rgb(99, 73, 1);
+}
+
+nav.visible li:nth-child(2) {
+  width: 150vw;
+  height: 150vw;
+  top: -75vw;
+  right: -75vw;
+  z-index: 6;
+  transition: all .6s ease-in-out;
+  box-shadow: 0 0px 80px rgb(99, 73, 1);
+}
+
+nav.visible li:nth-child(3) {
+  width: 100vw;
+  height: 100vw;
+  top: -50vw;
+  right: -50vw;
+  z-index: 7;
+  transition: all .7s ease-in-out;
+  box-shadow: 0 0px 80px rgb(99, 73, 1);
+}
+
+nav.visible li:last-child {
+  width: 50vw;
+  height: 50vw;
+  top: -25vw;
+  right: -25vw;
+  z-index: 8;
+  transition: all .8s ease-in-out;
+  box-shadow: 0 0px 80px rgb(99, 73, 1);
+}
+
+nav.visible li:first-child a {
+  line-height: 265vw !important;
+  text-indent: 10vw !important;
+}
+
+nav.visible li:nth-child(2) a {
+  line-height: 200vw !important;
+  text-indent: 10vw !important;
+}
+
+nav.visible li:nth-child(3) a {
+  line-height: 137vw !important;
+  text-indent: 17vw !important;
+}
+
+nav.visible li:last-child a {
+  line-height: 70vw !important;
+  text-indent: 12vw !important;
+}
+
+/* Responsief ontwerp voor kleinere schermen */
+@media (max-width: 768px) {
+  .bars {
+    top: 20px;
+    right: 20px;
+    width: 25px;
+    height: 35px;
+    padding-top: 7px;
   }
-  document.querySelector('.next-btn').addEventListener('click', () => {
-    currentIndex = (currentIndex + 1) % slides.length;
-    showSlide(currentIndex);
-  });
-  showSlide(currentIndex);
-</script>
+
+  #nav a {
+    line-height: 30vw;
+    text-indent: 25vw;
+    position: relative;
+    top: 20px;
+    left: -40px;
+    padding: 30px;
+  }
+
+  .shape-circle {
+    width: 30vw;
+    height: 30vw;
+    top: -20vw;
+    right: -20vw;
+  }
+
+  nav.visible li:first-child {
+    width: 100vw;
+    height: 100vw;
+    top: -50vw;
+    right: -50vw;
+  }
+
+  nav.visible li:nth-child(2) {
+    width: 75vw;
+    height: 75vw;
+    top: -37.5vw;
+    right: -37.5vw;
+  }
+
+  nav.visible li:nth-child(3) {
+    width: 50vw;
+    height: 50vw;
+    top: -25vw;
+    right: -25vw;
+  }
+
+  nav.visible li:last-child {
+    width: 25vw;
+    height: 25vw;
+    top: -12.5vw;
+    right: -12.5vw;
+  }
+
+  nav.visible li:first-child a {
+    line-height: 132.5vw !important;
+    text-indent: 5vw !important;
+  }
+
+  nav.visible li:nth-child(2) a {
+    line-height: 100vw !important;
+    text-indent: 5vw !important;
+  }
+
+  nav.visible li:nth-child(3) a {
+    line-height: 68.5vw !important;
+    text-indent: 8.5vw !important;
+  }
+
+  nav.visible li:last-child a {
+    line-height: 35vw !important;
+    text-indent: 6vw !important;
+  }
+}
+
+/* Animaties voor de hamburgerbalken */
+@keyframes top-bar {
+  50% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: rotate(45deg) translateY(0);
+  }
+}
+
+@keyframes bottom-bar {
+  50% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: rotate(-45deg) translateY(0);
+  }
+}
 ```
 
-**Voorbeeld Slider:**
-<img width="600" alt="Responsieve Slider" src="https://example.com/slider.png">
+**Uitleg:**
+- **Hamburger-icoon:** Het hamburger-icoon is aangepast voor een betere zichtbaarheid en gebruiksvriendelijkheid. De animatie verandert de balken in een kruisje bij activering.
+- **Navigatielist:** De tekst is gecentreerd in cirkelvormige gebieden met een gele achtergrond en schaduweffecten.
+- **Responsief ontwerp:** Aanpassingen voor kleinere schermen, zoals verkleinde iconen
+
+ en aangepaste posities en afmetingen van de navigatielinks.
+- **Animaties:** Toegevoegd om de transformatie van het hamburger-icoon te animeren wanneer het menu wordt geopend en gesloten.
+
+
+
+#### **JavaScript Code**
+
+```javascript
+// JavaScript voor het toggelen van de zichtbaarheid van het navigatiemenu
+document.querySelector('#nav-action').addEventListener('click', barClicked);
+
+function barClicked() {
+  // Toggle de klasse 'active' voor het hamburger-icoon
+  this.classList.toggle('active');
+  // Toggle de klasse 'visible' voor de navigatie
+  document.querySelector('#nav').classList.toggle('visible');
+}
+```
+
+**Uitleg:**
+- **Click Event Listener:** Een event listener toegevoegd aan het hamburger-icoon (`#nav-action`) die de `barClicked` functie aanroept wanneer erop geklikt wordt.
+- **Toggle Klassen:** De `barClicked` functie toggelt de klasse `active` voor het hamburger-icoon en de klasse `visible` voor het navigatiemenu, wat de zichtbaarheid van de navigatielinks regelt.
+
+
+
+
+### **Algemene Aanpassingen ten Opzichte van de Bron**
+
+- **Linkstructuur:** De links zijn gewijzigd naar relevante pagina's zoals "Overzicht," "Trending Workouts," "Login," en "Home."
+- **Styling:** De styling is aangepast dat het bij onze style guide past , inclusief gele cirkelvormige knoppen en schaduweffecten.
+- **Responsief Ontwerp:** Extra styling toegevoegd om de navigatiebalk geschikt te maken voor kleinere schermen, hoewel volledige responsive optimalisatie geen vereiste was.
+- **JavaScript:** Toegevoegd om de navigatielinks te toggelen via het hamburger-icoon, wat zorgt voor een intuïtieve gebruikerservaring.
 
 ---
+
+### Resultaten
+
+
+1. **Desktop Weergave met hover effect:**
+
+<img width="1725" alt="Screenshot 2024-06-26 at 03 44 00" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/02f40c62-75b5-4d6d-9eaa-aea4b41087f6">
+
+
+2. **Mobiele Weergave:**
+
+<img width="698" alt="Screenshot 2024-06-26 at 03 44 36" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/30c42930-4620-44ff-9178-a17b23c39441">
+
+
+
+3. **Geopende en gesloten hamburger icon:**
+
+<img width="532" alt="Screenshot 2024-06-26 at 03 45 46" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/c88a1d95-dc4d-48cd-bdae-1bab37cc75b5">
+
+
+####Tekst Boogvormen in het Hamburger Menu
+
+Ik heb verschillende methoden onderzocht om de tekst in het hamburger menu een gebogen vorm te geven:
+
+Gebruik van SVG: Ik heb geprobeerd een SVG te maken in de vorm van een boog en de tekst eromheen te plaatsen. Vervolgens probeerde ik de SVG met behulp van CSS te verbergen, zodat de tekst de vorm van de boog kreeg. Dit bleek echter te ingewikkeld en niet volledig succesvol.
+
+CSS Positioning: Ik heb geëxperimenteerd met position: relative en andere CSS-positioneringstechnieken om de tekst in een gebogen vorm te plaatsen. Dit leverde echter niet het gewenste resultaat op.
+
+Omdat we geen responsief ontwerp nodig hadden en de tekst er op een groot scherm goed uitzag, heb ik besloten om deze functionaliteit voorlopig te laten voor wat het is. Aan het einde van het project zou ik hier verder naar kijken als er tijd over was, maar dit was helaas niet het geval.
+
+
+
+
+
 
 ### 🏞️ **Hero Banner**
 
