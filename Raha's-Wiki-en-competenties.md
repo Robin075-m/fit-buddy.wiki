@@ -411,14 +411,156 @@ Voor dit project heb ik zowel frontend als backend componenten aangepakt. Hoewel
 - **Voorbeelden:** Subtiele hover effecten, fade-in effecten voor content.
 - **Gebruik:** Gecontroleerd om laadtijd en prestaties te optimaliseren.
 
-**Voorbeeld Stijl
+**Voorbeeld Stijlgids:**
+
 <img width="503" alt="Screenshot 2024-06-26 at 03 25 07" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/6a8a5676-5e47-4976-9e84-784395a92dbd">
-gids:**
 
 
 
 
 
+
+
+
+### 🏞️ ** Hero Banner **
+
+
+https://github.com/Robin075-m/fit-buddy/assets/117133391/f7067cfa-9810-4bf4-8c20-8cad906afb43
+
+
+**Omschrijving:**
+Ik heb een content slider gemaakt die automatisch en handmatig kan wisselen tussen vier verschillende banners. Elke banner kan verschillende soorten inhoud bevatten, zoals afbeeldingen en video's. Ik heb de code aangepast en uitgebreid met nieuwe functies, en sommige delen zijn vereenvoudigd of verwijderd. De gebruikte assets, zoals afbeeldingen en video's, heb ik zelf gemaakt in Adobe Express om beter bij het concept te passen. Ik heb er ook voor gezorgd dat de stijl consistent is en voldoet aan een specifieke style guide.
+
+#### **Kenmerken:**
+• Automatisch wisselen: De slider schakelt automatisch om de 5 seconden naar de volgende banner.
+• Handmatige bediening: Gebruikers kunnen handmatig tussen banners schakelen door op de labels te klikken.
+• Custom assets: Afbeeldingen en video's zijn zelfgemaakt en passen bij het concept van de slider.
+• Stijl consistentie: De stijl volgt een bepaalde style guide.
+
+### Code voorbeeld
+Voor het MAKEN van de HERO BANNER gebruikte ik als bron [deze link](https://codepen.io/raha-khodabakhsh/pen/VwOWPRN). Vervolgens heb ik de code aangepast. Hieronder worden de gemaakte wijzigingen en de uiteindelijke code uitgelegd, inclusief commentaar bij elke sectie.
+
+#### **HTML Code :**
+
+<img width="400" alt="Screenshot 2024-06-26 at 21 11 07" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/6f68b76d-4702-4586-9cdc-34feec6424a3">
+
+
+**Uitleg HTML:**
+
+* Radiobuttons: Ik gebruik vier verborgen radiobuttons om de banners te selecteren. Deze radiobuttons schakelen automatisch of handmatig tussen de banners.
+* Banners: Elk <div> element met de klasse banner vertegenwoordigt een individuele banner. De eerste banner bevat tekst, en de tweede banner heeft een video als achtergrond.
+* Handmatige bediening: De <label> elementen fungeren als knoppen voor handmatige bediening van de banners. Ze zijn verbonden met de radiobuttons en activeren de bijbehorende banner wanneer ze worden aangeklikt.
+
+
+
+#### **JavaScript Code**
+
+<img width="400" alt="Screenshot 2024-06-26 at 21 10 21" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/5245aeb0-b73c-48b8-ab96-f41cb9ee39be">
+
+**Uitleg JS:**
+Huidige slide: Ik gebruik de variabele currentIndex om bij te houden welke slide momenteel actief is.
+Automatische wisseling: De functie bannerSwitcher schakelt automatisch naar de volgende banner. Als de laatste banner is bereikt, stopt de automatische wisseling.
+Interval: Met setInterval laat ik de functie bannerSwitcher elke 5 seconden uitvoeren om de banners automatisch te wisselen.
+Handmatige bediening: Ik zorg ervoor dat wanneer een gebruiker handmatig een banner selecteert, de automatische wisseling wordt gestopt.
+
+#### **CSS Code**
+
+<img width="900" alt="Screenshot 2024-06-26 at 21 09 25" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/bb47e6a9-4d12-4bd6-ba97-9d96b679543c">
+
+
+
+**Uitleg CSS:**
+
+``Lettertypes: Ik heb custom lettertypes toegevoegd die lokaal beschikbaar zijn.
+``Kleuren en variabelen: Ik heb CSS variabelen (--main-font, --main-color, etc.) gedefinieerd voor consistente stijl en eenvoudig onderhoud.
+``Banner stijlen: De banner klasse zorgt ervoor dat elke banner de volledige sectie beslaat en mooi overvloeit bij wisseling.
+``Videoachtergrond: Voor de tweede banner gebruik ik een videoachtergrond die ik via object-fit aanpas om de volledige ruimte te vullen.
+``Knoppen en voortgangsbalken: De knoppen en voortgangsbalken hebben overgangseffecten voor een vloeiende interactie en visuele feedback.
+
+### Vergelijking en Uitleg
+Hier is een gedetailleerde vergelijking van de oorspronkelijke code en de aangepaste code met uitleg over de aanpassingen:
+Vergelijking en Uitleg
+
+**1. Gebruik van CSS Variabelen**
+
+
+<img width="452" alt="image" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/ca0918c9-5516-4bd1-a9a2-07e6c4505d17">
+ 
+**Uitleg:**
+In de aangepaste code zijn Less-variabelen vervangen door CSS-variabelen. CSS-variabelen bieden bredere ondersteuning en dynamischere styling in moderne browsers. Het gebruik van :root zorgt ervoor dat de variabelen beschikbaar zijn in het hele document.
+
+**2. Automatisch Wisselen van Banners**
+
+
+ 
+<img width="452" alt="image" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/4a9fa206-5d42-426d-b893-ea03c0b13550">
+
+**Uitleg:**
+In de aangepaste code is jQuery vervangen door native JavaScript. Dit maakt de code lichter en vermindert afhankelijkheden. De banner wisselt automatisch elke 5 seconden, en door gebruik van nextElementSibling en :first-of-type blijft de functionaliteit behouden.
+
+
+**3. Toevoeging van Video Achtergrond**
+Originele Code: Had geen video-achtergrond.
+
+
+<img width="377" alt="image" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/ef1d5a3b-a5ea-495c-9fe8-3bd438ecac58">
+
+ 
+
+**Uitleg:**
+Een video is toegevoegd als achtergrond voor de tweede banner, waardoor een dynamischere en aantrekkelijkere ervaring wordt gecreëerd. Het video-element is gestyled om de volledige ruimte te vullen zonder de andere inhoud te overlappen.
+
+
+**4. Verbeteringen in Knoppen en Overgangen**
+
+
+<img width="452" alt="image" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/6ae400ee-2463-4a50-9458-94e1cc6ce658">
+ 
+**Uitleg:**
+Knoppen hebben nu een vloeiende overgang met box-shadow en unieke rondingen voor de eerste en laatste knoppen, wat zorgt voor visuele feedback en een betere gebruikerservaring.
+
+
+**5. Voortgangsbalken bij Labels**
+
+
+<img width="452" alt="image" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/146b1459-4ddd-47bd-ad8d-b84af412df10">
+
+**Uitleg:**
+Voortgangsbalken zijn vergroot en gestyled met ronde hoeken voor een moderne uitstraling. De animatie is verbeterd voor vloeiende overgangen, en de background kleur past zich dynamisch aan.
+
+**6. Stijl en Consistentie**
+
+ 
+<img width="452" alt="image" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/1f5000ca-dede-48f2-a339-0fbfeb632449">
+
+
+**Uitleg:**
+De aangepaste code vereenvoudigt de basisinstellingen voor stijlen en zorgt voor consistentie in lettertypes en kleuren, door gebruik te maken van CSS-variabelen.
+
+**7. font import**
+
+ 
+<img width="388" alt="image" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/88a2a740-74f4-467b-893a-3fd3f87ea2ca">
+
+**Uitleg:** In plaats van lettertypes lokaal te laden, worden ze nu geïmporteerd via Google Fonts.
+
+Deze veranderingen zorgen voor betere onderhoudbaarheid, performance, en gebruikerservaring.
+
+### Assest
+
+#### Foto's
+
+Voor de banners heb ik specifieke afbeeldingen gemaakt die passen bij het thema en de sfeer van de website. Hierbij heb ik gebruik gemaakt van Adobe Express om aangepaste afbeeldingen te creëren.
+
+hier zijn er paar voorbeelden van mijn process van het maken van de covers.
+
+<img width="500" alt="Screenshot 2024-06-26 at 18 43 40" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/e99101c4-16af-4936-a85b-138522a6899f"> <img width="500" alt="Screenshot 2024-06-26 at 18 43 18" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/eeb6c3d8-8893-4e9a-833a-a087dbf9e03a">
+
+
+Deze afbeeldingen zijn niet alleen visueel aantrekkelijk, maar zijn ook ontworpen om aan te sluiten bij de stijlgids van de website.
+
+
+--
 
 
 
@@ -442,35 +584,8 @@ Voor het implementeren van de navigatiebalk gebruikte ik als bron [deze link](ht
 
 #### **HTML Code**
 
-```html
+<img width="400" alt="Screenshot 2024-06-26 at 20 48 34" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/7d1c62f0-f145-4c18-a4d6-4c97baaf4194">
 
-<!-- Header die de navigatie en het hamburger-icoon bevat -->
-<header>
-  <!-- Hamburger-icoon -->
-  <div class="bars" id="nav-action">
-    <span class="bar"></span>
-  </div>
-
-  <!-- Navigatielist -->
-  <nav id="nav">
-    <ul class="navlist">
-      <li class="shape-circle circle-one">
-        <a href="/overzicht">Overzicht</a>
-      </li>
-      <li class="shape-circle circle-two">
-        <a href="/trendingworkouts.ejs">Trending Workouts</a>
-      </li>
-      <li class="shape-circle circle-three">
-        <a href="/login">Login</a>
-      </li>
-      <li class="shape-circle circle-five">
-        <a href="/">Home</a>
-      </li>
-    </ul>
-  </nav>
-</header>
-
-```
 
 **Uitleg:**
 - **Navigatielist:** De links in de navigatiebalk zijn gewijzigd naar "Overzicht," "Trending Workouts," "Login," en "Home," in plaats van de oorspronkelijke links.
@@ -481,266 +596,7 @@ Voor het implementeren van de navigatiebalk gebruikte ik als bron [deze link](ht
 
 #### **CSS Code**
 
-```css
-/* Styling voor het hamburger-icoon */
-.bars {
-  position: absolute;
-  width: 35px;
-  height: 40px;
-  top: 40px;
-  right: 50px;
-  cursor: pointer;
-  z-index: 101;
-  padding-top: 10px;
-}
-
-.bar {
-  width: 100%;
-  height: 4px;
-  background-color: #fff;
-  position: absolute;
-}
-
-.bars span::before,
-.bars span::after {
-  content: "";
-  display: block;
-  background-color: #fff;
-  width: 100%;
-  height: 4px;
-  position: absolute;
-}
-
-.bar::before {
-  transform: translateY(-9px);
-}
-
-.bar::after {
-  transform: translateY(9px);
-}
-
-.bars.active .bar {
-  background-color: transparent;
-}
-
-.bars.active span::before {
-  animation: top-bar 1s;
-  animation-fill-mode: forwards;
-}
-
-.bars.active span::after {
-  animation: bottom-bar 1s;
-  animation-fill-mode: forwards;
-}
-
-/* Styling voor de navigatielinks */
-#nav {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  transition: all 1s;
-  z-index: -1;
-  overflow: hidden;
-  opacity: 0;
-}
-
-#nav a {
-  color: rgb(0, 0, 0);
-  text-decoration: none;
-  line-height: 60vw;
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  text-indent: 50vw;
-  border-radius: 50%;
-  transition: all .5s;
-}
-
-#nav a:hover {
-  background: rgb(255, 255, 255);
-}
-
-.navlist ul {
-  list-style: none;
-}
-
-/* Zichtbare navigatie-instellingen */
-.visible {
-  z-index: 100 !important;
-  opacity: 1 !important;
-}
-
-/* Styling voor de cirkelvormige list */
-.shape-circle {
-  border-radius: 50%;
-  width: 20vw;
-  height: 20vw;
-  top: -10vw;
-  right: -10vw;
-  position: absolute;
-  transition: all 1s ease-in-out;
-  background: rgba(195, 148, 0, 1);
-  box-shadow: 0 0px 0px rgb(124, 95, 0);
-}
-
-nav.visible li:first-child {
-  width: 200vw;
-  height: 200vw;
-  top: -100vw;
-  right: -100vw;
-  z-index: 5;
-  transition: all .5s ease-in-out;
-  box-shadow: 0 0px 80px rgb(99, 73, 1);
-}
-
-nav.visible li:nth-child(2) {
-  width: 150vw;
-  height: 150vw;
-  top: -75vw;
-  right: -75vw;
-  z-index: 6;
-  transition: all .6s ease-in-out;
-  box-shadow: 0 0px 80px rgb(99, 73, 1);
-}
-
-nav.visible li:nth-child(3) {
-  width: 100vw;
-  height: 100vw;
-  top: -50vw;
-  right: -50vw;
-  z-index: 7;
-  transition: all .7s ease-in-out;
-  box-shadow: 0 0px 80px rgb(99, 73, 1);
-}
-
-nav.visible li:last-child {
-  width: 50vw;
-  height: 50vw;
-  top: -25vw;
-  right: -25vw;
-  z-index: 8;
-  transition: all .8s ease-in-out;
-  box-shadow: 0 0px 80px rgb(99, 73, 1);
-}
-
-nav.visible li:first-child a {
-  line-height: 265vw !important;
-  text-indent: 10vw !important;
-}
-
-nav.visible li:nth-child(2) a {
-  line-height: 200vw !important;
-  text-indent: 10vw !important;
-}
-
-nav.visible li:nth-child(3) a {
-  line-height: 137vw !important;
-  text-indent: 17vw !important;
-}
-
-nav.visible li:last-child a {
-  line-height: 70vw !important;
-  text-indent: 12vw !important;
-}
-
-/* Responsief ontwerp voor kleinere schermen */
-@media (max-width: 768px) {
-  .bars {
-    top: 20px;
-    right: 20px;
-    width: 25px;
-    height: 35px;
-    padding-top: 7px;
-  }
-
-  #nav a {
-    line-height: 30vw;
-    text-indent: 25vw;
-    position: relative;
-    top: 20px;
-    left: -40px;
-    padding: 30px;
-  }
-
-  .shape-circle {
-    width: 30vw;
-    height: 30vw;
-    top: -20vw;
-    right: -20vw;
-  }
-
-  nav.visible li:first-child {
-    width: 100vw;
-    height: 100vw;
-    top: -50vw;
-    right: -50vw;
-  }
-
-  nav.visible li:nth-child(2) {
-    width: 75vw;
-    height: 75vw;
-    top: -37.5vw;
-    right: -37.5vw;
-  }
-
-  nav.visible li:nth-child(3) {
-    width: 50vw;
-    height: 50vw;
-    top: -25vw;
-    right: -25vw;
-  }
-
-  nav.visible li:last-child {
-    width: 25vw;
-    height: 25vw;
-    top: -12.5vw;
-    right: -12.5vw;
-  }
-
-  nav.visible li:first-child a {
-    line-height: 132.5vw !important;
-    text-indent: 5vw !important;
-  }
-
-  nav.visible li:nth-child(2) a {
-    line-height: 100vw !important;
-    text-indent: 5vw !important;
-  }
-
-  nav.visible li:nth-child(3) a {
-    line-height: 68.5vw !important;
-    text-indent: 8.5vw !important;
-  }
-
-  nav.visible li:last-child a {
-    line-height: 35vw !important;
-    text-indent: 6vw !important;
-  }
-}
-
-/* Animaties voor de hamburgerbalken */
-@keyframes top-bar {
-  50% {
-    transform: translateY(0);
-  }
-  100% {
-    transform: rotate(45deg) translateY(0);
-  }
-}
-
-@keyframes bottom-bar {
-  50% {
-    transform: translateY(0);
-  }
-  100% {
-    transform: rotate(-45deg) translateY(0);
-  }
-}
-```
+<img width="400" alt="Screenshot 2024-06-26 at 21 00 15" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/6c91d967-bb3e-4b81-afbf-2bd24790578d">
 
 **Uitleg:**
 - **Hamburger-icoon:** Het hamburger-icoon is aangepast voor een betere zichtbaarheid en gebruiksvriendelijkheid. De animatie verandert de balken in een kruisje bij activering.
@@ -754,17 +610,8 @@ nav.visible li:last-child a {
 
 #### **JavaScript Code**
 
-```javascript
-// JavaScript voor het toggelen van de zichtbaarheid van het navigatiemenu
-document.querySelector('#nav-action').addEventListener('click', barClicked);
+<img width="400" alt="Screenshot 2024-06-26 at 21 02 35" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/e8de1384-07e8-4650-8ef6-720367157a40">
 
-function barClicked() {
-  // Toggle de klasse 'active' voor het hamburger-icoon
-  this.classList.toggle('active');
-  // Toggle de klasse 'visible' voor de navigatie
-  document.querySelector('#nav').classList.toggle('visible');
-}
-```
 
 **Uitleg:**
 - **Click Event Listener:** Een event listener toegevoegd aan het hamburger-icoon (`#nav-action`) die de `barClicked` functie aanroept wanneer erop geklikt wordt.
@@ -787,7 +634,7 @@ function barClicked() {
 
 1. **Desktop Weergave met hover effect:**
 
-<img width="1725" alt="Screenshot 2024-06-26 at 03 44 00" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/02f40c62-75b5-4d6d-9eaa-aea4b41087f6">
+<img width="400" alt="Screenshot 2024-06-26 at 03 44 00" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/02f40c62-75b5-4d6d-9eaa-aea4b41087f6">
 
 
 2. **Mobiele Weergave:**
@@ -798,7 +645,7 @@ function barClicked() {
 
 3. **Geopende en gesloten hamburger icon:**
 
-<img width="532" alt="Screenshot 2024-06-26 at 03 45 46" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/c88a1d95-dc4d-48cd-bdae-1bab37cc75b5">
+<img width="400" alt="Screenshot 2024-06-26 at 03 45 46" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/c88a1d95-dc4d-48cd-bdae-1bab37cc75b5">
 
 
 ####Tekst Boogvormen in het Hamburger Menu
@@ -813,108 +660,117 @@ Omdat we geen responsief ontwerp nodig hadden en de tekst er op een groot scherm
 
 
 
+### ↔️  ** scrollende marquee (iconenbalk) **
+
+https://github.com/Robin075-m/fit-buddy/assets/117133391/46ec486f-1807-4415-9036-6146cca6f667
+
+
+### Omschrijving:
+Ik heb een horizontale scrollende balk gemaakt met pictogrammen die automatisch herhaald worden. De balk heeft een achtergrondkleur en de pictogrammen bewegen vloeiend van links naar rechts en vice versa.
 
 
 
-### 🏞️ **Hero Banner**
+### HTML Code 
 
-**Omschrijving:**
-De hero banner trekt aandacht met een sterke visuele boodschap en een call-to-action, inclusief een videobackground.
+<img width="400" alt="Screenshot 2024-06-26 at 20 25 37" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/51a2472a-2032-4deb-b6ba-17ace31be554">
 
-#### **Kenmerken:**
-- **Bron:** Adobe Express voor assets.
-- **JavaScript:** Beheer van dynamische inhoud.
-- **Wijzigingen t.o.v. origineel:** Toevoeging van progress bar en aanpassingen in animaties.
-- **Videobackground:** Voor visuele impact.
-- **Foto Cover:** Alternatief voor niet-videoweergave.
-- **Navigatie:** Ingebouwd voor een naadloze ervaring.
 
-#### **Code Voorbeeld:**
+### HTML Uitleg:
+Het HTML-gedeelte bevat de structuur van de marquee. Het is een eenvoudige opzet met een container voor de marquee en een geordende lijst van pictogrammen die horizontaal scrollen.
 
-```html
-<div class="hero-banner">
-  <video autoplay muted loop id="bg-video">
-    <source src="video.mp4" type="video/mp4">
-  </video>
-  <div class="content">
-    <h1>Welcome
 
- to FitBuddy</h1>
-    <a href="#trainers" class="cta">Meet Our Trainers</a>
-  </div>
-</div>
+###CSS Code 
 
-<style>
-.hero-banner {
-  position: relative;
-  height: 60vh;
-  color: white;
-  text-align: center;
-  overflow: hidden;
-}
-#bg-video {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.content {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-}
-.cta {
-  background: #50E3C2;
-  color: #fff;
-  padding: 10px 20px;
-  text-decoration: none;
-  border-radius: 5px;
-}
-</style>
-```
+<img width="600" alt="Screenshot 2024-06-26 at 20 24 28" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/fea97a79-32f8-459e-90be-6aa8c21580c0">
 
-**Voorbeeld Hero Banner:**
-<img width="600" alt="Hero Banner" src="https://example.com/hero-banner.png">
 
----
+### CSS Uitleg:
+In het CSS-gedeelte heb ik alle visuele aspecten ingesteld voor de scrollende marquee. Denk aan de breedte, hoogte, kleuren en animatie-effecten. De marquee is de balk waarin de pictogrammen scrollen. We gebruiken ook pseudoelementen (:before en :after) om aan beide uiteinden een vervaagd effect toe te voegen, zodat het er mooi uitziet als de pictogrammen beginnen en eindigen.
 
-### 📂 **Backend Implementatie**
 
-**Omschrijving:**
-Gebruik van MongoDB voor gegevensbeheer en JavaScript voor het filteren van gegevens.
+###JS Code
 
-#### **Kenmerken:**
-- **JavaScript voor Filtering:** Voor filteren van MongoDB arrays.
-- **Mislukte Codes:** Lessen geleerd uit pogingen die niet werkten.
-- **Gegevensbeheer:** Structuur van databases.
+<img width="500" alt="Screenshot 2024-06-26 at 20 26 14" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/64199991-2b37-458a-bcac-6fec882e2ae3">
 
-#### **Code Voorbeeld:**
 
-```javascript
-const filterData = (data, criteria) => {
-  return data.filter(item => item.category === criteria);
-}
+### JavaScript Uitleg:
+In het JavaScript-gedeelte voer ik dynamische aanpassingen uit aan de marquee. Ik pas bijvoorbeeld CSS-variabelen aan om te bepalen hoeveel pictogrammen zichtbaar moeten zijn op basis van de schermgrootte en voeg extra pictogrammen toe om een continue scrollanimatie te creëren.
 
-// Voorbeeld gebruik:
-const data = [
-  { name: "Trainer A", category: "Strength" },
-  { name: "Trainer B", category: "Cardio" }
-];
-const filtered = filterData(data, "Strength");
-console.log(filtered); // Output: [{ name: "Trainer A", category: "Strength" }]
-```
+Vergelijking en Uitleg
 
-**Voorbeeld Backend Filtering:**
-<img width="600" alt="Backend Filtering" src="https://example.com/backend-filtering.png">
+### Aanpassingen ten Opzichte van de Bron:
+Ik heb deze animatie balk gemaakt door een voorbeeld. De originele is beschikbaar op [CodePen](https://codepen.io/Coding_Journey/pen/yWjWKd). 
 
-**Lessen Geleerd:**
-- **Databeheer:** Effectieve organisatie en toegang van gegevens in MongoDB.
-- **Uitdagingen:** Oplossen van fouten in queries en filtering logica.
+Ik heb de originele code aangepast door de iconen te vervangen, de stijlen van de marquee aan te passen voor een donkerder uiterlijk, en heb de JavaScript-functionaliteit behouden voor dezelfde dynamische weergave van pictogrammen. Deze aanpassingen zijn gemaakt om beter aan te sluiten bij het ontwerp en de thematiek van mijn project.
 
----
 
-**Projectbestand:**
-Het volledige projectbestand, inclusief wireframes, prototypes en codes, is beschikbaar in de [projectrepository](https://example.com/project-repo).
+
+
+
+### 📂 ** Over ons sectie **
+
+<img width="600" alt="Screenshot 2024-06-26 at 21 24 04" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/500b03c3-8dcb-45c2-b8bd-2ff4afe35d87">
+
+Deze sectie van onze website, vertelt bezoekers over wie we zijn en waar we voor staan. 
+Ik heb deze sectie bewust eenvoudig gehouden, zonder gebruik te maken van externe bronnen. Het ontwerp is gericht op duidelijkheid en het overbrengen van onze boodschap zonder afleiding.
+
+### Code uitleg 
+
+**HTML Uitleg:**
+In het HTML-gedeelte heb ik een <main> element gebruikt met een titel <h2> en een paragraaf <p> om onze boodschap over te brengen. Dit is de basisstructuur die we nodig hebben om onze sectie op te bouwen.
+
+
+
+<img width="500" alt="Screenshot 2024-06-26 at 21 23 11" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/a3c46b4f-7fa5-43fe-99b3-9f0ca210c08a">
+
+
+
+**CSS Uitleg:**
+De CSS-stijlen zijn simpel gehouden, met marges, lettertypen, kleuren en knopstijlen die passen bij de uitstraling van FitBuddy. Alles is ontworpen om overzichtelijk en consistent te zijn met ons merk.
+
+
+<img width="600" alt="Screenshot 2024-06-26 at 21 22 33" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/792ce91f-eb3e-41df-89ec-f00e15cb9fb7">
+
+
+
+
+
+ ### 🗄️ Opvouwbare balk
+
+
+#### **Omschrijving:**
+Deze code creëert een lijst van locaties met klapbare secties. Elke locatie kan worden ingeklapt of uitgeklapt door op een knop te klikken, waarbij aanvullende informatie over de locatie zichtbaar wordt. 
+
+
+#### **HTML Code:**
+De HTML structuur bestaat uit een container #collaps die verschillende locaties bevat. Elke locatie wordt weergegeven met een collapsible knop en een verborgen inhoud die zichtbaar wordt bij het klikken op de knop.
+
+<img width="400" alt="Screenshot 2024-06-26 at 21 37 34" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/5b0f6f15-54d9-42db-9e16-b84456dfe92d">
+
+**Uitleg HTML:**
+Ik heb een container #collaps gemaakt die een lijst van locaties bevat. Elke locatie heeft een knop (<button class="collapsible">) die fungeert als een trigger om de bijbehorende inhoud (<div class="content">) te tonen of te verbergen. De inhoud bevat een voorbeeldtekst, maar dit kan worden aangepast naar eigen behoeften.
+
+
+
+#### **CSS Code:**
+
+<img width="403" alt="Screenshot 2024-06-26 at 21 37 22" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/d5f3e508-3e95-4f1f-9bc3-f301e81125bd">
+
+
+**Uitleg CSS:**
+Ik heb de container #collaps gestyled met een achtergrondkleur, een rand, en tekstkleur die passen bij het FitBuddy-thema. De .collapsible knoppen zijn rood met witte tekst en veranderen naar grijs bij hover of als ze actief zijn. De .content secties zijn standaard verborgen (display: none) en hebben een grijze achtergrond en witte tekst. Zodra een knop wordt ingeklapt, wordt de inhoud zichtbaar (display: block).
+
+
+#### **JS Code:**
+<img width="738" alt="Screenshot 2024-06-26 at 21 36 34" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/cdeca4df-2eb1-40f3-8d3f-d39aaa26ca84">
+
+**Uitleg JavaScript:**
+Ik gebruik een for-lus om door alle elementen met de class collapsible te itereren. Voor elke knop wordt een click-event listener toegevoegd. Deze listener schakelt de active class in of uit, en toont of verbergt de volgende sibling, de inhoud, door de display-stijl tussen block en none te wisselen.
+
+
+#### Vergelijking en uitleg:
+
+Ik heb de originele collapsible code van [W3Schools](https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_collapsible) aangepast om beter aan te sluiten bij de stijl en vereisten van FitBuddy. Mijn versie voegt context toe door locatie-specifieke namen te gebruiken, heeft een bijgewerkt ontwerp dat beter bij ons merk past, en verbetert de leesbaarheid en bruikbaarheid van de collapsible secties. Alles is eenvoudig gehouden zonder externe bronnen, zodat het makkelijk te begrijpen en aan te passen is.
 
 ---
 
