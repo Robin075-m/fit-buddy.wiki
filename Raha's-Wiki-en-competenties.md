@@ -24,7 +24,7 @@ Deze wiki is een verzameling van mijn oefeningen, experimenten, leermomenten, mi
 
 
 
-### 📎 📃 $\textcolor{green}{\textsf{Mind Mapping Methode}}$
+### 📎 📃 Mind Mapping Methode
 (https://cmdmethods.nl/cards/workshop/ideation)
 
 Voor onze eerste opdracht hebben we nagedacht over een concept voor onze matching site. We hebben ons afgevraagd wie we willen matchen en wat het doel is. Om de samenwerking te vergemakkelijken, hebben we meteen een gezamenlijke figma aangemaakt om alles overzichtelijk te houden. Door middel van brainstorming hebben we verschillende mogelijkheden verkend, waarbij paar ons het meest inspireerde. 
@@ -35,7 +35,7 @@ Voor onze eerste opdracht hebben we nagedacht over een concept voor onze matchin
 --
 
 
-### ✏️  $\textcolor{green}{\textsf{Job Stories Methode}}$
+### ✏️  Job Stories Methode
 (https://cmdmethods.nl/cards/stepping-stones/scenario)
 
 Hiervan hebben we job stories gemaakt. Hieronder zie je een foto van de gekozen jobstories.
@@ -46,7 +46,7 @@ Hiervan hebben we job stories gemaakt. Hieronder zie je een foto van de gekozen 
 
 --
 
-### ⭐ $\textcolor{green}{\textsf{Het Concept}}$
+### ⭐ Het Concept
 (https://cmdmethods.nl/cards/stepping-stones/concept)
 
 FitBuddy is een online platform dat is ontworpen om mensen te helpen bij het vinden van de perfecte persoonlijke trainer in de sportschool. Het concept draait om het creëren van een gebruiksvriendelijke en toegankelijke omgeving waar gebruikers gemakkelijk kunnen zoeken naar en matchen met trainers die aansluiten bij hun specifieke fitnessdoelen en behoeften.
@@ -59,7 +59,7 @@ Het concept van FitBuddy draait om het bieden van een gepersonaliseerde en effic
 
 --
 
-###  🎯 $\textcolor{green}{\textsf{Doelgroep}}$
+###  🎯 Doelgroep
 (https://cmdmethods.nl/cards/stepping-stones/persona)
 
 Jonge professionals of studenten die graag fit willen blijven, maar die ook druk zijn met werk, studie of andere verplichtingen.
@@ -76,17 +76,18 @@ Een grote uitdaging voor ons is tijdgebrek. Het is niet altijd makkelijk om naar
 --
 
 
-###  🖊️ ✏️  $\textcolor{green}{\textsf{Sketching and Scraper Methode}}$
+###  🖊️ ✏️  Sketching and Scraper Methode
 (https://cmdmethods.nl/cards/workshop/scamper/)
 
-****FitBuddy** Met behulp van Mindmapping methode, hebben we FitBuddy als de naam van onze concept gekozen**
-****FitBuddy Logo**** Daarna sketching methode gebruikt om een Lofi Logo voor onze concept te maken.**
+**FitBuddy** 
+Met behulp van Mindmapping methode, hebben we FitBuddy als de naam van onze concept gekozen**
+**FitBuddy Logo**  Daarna sketching methode gebruikt om een Lofi Logo voor onze concept te maken.
 
 <img width="1067" alt="Screenshot 2024-06-16 at 18 15 58" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/07892c6d-9f57-4c0d-bde9-3c7a19a05992">
 
 --
 
-### 🔍 💻 $\textcolor{green}{\textsf{Design Pattern Search Methode}}$
+### 🔍 💻 Design Pattern Search Methode
 (https://cmdmethods.nl/cards/library/design-pattern-search/)
 Ik heb verschillende matching websites bekeken en een paar voorbeelden gevonden die ons geholpen hebben om meer ideeën te krijgen over de richting die we met ons concept willen uitgaan. Op deze websites kunnen gebruikers echter niet zelf een personal trainer kiezen op basis van filters, of hun keuze is beperkt tot trainers in hun omgeving. Bovendien is er geen gedetailleerde informatie beschikbaar over de personal trainers. Hier zijn een paar voorbeelden van zulke websites.
 
@@ -94,13 +95,13 @@ Ik heb verschillende matching websites bekeken en een paar voorbeelden gevonden 
 
 --
 
-### 👤 ✅  $\textcolor{green}{\textsf{User Requirements list}}$
+### 👤 ✅  User Requirements list
 (https://cmdmethods.nl/cards/stepping-stones/requirements-list)
 Op basis van resultaten uit alle Analysen hebben we een User Requirement list opgesteld en vervolgens een lijst gemaakt van de benodigde gegevens. Hieronder zie je een foto van de Requirement lis.
 
 <img width="827" alt="Screenshot 2024-06-17 at 01 54 58" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/82c98b4d-7133-4d47-861a-f92b848c100c">
 
-### ✅ $\textcolor{green}{\textsf{Gebruikersbelangenlijst}}$
+### ✅ Gebruikersbelangenlijst
 
 
 1. **Tijdgebrek**
@@ -132,7 +133,7 @@ Op basis van resultaten uit alle Analysen hebben we een User Requirement list op
 
 
 
- ## 🤓 $\textcolor{Orange}{\textsf{Fase 2: Oriënteren en Begrijpen}}$
+ ## 🤓 Fase 2: Oriënteren en Begrijpen
 
  📌 Deze fase richt zich op diepgaand begrip en oriëntatie om FitBuddy optimaal te ontwerpen en ontwikkelen.
 - $\textcolor{blue}{\textsf{🌐 Onderzoek naar webtrends en standaarden.}}$
@@ -146,7 +147,7 @@ Op basis van resultaten uit alle Analysen hebben we een User Requirement list op
 
 
 
-###  $\textcolor{darkblue}{\textsf{Onderzoek naar Webtrends en Standaarden}}$
+###  Onderzoek naar Webtrends en Standaarden
 
 
 
@@ -171,7 +172,7 @@ Natuurlijk, hier zijn de links en titels van de bronnen:
 
 
 
-### 🖥️ 🏃 $\textcolor{darkblue}{\textsf{Analyseren, inspiratie en onderzoek van bestaande sportgerelateerde websites}}$
+### 🖥️ 🏃 Analyseren, inspiratie en onderzoek van bestaande sportgerelateerde websites
 
 <img width="189" alt="Screenshot 2024-06-17 at 05 29 21" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/f6bbf6e2-7b24-46fe-a3b4-7e0c74345382"> <img width="187" alt="Screenshot 2024-06-17 at 05 29 34" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/e2d943b4-88fe-4206-b6cc-4153a6bd63b6">
 
@@ -184,14 +185,14 @@ Hier is een moodboard van onze verzamelde inspiraties van bestaande sport websit
 
 **Bevindingen:**
 
-#### $\textcolor{blue}{\textsf{Mood and Feel:}}$
+#### Mood and Feel:
 - **Visuele Stijl** :Sportwebsites gebruiken levendige kleuren zoals blauw, groen of oranje om een energieke en actieve sfeer te creëren. Dit spreekt gebruikers aan en moedigt hen aan om actief te zijn. 🟧 🟢 🟥  ⚫ 🟦
   
 - **Beelden en Grafieken**: 📸 Krachtige afbeeldingen van atleten in actie en dynamische grafieken trekken de aandacht en inspireren gebruikers om betrokken te raken.
   
 - **Dynamische Elementen**: 🌟 Animaties, video-achtergronden en scroll-effecten kunnen worden gebruikt om een gevoel van beweging en actie over te brengen.
 
-#### $\textcolor{blue}{\textsf{Frontend:}}$
+#### 💻 Frontend
 
 - **Gebruiksvriendelijkheid**:👌 het is heel makkelijk  om door de website te navigeren en de informatie te vinden die je zoekt.
   
@@ -199,7 +200,7 @@ Hier is een moodboard van onze verzamelde inspiraties van bestaande sport websit
 
 - **Makkelijk navigeren en Interactieve Elementen**: 🧭 Duidelijke menu's, zoekfunctionaliteit en een gestroomlijnde navigatiestructuur , micro-interacties zoals hover-effecten, knopanimaties en laadtransities die de gebruikerservaring verbeteren.
 
-####  $\textcolor{blue}{\textsf{Backend:}}$
+####  🔧 Backend:
 
 - **Prestatie**: 🚀 Snelle laadtijden is fijn bij aan een positieve gebruikerservaring door wachttijden te minimaliseren.
   
@@ -208,23 +209,23 @@ Hier is een moodboard van onze verzamelde inspiraties van bestaande sport websit
 Deze elementen zijn handig om een aantrekkelijke, gebruiksvriendelijke en efficiënte ervaring voor gebruikers.
 
 
-### ♿ $\textcolor{darkblue}{\textsf{Toegankelijkheidsonderzoek}}$
+### ♿ Toegankelijkheidsonderzoek
 
 Hier zijn mijn bevindingen van het toegankelijkheidsonderzoek voor webdesign.
 
-####  $\textcolor{blue}{\textsf{Frontend:}}$
+####  💻 Frontend:
 - **Navigatiehulpmiddelen**: 🧭 Duidelijke menu's, zoekfunctionaliteit en een gestroomlijnde navigatiestructuur verbeteren de toegankelijkheid voor gebruikers met verschillende behoeften.
   
 - **Gebruik van kleur en contrast**: 🎨 Kleuren met hoog contrast en aanpasbare kleurenthema's maken de website leesbaarder en toegankelijker voor gebruikers met visuele beperkingen.
   
 - **Responsive Design**: 📱 Een responsief ontwerp zorgt ervoor dat de website goed werkt op verschillende apparaten, wat essentieel is voor gebruikers met mobiele apparaten of speciale browsers.
   
-#### $\textcolor{blue}{\textsf{Backend:}}$
+#### 🔧 Backend:
 - **Optimalisatie van laadtijden**: 🚀 Snelle laadtijden dragen bij aan een betere toegankelijkheid door wachttijden te minimaliseren voor gebruikers met trage internetverbindingen of beperkte bandbreedte.
   
 - **Semantische HTML en toegankelijke formulieren**: 📝 Het gebruik van semantische HTML-tags en goed georganiseerde formulieren met labels verbetert de bruikbaarheid voor gebruikers die afhankelijk zijn van screenreaders.
 
-#### $\textcolor{blue}{\textsf{Naast frontend en backend zijn er nog andere aspecten om een website toegankelijk te maken:}}$
+**Naast frontend en backend zijn er nog andere aspecten om een website toegankelijk te maken:**
 
 - **Content**: Belangrijk om te zorgen ervoor dat de geschreven tekst begrijpelijk is en eenvoudig te lezen
   
@@ -248,7 +249,7 @@ Hier zijn mijn bevindingen van het toegankelijkheidsonderzoek voor webdesign.
 -[Google Material Design - Motion](https://material.io/design/motion/)
 
 
-### 📒 $\textcolor{darkblue}{\textsf{MoSCoW Methode}}$
+### 📒 MoSCoW Methode
 
 Op basis van de requirement list uit fase 1 en je bevindingen uit fase 2 heb ik een MoSCoW-analyse opgesteld. Deze analyse helpt ons bij het prioriteren van functies en functionaliteiten voor FitBuddy.
 🔴 De focus ligt op wat essentieel is (Must have), 
@@ -262,7 +263,7 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 ***
 
 
-### 🎯 $\textcolor{darkblue}{\textsf{Must have}}$
+### 🎯 Must have
 - **👥 Registratie en profielen**: Maak accounts aan voor gebruikers en trainers.
 - **🔍 Zoek- en filtersysteem**: Zoek op basis van skills, beschikbaarheid en gender.
 - **🧭 Eenvoudige navigatie**: Gemakkelijk door de site bewegen.
@@ -279,7 +280,7 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 - **📝 Formulieren**: Voor interacties.
 - **🍔 Hamburger menu**: Compacte navigatie voor mobiel.
 
-### 👍 $\textcolor{darkblue}{\textsf{Should have}}$
+### 👍 Should have
 - **🔄 Sliders**: Beweging in carousels.
 - **🏞️ Hero banners**: Grote, impactvolle beelden.
 - **📊 Voortgangsbalken**: Status tonen.
@@ -288,13 +289,13 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 - **📖 Semantische HTML**: Toegankelijk voor screenreaders.
 - **📃 Trainer pagina**: Gedetailleerde info over trainers.
 
-### 🤔 $\textcolor{darkblue}{\textsf{Could have}}$
+### 🤔 Could have
 - **📹 Virtuele trainingen**: Online opties.
 - **🔒 Trainer login**: Exclusieve toegang voor trainers.
 - **🌑 Dark mode**: Nachtmodus.
 - **📲 Social media login**: Inloggen via sociale media.
 
-### 🌟 $\textcolor{darkblue}{\textsf{Would like to have}}$
+### 🌟 Would like to have
 - **🔄 Auto inloggen**: Snel toegang.
 - **💬 Chatfunctie**: Directe berichten.
 - **🔔 Pushmeldingen**: Updates en herinneringen.
@@ -302,11 +303,9 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 
 ---
 
-## 🛠️ 📐 $\textcolor{Orange}{\textsf{Fase 3: Verbeelden en Conceptualiseren}}$
+## 🛠️ 📐 Fase 3: Verbeelden en Conceptualiseren
 📌 Deze fase is gewijd aan het verbeelden en conceptualiseren van FitBuddy. We zullen prototypes creëren, de gekozen stijl visualiseren, en onze technische oplossingen implementeren. De focus ligt op het omzetten van ideeën en analyses uit fase 1 en 2 in tastbare ontwerpen en werkende componenten.
-
-$\textcolor{teal}{\textsf{🖥️ **Ontwikkelen van wireframes**: Creëren van fundamentele lay-outs en structuren om het ontwerp en de layout van de website te visualiseren.}}$
-
+- $\textcolor{teal}{\textsf{🖥️Ontwikkelen van wireframes**: Creëren van fundamentele lay-outs en structuren om het ontwerp en de layout van de website te visualiseren.}}$
 - $\textcolor{teal}{\textsf{ 📅 Taaktoewijzing en planning: Toewijzen van verantwoordelijkheden en maken van een gedetailleerde planning om tijdige voltooiing van projectmijlpalen te waarborgen.}}$
 - $\textcolor{teal}{\textsf{🎨 Ontwerpen van stijlgids: Vaststellen van richtlijnen voor visuele en interactieve elementen, om consistentie in het ontwerp over de website te waarborgen.}}$
 - $\textcolor{teal}{\textsf{ 🛠️ Bouwen van frontend-componenten: Construeren van gebruikersgerichte onderdelen van de website, zoals navigatiebalken, sliders en formulieren, op basis van wireframe- en stijlgidspecificaties.}}$
@@ -319,13 +318,14 @@ $\textcolor{teal}{\textsf{🖥️ **Ontwikkelen van wireframes**: Creëren van f
 
 
 ### 📝 **Wireframes**
- $\textcolor{teal}{\textsf{📐 Ontwikkelen van wireframes gebaseerd op MoSCoW-eisen en feedbacksessies.}}$
- $\textcolor{teal}{\textsf{📋 Selecteren van de beste elementen uit verschillende wireframes en maken van een definitieve versie.}}$
- $\textcolor{teal}{\textsf{🧩 Verdeling van taken binnen het team op basis van de uiteindelijke wireframes.}}$
- $\textcolor{teal}{\textsf{🎨 Ontwerpen van de stijl gids met kleuren, typografie, en knoppenstijlen.}}$
- $\textcolor{teal}{\textsf{🔍 Ontwikkelen van responsieve sliders met animaties en hover effecten.}}$
- $\textcolor{teal}{\textsf{🏞️ Creëren van hero banners met videobackgrounds en dynamische inhoud.}}$
- $\textcolor{teal}{\textsf{💡 Implementeren van frontend en backend oplossingen, inclusief pop-up knoppen en data filtering.}}$
+📐 Ontwikkelen van wireframes gebaseerd op MoSCoW-eisen en feedbacksessies.
+📋 Selecteren van de beste elementen uit verschillende wireframes en maken van een definitieve versie.
+🧩 Verdeling van taken binnen het team op basis van de uiteindelijke wireframes.
+🎨 Ontwerpen van de stijl gids met kleuren, typografie, en knoppenstijlen.
+🔍 Ontwikkelen van responsieve sliders met animaties en hover effecten.
+🏞️ Creëren van hero banners met videobackgrounds en dynamische inhoud.
+💡 Implementeren van frontend en backend oplossingen, inclusief pop-up knoppen en data filtering.
+
 
 
 
@@ -422,7 +422,7 @@ Voor dit project heb ik zowel frontend als backend componenten aangepakt. Hoewel
 
 
 
-### 🏞️ ** Hero Banner **
+### 🏞️ **Hero Banner**
 
 
 https://github.com/Robin075-m/fit-buddy/assets/117133391/f7067cfa-9810-4bf4-8c20-8cad906afb43
@@ -660,7 +660,7 @@ Omdat we geen responsief ontwerp nodig hadden en de tekst er op een groot scherm
 
 
 
-### ↔️  ** scrollende marquee (iconenbalk) **
+### ↔️  **scrollende marquee (iconenbalk)**
 
 https://github.com/Robin075-m/fit-buddy/assets/117133391/46ec486f-1807-4415-9036-6146cca6f667
 
@@ -707,7 +707,7 @@ Ik heb de originele code aangepast door de iconen te vervangen, de stijlen van d
 
 
 
-### 📂 ** Over ons sectie **
+### 📂 **Over ons sectie**
 
 <img width="600" alt="Screenshot 2024-06-26 at 21 24 04" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/500b03c3-8dcb-45c2-b8bd-2ff4afe35d87">
 
@@ -773,36 +773,95 @@ Ik gebruik een for-lus om door alle elementen met de class collapsible te iterer
 Ik heb de originele collapsible code van [W3Schools](https://www.w3schools.com/howto/tryit.asp?filename=tryhow_js_collapsible) aangepast om beter aan te sluiten bij de stijl en vereisten van FitBuddy. Mijn versie voegt context toe door locatie-specifieke namen te gebruiken, heeft een bijgewerkt ontwerp dat beter bij ons merk past, en verbetert de leesbaarheid en bruikbaarheid van de collapsible secties. Alles is eenvoudig gehouden zonder externe bronnen, zodat het makkelijk te begrijpen en aan te passen is.
 
 ---
+## 🪗 **accordion Section**
+
+### Omschrijving:
+Deze code creëert een interactieve, accordion-achtige sectie voor "trending workouts" binnen een webpagina. Elke sectie kan worden uitgeklapt om meer details te tonen over specifieke oefeningen voor verschillende lichaamsdelen zoals armen, buikspieren, rug, schouders en benen
+
+https://github.com/Robin075-m/fit-buddy/assets/117133391/69aac9ab-4b18-4576-a0b3-de1decfcdd06
+
+Kenmerken:
+Accordion Functionaliteit: Uitklapbare secties met beschrijvingen van oefeningen.
+Responsief Ontwerp: Past zich aan verschillende schermgroottes aan.
+Visuele Elementen: Achtergrondafbeeldingen en tekstanimaties.
+Interactieve Sluitknoppen: Secties kunnen weer worden ingeklapt.
+
+
+### **HTML Code:**
+
+<img width="1070" alt="Screenshot 2024-06-27 at 04 00 38" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/d3e7b90d-4d4b-42ee-bfcc-bc078e01ea06">
+
+**Code Uitleg:**
+De HTML-code structureert de "Trending workouts" sectie met een kop en een lijst van workouts die op de website worden weergegeven als een interactieve accordion. De `<div class="textsliders">` bevat een kop (`<h3>Trending workouts</h3>`) en een paragraaf (`<p>Click on the workouts below to discover the trendiest routines for each type of training.</p>`) om bezoekers te informeren over de beschikbare workout types. De `<div class="accordion">` binnen deze sectie bevat een niet-geordende lijst (`<ul>`) met verschillende workout items (`<li>`). Elk lijstitem (`<li>`) bevat een link (`<a href="#0" class="anchor">`) die, wanneer erop geklikt wordt, een bijbehorende workout sectie opent. Deze workout sectie bevat een afbeelding (`<div class="background-image">`), een korte teaser (`<div class="teaser">`), een volledige inhoud (`<div class="full-content">`) met beschrijvende tekst en een sluitknop (`<div class="close">`). Dit zorgt voor een overzichtelijke weergave van workouts, waarbij elke workout sectie geopend kan worden voor meer details.
+
+### **CSS Code:**
+
+![ff](https://github.com/Robin075-m/fit-buddy/assets/117133391/f207dc96-d7e1-42c4-94bb-d0ded0873f6b)
 
 
 
 
-- $\textcolor{teal}{\textsf{📚 Ontwikkelen van frontend-componenten}}$:
-  - $\textcolor{green}{\textsf{Implementeren van een responsieve navigatiebalk met animaties en hover-effecten.}}$
-  - $\textcolor{green}{\textsf{Ontwerpen van een curve-text-effect voor speciale elementen.}}$
-  - $\textcolor{green}{\textsf{Creëren van sliders met interactieve functies en responsiviteit.}}$
-  - $\textcolor{green}{\textsf{Ontwikkelen van hero banners met videoachtergronden en fotocovers.}}$
+**Code Uitleg**
 
-- $\textcolor{teal}{\textsf{💻 Implementeren van dynamische frontend-elementen}}$:
-  - $\textcolor{green}{\textsf{Opzetten van een collapsible dropdown slider met hover- en klikacties.}}$
-  - $\textcolor{green}{\textsf{Importeren van animatielibraries en integreren van SVG-animaties.}}$
-  - $\textcolor{green}{\textsf{Maken van pop-upformulieren met dynamische knoppen en iconen.}}$
+- De `.textsliders` stijl zorgt voor ruimte en een bovenrand met de accentkleur rond de sectie die de titel en paragraaf bevat. De titel (`h3`) is groot, in hoofdletters, en in de accentkleur weergegeven, terwijl de paragrafen (`p`) volledige breedte innemen met een aangepaste lettergrootte en marges.
+  
+- De `.accordion` stijl zorgt voor de basislay-out van de accordion, met een vaste breedte en hoogte, en een halfdoorzichtige zwarte achtergrond. Binnen de `.accordion` container wordt een niet-geordende lijst (`ul`) gestyled zonder opsommingstekens en met een specifieke positionering voor elk lijstitem (`li`). 
 
-- $\textcolor{teal}{\textsf{⚙️ Backend-integratie en filtering}}$:
-  - $\textcolor{green}{\textsf{Filteren van MongoDB-arrays met JavaScript voor dynamische inhoud.}}$
-  - $\textcolor{green}{\textsf{Analyseren en oplossen van backend-problemen door experimenteren met codes.}}$
-  - $\textcolor{green}{\textsf{Leren en toepassen van backend technieken door vallen en opstaan.}}$
+- De lijstitems zijn voorzien van animaties en transities (`transition`) die hun grootte en zichtbaarheid wijzigen wanneer ze geopend of gesloten zijn. Voor grotere schermen (`@media (min-width: 768px)`), veranderen sommige stijlen zoals de hoogte en randen van de items om zich aan te passen aan de bredere lay-out.
 
-- $\textcolor{teal}{\textsf{📺 Integreren van YouTube-video's}}$:
-  - $\textcolor{green}{\textsf{Embedden van video's op de website en aanpassen voor responsiviteit.}}$
-  - $\textcolor{green}{\textsf{Optimaliseren van video-integratie voor verschillende apparaten.}}$
+- Binnen elk lijstitem zijn er aanvullende stijlen voor de achtergrondafbeelding (`.background-image`), teaser (`.teaser`), en volledige inhoud (`.full-content`). Deze stijlen bepalen hoe deze elementen worden gepositioneerd, weergegeven en hoe hun zichtbaarheid verandert bij het openen of sluiten van een sectie.
 
-- $\textcolor{teal}{\textsf{🔄 Revisie en iteratie}}$:
-  - $\textcolor{green}{\textsf{Doorlopen van revisierondes op basis van feedback van teamleden en testers.}}$
-  - $\textcolor{green}{\textsf{Aanscherpen van ontwerp en functionaliteit om aan de projectdoelen te voldoen.}}$
-  - $\textcolor{green}{\textsf{Documenteren van beslissingen en aanpassingen tijdens het proces.}}$
+- De sluitknoppen (`.close`) zijn gepositioneerd en gestyled om gemakkelijk zichtbaar en klikbaar te zijn, met een overgangseffect voor hun zichtbaarheid.
 
----
+Tot slot definieert de CSS specifieke stijlen voor elke workout sectie door het instellen van achtergrondafbeeldingen voor verschillende lijstitems, zodat elke workout categorie een eigen visuele indicatie heeft.
 
 
+### **JS code:**
 
+![Group 164](https://github.com/Robin075-m/fit-buddy/assets/117133391/39058ad7-78a2-406e-a8dd-dc55ee9d1949)
+
+
+**Code Uitleg:**
+De JavaScript-code zorgt voor de interactieve functionaliteit van de accordion sectie. Zodra het document volledig is geladen (gebeurtenis `DOMContentLoaded`), voegt de JavaScript functies toe aan de sluitknoppen (`.close`) en ankerlinks (`.anchor`) binnen de accordion. Wanneer een gebruiker op een sluitknop klikt (`closeButton.addEventListener('click', ...)`), sluit deze actie de bijbehorende workout sectie door de CSS-klassen `opened` en `no-delay` van het lijstitem te verwijderen, waarmee de sectie wordt verborgen. Als er op een ankerlink wordt geklikt (`anchorLinks.forEach(function (link) {...})`), opent deze actie de bijbehorende workout sectie. Tegelijkertijd worden andere geopende secties gesloten, door het verwijderen van de `opened` klasse van die secties en het toevoegen ervan aan de aangeklikte sectie. Hierdoor wordt alleen de geselecteerde workout sectie weergegeven, wat een schone en overzichtelijke gebruikerservaring biedt. 
+
+
+### **Bron code 🆚 Aangepaste code**
+(Vergelijking en Uitleg)
+
+** HTML Aanpassingen:**
+
+Bij de broncode was de HTML vrij eenvoudig met directe stylingklassen zoals `<div class="teaser">`, `<div class="full-content">`, en `<div class="background-image">`. Om de semantiek te verbeteren en de code onderhoudbaarder te maken, heb ik extra `<div>` wrappers geïntroduceerd om elk deel van de accordion duidelijker te scheiden:
+
+- **Wrapper Structuur**: Ik heb een extra wrapper toegevoegd rond elke `<li>` in de `<ul>` om elk accordion-item duidelijk te definiëren.
+  
+- **Details**: Binnen elke `<li>` heb ik `<div>`-elementen gebruikt om verschillende onderdelen zoals de titel, teaser, volledige inhoud en achtergrondafbeelding te scheiden. Dit maakt de HTML-code leesbaarder en gemakkelijker te begrijpen bij onderhoud.
+
+### CSS Aanpassingen:
+
+In de CSS-code heb ik de stijlen uitgebreid en gemoderniseerd om een meer flexibele en responsieve layout te creëren:
+
+- **Flexbox en CSS Grid**: Ik heb Flexbox en CSS Grid toegepast om de layout van de accordion-items dynamischer te maken. Dit stelt de accordion in staat om beter te reageren op verschillende schermformaten en apparaten.
+
+- **Overgangseffecten en Animaties**: De CSS is verbeterd met overgangseffecten en animaties om de gebruikerservaring te verbeteren. Bijvoorbeeld, overgangen tussen de teasers en volledige inhoud van elk item zijn soepeler gemaakt.
+
+### JavaScript Aanpassingen:
+
+Voor JavaScript heb ik de afhankelijkheid van jQuery verminderd en enkele verbeteringen aangebracht om de prestaties te optimaliseren:
+
+- **Gebruik van Native JavaScript**: In plaats van jQuery heb ik native JavaScript gebruikt voor DOM-manipulatie en event handling. Dit maakt de code lichter en efficiënter, wat vooral gunstig is voor laadtijden en uitvoeringsnelheid.
+
+- **Interactiebeheer**: De JavaScript-code beheert nog steeds interacties zoals het toevoegen en verwijderen van de actieve status van accordion-items bij klikken. Dit gebeurt nu met pure JavaScript-methoden zoals `addEventListener` en `classList`.
+
+### Algemene Voordelen:
+
+Door deze aanpassingen te maken, heb ik de broncode verbeterd op het gebied van:
+
+- **Leesbaarheid**: De HTML en CSS zijn nu beter gestructureerd en georganiseerd, wat het begrip en onderhoud voor toekomstige ontwikkelaars vergemakkelijkt.
+  
+- **Responsiviteit**: Door Flexbox en CSS Grid toe te passen, is de accordion nu beter geschikt voor verschillende schermformaten, waardoor een consistente gebruikerservaring wordt geboden op zowel desktops als mobiele apparaten.
+  
+- **Efficiëntie**: Het vervangen van jQuery door native JavaScript vermindert de bestandsgrootte en verbetert de prestaties van de website, wat vooral belangrijk is voor snel laden en interactieve functies.
+
+
+ **Assets**
+Bij het aanpassen van de code heb ik de afbeeldingen van Antidote Fitness Lab gebruikt. Ik heb ze op Behance gevonden. (https://www.behance.net/gallery/73302277/Antidote-Fitness-Lab?tracking_source=for_you_galleries), Deze afbeeldingen werden gekozen om beter aan te sluiten bij de stijlgids en het thema van de website.
