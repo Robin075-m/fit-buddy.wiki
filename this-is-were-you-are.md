@@ -191,7 +191,7 @@ Hier is een moodboard van onze verzamelde inspiraties van bestaande sport websit
   
 - **Dynamische Elementen**: 🌟 Animaties, video-achtergronden en scroll-effecten kunnen worden gebruikt om een gevoel van beweging en actie over te brengen.
 
-#### Frontend
+#### 💻 Frontend
 
 - **Gebruiksvriendelijkheid**:👌 het is heel makkelijk  om door de website te navigeren en de informatie te vinden die je zoekt.
   
@@ -219,7 +219,7 @@ Hier zijn mijn bevindingen van het toegankelijkheidsonderzoek voor webdesign.
   
 - **Responsive Design**: 📱 Een responsief ontwerp zorgt ervoor dat de website goed werkt op verschillende apparaten, wat essentieel is voor gebruikers met mobiele apparaten of speciale browsers.
   
-#### Backend:
+#### 🔧 Backend:
 - **Optimalisatie van laadtijden**: 🚀 Snelle laadtijden dragen bij aan een betere toegankelijkheid door wachttijden te minimaliseren voor gebruikers met trage internetverbindingen of beperkte bandbreedte.
   
 - **Semantische HTML en toegankelijke formulieren**: 📝 Het gebruik van semantische HTML-tags en goed georganiseerde formulieren met labels verbetert de bruikbaarheid voor gebruikers die afhankelijk zijn van screenreaders.
