@@ -224,7 +224,7 @@ Hier zijn mijn bevindingen van het toegankelijkheidsonderzoek voor webdesign.
   
 - **Semantische HTML en toegankelijke formulieren**: 📝 Het gebruik van semantische HTML-tags en goed georganiseerde formulieren met labels verbetert de bruikbaarheid voor gebruikers die afhankelijk zijn van screenreaders.
 
-#### Naast frontend en backend zijn er nog andere aspecten om een website toegankelijk te maken:
+**Naast frontend en backend zijn er nog andere aspecten om een website toegankelijk te maken:**
 
 - **Content**: Belangrijk om te zorgen ervoor dat de geschreven tekst begrijpelijk is en eenvoudig te lezen
   
