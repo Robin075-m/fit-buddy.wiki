@@ -199,7 +199,7 @@ Hier is een moodboard van onze verzamelde inspiraties van bestaande sport websit
 
 - **Makkelijk navigeren en Interactieve Elementen**: 🧭 Duidelijke menu's, zoekfunctionaliteit en een gestroomlijnde navigatiestructuur , micro-interacties zoals hover-effecten, knopanimaties en laadtransities die de gebruikerservaring verbeteren.
 
-####  Backend:
+####  🔧 Backend:
 
 - **Prestatie**: 🚀 Snelle laadtijden is fijn bij aan een positieve gebruikerservaring door wachttijden te minimaliseren.
   
@@ -212,7 +212,7 @@ Deze elementen zijn handig om een aantrekkelijke, gebruiksvriendelijke en effici
 
 Hier zijn mijn bevindingen van het toegankelijkheidsonderzoek voor webdesign.
 
-####  Frontend:
+####  💻 Frontend:
 - **Navigatiehulpmiddelen**: 🧭 Duidelijke menu's, zoekfunctionaliteit en een gestroomlijnde navigatiestructuur verbeteren de toegankelijkheid voor gebruikers met verschillende behoeften.
   
 - **Gebruik van kleur en contrast**: 🎨 Kleuren met hoog contrast en aanpasbare kleurenthema's maken de website leesbaarder en toegankelijker voor gebruikers met visuele beperkingen.
