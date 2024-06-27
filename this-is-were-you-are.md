@@ -79,8 +79,9 @@ Een grote uitdaging voor ons is tijdgebrek. Het is niet altijd makkelijk om naar
 ###  🖊️ ✏️  Sketching and Scraper Methode
 (https://cmdmethods.nl/cards/workshop/scamper/)
 
-****FitBuddy** Met behulp van Mindmapping methode, hebben we FitBuddy als de naam van onze concept gekozen**
-****FitBuddy Logo**** Daarna sketching methode gebruikt om een Lofi Logo voor onze concept te maken.**
+**FitBuddy** 
+Met behulp van Mindmapping methode, hebben we FitBuddy als de naam van onze concept gekozen**
+**FitBuddy Logo**  Daarna sketching methode gebruikt om een Lofi Logo voor onze concept te maken.
 
 <img width="1067" alt="Screenshot 2024-06-16 at 18 15 58" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/07892c6d-9f57-4c0d-bde9-3c7a19a05992">
 
@@ -304,9 +305,7 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 
 ## 🛠️ 📐 Fase 3: Verbeelden en Conceptualiseren
 📌 Deze fase is gewijd aan het verbeelden en conceptualiseren van FitBuddy. We zullen prototypes creëren, de gekozen stijl visualiseren, en onze technische oplossingen implementeren. De focus ligt op het omzetten van ideeën en analyses uit fase 1 en 2 in tastbare ontwerpen en werkende componenten.
-
-$\textcolor{teal}{\textsf{🖥️ **Ontwikkelen van wireframes**: Creëren van fundamentele lay-outs en structuren om het ontwerp en de layout van de website te visualiseren.}}$
-
+- $\textcolor{teal}{\textsf{🖥️Ontwikkelen van wireframes**: Creëren van fundamentele lay-outs en structuren om het ontwerp en de layout van de website te visualiseren.}}$
 - $\textcolor{teal}{\textsf{ 📅 Taaktoewijzing en planning: Toewijzen van verantwoordelijkheden en maken van een gedetailleerde planning om tijdige voltooiing van projectmijlpalen te waarborgen.}}$
 - $\textcolor{teal}{\textsf{🎨 Ontwerpen van stijlgids: Vaststellen van richtlijnen voor visuele en interactieve elementen, om consistentie in het ontwerp over de website te waarborgen.}}$
 - $\textcolor{teal}{\textsf{ 🛠️ Bouwen van frontend-componenten: Construeren van gebruikersgerichte onderdelen van de website, zoals navigatiebalken, sliders en formulieren, op basis van wireframe- en stijlgidspecificaties.}}$
@@ -319,13 +318,14 @@ $\textcolor{teal}{\textsf{🖥️ **Ontwikkelen van wireframes**: Creëren van f
 
 
 ### 📝 **Wireframes**
- $\textcolor{teal}{\textsf{📐 Ontwikkelen van wireframes gebaseerd op MoSCoW-eisen en feedbacksessies.}}$
- $\textcolor{teal}{\textsf{📋 Selecteren van de beste elementen uit verschillende wireframes en maken van een definitieve versie.}}$
- $\textcolor{teal}{\textsf{🧩 Verdeling van taken binnen het team op basis van de uiteindelijke wireframes.}}$
- $\textcolor{teal}{\textsf{🎨 Ontwerpen van de stijl gids met kleuren, typografie, en knoppenstijlen.}}$
- $\textcolor{teal}{\textsf{🔍 Ontwikkelen van responsieve sliders met animaties en hover effecten.}}$
- $\textcolor{teal}{\textsf{🏞️ Creëren van hero banners met videobackgrounds en dynamische inhoud.}}$
- $\textcolor{teal}{\textsf{💡 Implementeren van frontend en backend oplossingen, inclusief pop-up knoppen en data filtering.}}$
+📐 Ontwikkelen van wireframes gebaseerd op MoSCoW-eisen en feedbacksessies.
+📋 Selecteren van de beste elementen uit verschillende wireframes en maken van een definitieve versie.
+🧩 Verdeling van taken binnen het team op basis van de uiteindelijke wireframes.
+🎨 Ontwerpen van de stijl gids met kleuren, typografie, en knoppenstijlen.
+🔍 Ontwikkelen van responsieve sliders met animaties en hover effecten.
+🏞️ Creëren van hero banners met videobackgrounds en dynamische inhoud.
+💡 Implementeren van frontend en backend oplossingen, inclusief pop-up knoppen en data filtering.
+
 
 
 
