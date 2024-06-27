@@ -248,7 +248,7 @@ Hier zijn mijn bevindingen van het toegankelijkheidsonderzoek voor webdesign.
 -[Google Material Design - Motion](https://material.io/design/motion/)
 
 
-### 📒 $\textcolor{darkblue}{\textsf{MoSCoW Methode}}$
+### 📒 MoSCoW Methode
 
 Op basis van de requirement list uit fase 1 en je bevindingen uit fase 2 heb ik een MoSCoW-analyse opgesteld. Deze analyse helpt ons bij het prioriteren van functies en functionaliteiten voor FitBuddy.
 🔴 De focus ligt op wat essentieel is (Must have), 
@@ -262,7 +262,7 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 ***
 
 
-### 🎯 $\textcolor{darkblue}{\textsf{Must have}}$
+### 🎯 Must have
 - **👥 Registratie en profielen**: Maak accounts aan voor gebruikers en trainers.
 - **🔍 Zoek- en filtersysteem**: Zoek op basis van skills, beschikbaarheid en gender.
 - **🧭 Eenvoudige navigatie**: Gemakkelijk door de site bewegen.
@@ -279,7 +279,7 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 - **📝 Formulieren**: Voor interacties.
 - **🍔 Hamburger menu**: Compacte navigatie voor mobiel.
 
-### 👍 $\textcolor{darkblue}{\textsf{Should have}}$
+### 👍 Should have
 - **🔄 Sliders**: Beweging in carousels.
 - **🏞️ Hero banners**: Grote, impactvolle beelden.
 - **📊 Voortgangsbalken**: Status tonen.
@@ -288,13 +288,13 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 - **📖 Semantische HTML**: Toegankelijk voor screenreaders.
 - **📃 Trainer pagina**: Gedetailleerde info over trainers.
 
-### 🤔 $\textcolor{darkblue}{\textsf{Could have}}$
+### 🤔 Could have
 - **📹 Virtuele trainingen**: Online opties.
 - **🔒 Trainer login**: Exclusieve toegang voor trainers.
 - **🌑 Dark mode**: Nachtmodus.
 - **📲 Social media login**: Inloggen via sociale media.
 
-### 🌟 $\textcolor{darkblue}{\textsf{Would like to have}}$
+### 🌟 Would like to have
 - **🔄 Auto inloggen**: Snel toegang.
 - **💬 Chatfunctie**: Directe berichten.
 - **🔔 Pushmeldingen**: Updates en herinneringen.
@@ -302,7 +302,7 @@ hier is een soort sitemap van Fitbuddy en functies dat ik heb op basis van de be
 
 ---
 
-## 🛠️ 📐 $\textcolor{Orange}{\textsf{Fase 3: Verbeelden en Conceptualiseren}}$
+## 🛠️ 📐 Fase 3: Verbeelden en Conceptualiseren
 📌 Deze fase is gewijd aan het verbeelden en conceptualiseren van FitBuddy. We zullen prototypes creëren, de gekozen stijl visualiseren, en onze technische oplossingen implementeren. De focus ligt op het omzetten van ideeën en analyses uit fase 1 en 2 in tastbare ontwerpen en werkende componenten.
 
 $\textcolor{teal}{\textsf{🖥️ **Ontwikkelen van wireframes**: Creëren van fundamentele lay-outs en structuren om het ontwerp en de layout van de website te visualiseren.}}$
@@ -422,7 +422,7 @@ Voor dit project heb ik zowel frontend als backend componenten aangepakt. Hoewel
 
 
 
-### 🏞️ ** Hero Banner **
+### 🏞️ **Hero Banner**
 
 
 https://github.com/Robin075-m/fit-buddy/assets/117133391/f7067cfa-9810-4bf4-8c20-8cad906afb43
@@ -660,7 +660,7 @@ Omdat we geen responsief ontwerp nodig hadden en de tekst er op een groot scherm
 
 
 
-### ↔️  ** scrollende marquee (iconenbalk) **
+### ↔️  **scrollende marquee (iconenbalk)**
 
 https://github.com/Robin075-m/fit-buddy/assets/117133391/46ec486f-1807-4415-9036-6146cca6f667
 
@@ -707,7 +707,7 @@ Ik heb de originele code aangepast door de iconen te vervangen, de stijlen van d
 
 
 
-### 📂 ** Over ons sectie **
+### 📂 **Over ons sectie**
 
 <img width="600" alt="Screenshot 2024-06-26 at 21 24 04" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/500b03c3-8dcb-45c2-b8bd-2ff4afe35d87">
 
