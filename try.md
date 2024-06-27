@@ -50,5 +50,43 @@ Tot slot definieert de CSS specifieke stijlen voor elke workout sectie door het 
 De JavaScript-code zorgt voor de interactieve functionaliteit van de accordion sectie. Zodra het document volledig is geladen (gebeurtenis `DOMContentLoaded`), voegt de JavaScript functies toe aan de sluitknoppen (`.close`) en ankerlinks (`.anchor`) binnen de accordion. Wanneer een gebruiker op een sluitknop klikt (`closeButton.addEventListener('click', ...)`), sluit deze actie de bijbehorende workout sectie door de CSS-klassen `opened` en `no-delay` van het lijstitem te verwijderen, waarmee de sectie wordt verborgen. Als er op een ankerlink wordt geklikt (`anchorLinks.forEach(function (link) {...})`), opent deze actie de bijbehorende workout sectie. Tegelijkertijd worden andere geopende secties gesloten, door het verwijderen van de `opened` klasse van die secties en het toevoegen ervan aan de aangeklikte sectie. Hierdoor wordt alleen de geselecteerde workout sectie weergegeven, wat een schone en overzichtelijke gebruikerservaring biedt. 
 
 
+### **Bron code 🆚 Aangepaste code**
+(Vergelijking en Uitleg)
 
-[Bron] https://www.behance.net/gallery/73302277/Antidote-Fitness-Lab?tracking_source=for_you_galleries) 
+** HTML Aanpassingen:**
+
+Bij de broncode was de HTML vrij eenvoudig met directe stylingklassen zoals `<div class="teaser">`, `<div class="full-content">`, en `<div class="background-image">`. Om de semantiek te verbeteren en de code onderhoudbaarder te maken, heb ik extra `<div>` wrappers geïntroduceerd om elk deel van de accordion duidelijker te scheiden:
+
+- **Wrapper Structuur**: Ik heb een extra wrapper toegevoegd rond elke `<li>` in de `<ul>` om elk accordion-item duidelijk te definiëren.
+  
+- **Details**: Binnen elke `<li>` heb ik `<div>`-elementen gebruikt om verschillende onderdelen zoals de titel, teaser, volledige inhoud en achtergrondafbeelding te scheiden. Dit maakt de HTML-code leesbaarder en gemakkelijker te begrijpen bij onderhoud.
+
+### CSS Aanpassingen:
+
+In de CSS-code heb ik de stijlen uitgebreid en gemoderniseerd om een meer flexibele en responsieve layout te creëren:
+
+- **Flexbox en CSS Grid**: Ik heb Flexbox en CSS Grid toegepast om de layout van de accordion-items dynamischer te maken. Dit stelt de accordion in staat om beter te reageren op verschillende schermformaten en apparaten.
+
+- **Overgangseffecten en Animaties**: De CSS is verbeterd met overgangseffecten en animaties om de gebruikerservaring te verbeteren. Bijvoorbeeld, overgangen tussen de teasers en volledige inhoud van elk item zijn soepeler gemaakt.
+
+### JavaScript Aanpassingen:
+
+Voor JavaScript heb ik de afhankelijkheid van jQuery verminderd en enkele verbeteringen aangebracht om de prestaties te optimaliseren:
+
+- **Gebruik van Native JavaScript**: In plaats van jQuery heb ik native JavaScript gebruikt voor DOM-manipulatie en event handling. Dit maakt de code lichter en efficiënter, wat vooral gunstig is voor laadtijden en uitvoeringsnelheid.
+
+- **Interactiebeheer**: De JavaScript-code beheert nog steeds interacties zoals het toevoegen en verwijderen van de actieve status van accordion-items bij klikken. Dit gebeurt nu met pure JavaScript-methoden zoals `addEventListener` en `classList`.
+
+### Algemene Voordelen:
+
+Door deze aanpassingen te maken, heb ik de broncode verbeterd op het gebied van:
+
+- **Leesbaarheid**: De HTML en CSS zijn nu beter gestructureerd en georganiseerd, wat het begrip en onderhoud voor toekomstige ontwikkelaars vergemakkelijkt.
+  
+- **Responsiviteit**: Door Flexbox en CSS Grid toe te passen, is de accordion nu beter geschikt voor verschillende schermformaten, waardoor een consistente gebruikerservaring wordt geboden op zowel desktops als mobiele apparaten.
+  
+- **Efficiëntie**: Het vervangen van jQuery door native JavaScript vermindert de bestandsgrootte en verbetert de prestaties van de website, wat vooral belangrijk is voor snel laden en interactieve functies.
+
+
+ **Assets**
+Bij het aanpassen van de code heb ik de afbeeldingen van Antidote Fitness Lab gebruikt. Ik heb ze op Behance gevonden. (https://www.behance.net/gallery/73302277/Antidote-Fitness-Lab?tracking_source=for_you_galleries), Deze afbeeldingen werden gekozen om beter aan te sluiten bij de stijlgids en het thema van de website.
