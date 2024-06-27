@@ -24,7 +24,7 @@ Deze wiki is een verzameling van mijn oefeningen, experimenten, leermomenten, mi
 
 
 
-### 📎 📃 $\textcolor{green}{\textsf{Mind Mapping Methode}}$
+### 📎 📃 Mind Mapping Methode
 (https://cmdmethods.nl/cards/workshop/ideation)
 
 Voor onze eerste opdracht hebben we nagedacht over een concept voor onze matching site. We hebben ons afgevraagd wie we willen matchen en wat het doel is. Om de samenwerking te vergemakkelijken, hebben we meteen een gezamenlijke figma aangemaakt om alles overzichtelijk te houden. Door middel van brainstorming hebben we verschillende mogelijkheden verkend, waarbij paar ons het meest inspireerde. 
@@ -35,7 +35,7 @@ Voor onze eerste opdracht hebben we nagedacht over een concept voor onze matchin
 --
 
 
-### ✏️  $\textcolor{green}{\textsf{Job Stories Methode}}$
+### ✏️  Job Stories Methode
 (https://cmdmethods.nl/cards/stepping-stones/scenario)
 
 Hiervan hebben we job stories gemaakt. Hieronder zie je een foto van de gekozen jobstories.
@@ -46,7 +46,7 @@ Hiervan hebben we job stories gemaakt. Hieronder zie je een foto van de gekozen 
 
 --
 
-### ⭐ $\textcolor{green}{\textsf{Het Concept}}$
+### ⭐ Het Concept
 (https://cmdmethods.nl/cards/stepping-stones/concept)
 
 FitBuddy is een online platform dat is ontworpen om mensen te helpen bij het vinden van de perfecte persoonlijke trainer in de sportschool. Het concept draait om het creëren van een gebruiksvriendelijke en toegankelijke omgeving waar gebruikers gemakkelijk kunnen zoeken naar en matchen met trainers die aansluiten bij hun specifieke fitnessdoelen en behoeften.
@@ -59,7 +59,7 @@ Het concept van FitBuddy draait om het bieden van een gepersonaliseerde en effic
 
 --
 
-###  🎯 $\textcolor{green}{\textsf{Doelgroep}}$
+###  🎯 Doelgroep
 (https://cmdmethods.nl/cards/stepping-stones/persona)
 
 Jonge professionals of studenten die graag fit willen blijven, maar die ook druk zijn met werk, studie of andere verplichtingen.
@@ -76,7 +76,7 @@ Een grote uitdaging voor ons is tijdgebrek. Het is niet altijd makkelijk om naar
 --
 
 
-###  🖊️ ✏️  $\textcolor{green}{\textsf{Sketching and Scraper Methode}}$
+###  🖊️ ✏️  Sketching and Scraper Methode
 (https://cmdmethods.nl/cards/workshop/scamper/)
 
 ****FitBuddy** Met behulp van Mindmapping methode, hebben we FitBuddy als de naam van onze concept gekozen**
@@ -86,7 +86,7 @@ Een grote uitdaging voor ons is tijdgebrek. Het is niet altijd makkelijk om naar
 
 --
 
-### 🔍 💻 $\textcolor{green}{\textsf{Design Pattern Search Methode}}$
+### 🔍 💻 Design Pattern Search Methode
 (https://cmdmethods.nl/cards/library/design-pattern-search/)
 Ik heb verschillende matching websites bekeken en een paar voorbeelden gevonden die ons geholpen hebben om meer ideeën te krijgen over de richting die we met ons concept willen uitgaan. Op deze websites kunnen gebruikers echter niet zelf een personal trainer kiezen op basis van filters, of hun keuze is beperkt tot trainers in hun omgeving. Bovendien is er geen gedetailleerde informatie beschikbaar over de personal trainers. Hier zijn een paar voorbeelden van zulke websites.
 
@@ -94,13 +94,13 @@ Ik heb verschillende matching websites bekeken en een paar voorbeelden gevonden 
 
 --
 
-### 👤 ✅  $\textcolor{green}{\textsf{User Requirements list}}$
+### 👤 ✅  User Requirements list
 (https://cmdmethods.nl/cards/stepping-stones/requirements-list)
 Op basis van resultaten uit alle Analysen hebben we een User Requirement list opgesteld en vervolgens een lijst gemaakt van de benodigde gegevens. Hieronder zie je een foto van de Requirement lis.
 
 <img width="827" alt="Screenshot 2024-06-17 at 01 54 58" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/82c98b4d-7133-4d47-861a-f92b848c100c">
 
-### ✅ $\textcolor{green}{\textsf{Gebruikersbelangenlijst}}$
+### ✅ Gebruikersbelangenlijst
 
 
 1. **Tijdgebrek**
@@ -132,7 +132,7 @@ Op basis van resultaten uit alle Analysen hebben we een User Requirement list op
 
 
 
- ## 🤓 $\textcolor{Orange}{\textsf{Fase 2: Oriënteren en Begrijpen}}$
+ ## 🤓 Fase 2: Oriënteren en Begrijpen
 
  📌 Deze fase richt zich op diepgaand begrip en oriëntatie om FitBuddy optimaal te ontwerpen en ontwikkelen.
 - $\textcolor{blue}{\textsf{🌐 Onderzoek naar webtrends en standaarden.}}$
@@ -146,7 +146,7 @@ Op basis van resultaten uit alle Analysen hebben we een User Requirement list op
 
 
 
-###  $\textcolor{darkblue}{\textsf{Onderzoek naar Webtrends en Standaarden}}$
+###  Onderzoek naar Webtrends en Standaarden
 
 
 
@@ -171,7 +171,7 @@ Natuurlijk, hier zijn de links en titels van de bronnen:
 
 
 
-### 🖥️ 🏃 $\textcolor{darkblue}{\textsf{Analyseren, inspiratie en onderzoek van bestaande sportgerelateerde websites}}$
+### 🖥️ 🏃 Analyseren, inspiratie en onderzoek van bestaande sportgerelateerde websites
 
 <img width="189" alt="Screenshot 2024-06-17 at 05 29 21" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/f6bbf6e2-7b24-46fe-a3b4-7e0c74345382"> <img width="187" alt="Screenshot 2024-06-17 at 05 29 34" src="https://github.com/Robin075-m/fit-buddy/assets/117133391/e2d943b4-88fe-4206-b6cc-4153a6bd63b6">
 
@@ -184,14 +184,14 @@ Hier is een moodboard van onze verzamelde inspiraties van bestaande sport websit
 
 **Bevindingen:**
 
-#### $\textcolor{blue}{\textsf{Mood and Feel:}}$
+#### Mood and Feel:
 - **Visuele Stijl** :Sportwebsites gebruiken levendige kleuren zoals blauw, groen of oranje om een energieke en actieve sfeer te creëren. Dit spreekt gebruikers aan en moedigt hen aan om actief te zijn. 🟧 🟢 🟥  ⚫ 🟦
   
 - **Beelden en Grafieken**: 📸 Krachtige afbeeldingen van atleten in actie en dynamische grafieken trekken de aandacht en inspireren gebruikers om betrokken te raken.
   
 - **Dynamische Elementen**: 🌟 Animaties, video-achtergronden en scroll-effecten kunnen worden gebruikt om een gevoel van beweging en actie over te brengen.
 
-#### $\textcolor{blue}{\textsf{Frontend:}}$
+#### Frontend
 
 - **Gebruiksvriendelijkheid**:👌 het is heel makkelijk  om door de website te navigeren en de informatie te vinden die je zoekt.
   
@@ -199,7 +199,7 @@ Hier is een moodboard van onze verzamelde inspiraties van bestaande sport websit
 
 - **Makkelijk navigeren en Interactieve Elementen**: 🧭 Duidelijke menu's, zoekfunctionaliteit en een gestroomlijnde navigatiestructuur , micro-interacties zoals hover-effecten, knopanimaties en laadtransities die de gebruikerservaring verbeteren.
 
-####  $\textcolor{blue}{\textsf{Backend:}}$
+####  Backend:
 
 - **Prestatie**: 🚀 Snelle laadtijden is fijn bij aan een positieve gebruikerservaring door wachttijden te minimaliseren.
   
@@ -208,23 +208,23 @@ Hier is een moodboard van onze verzamelde inspiraties van bestaande sport websit
 Deze elementen zijn handig om een aantrekkelijke, gebruiksvriendelijke en efficiënte ervaring voor gebruikers.
 
 
-### ♿ $\textcolor{darkblue}{\textsf{Toegankelijkheidsonderzoek}}$
+### ♿ Toegankelijkheidsonderzoek
 
 Hier zijn mijn bevindingen van het toegankelijkheidsonderzoek voor webdesign.
 
-####  $\textcolor{blue}{\textsf{Frontend:}}$
+####  Frontend:
 - **Navigatiehulpmiddelen**: 🧭 Duidelijke menu's, zoekfunctionaliteit en een gestroomlijnde navigatiestructuur verbeteren de toegankelijkheid voor gebruikers met verschillende behoeften.
   
 - **Gebruik van kleur en contrast**: 🎨 Kleuren met hoog contrast en aanpasbare kleurenthema's maken de website leesbaarder en toegankelijker voor gebruikers met visuele beperkingen.
   
 - **Responsive Design**: 📱 Een responsief ontwerp zorgt ervoor dat de website goed werkt op verschillende apparaten, wat essentieel is voor gebruikers met mobiele apparaten of speciale browsers.
   
-#### $\textcolor{blue}{\textsf{Backend:}}$
+#### Backend:
 - **Optimalisatie van laadtijden**: 🚀 Snelle laadtijden dragen bij aan een betere toegankelijkheid door wachttijden te minimaliseren voor gebruikers met trage internetverbindingen of beperkte bandbreedte.
   
 - **Semantische HTML en toegankelijke formulieren**: 📝 Het gebruik van semantische HTML-tags en goed georganiseerde formulieren met labels verbetert de bruikbaarheid voor gebruikers die afhankelijk zijn van screenreaders.
 
-#### $\textcolor{blue}{\textsf{Naast frontend en backend zijn er nog andere aspecten om een website toegankelijk te maken:}}$
+#### Naast frontend en backend zijn er nog andere aspecten om een website toegankelijk te maken:
 
 - **Content**: Belangrijk om te zorgen ervoor dat de geschreven tekst begrijpelijk is en eenvoudig te lezen
   
